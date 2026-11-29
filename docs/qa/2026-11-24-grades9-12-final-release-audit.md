@@ -123,6 +123,10 @@ Unit 10.1 links three revised lessons and source-based exit tickets to selected 
 
 Unit 10.2 adds four Maryland-mapped lessons with source-specific readings, exit tickets and teacher review criteria. It covers GOV.1.2.d and GOV.1.3.a–c through federal taxing power, apportionment, federalism, vetoes, judicial review and amendments. The 27-point assessment uses the Articles of Confederation, Constitution, Tenth Amendment and Marbury. The source ledger now records 71 open, four partly verified, and 61 supported claims. The next unit is 10.3 on the legislative branch.
 
+### Grade 10 The Legislative Branch · November 28
+
+Unit 10.3 connects three existing lessons and their exit tickets to GOV.2.1.a and b. It compares congressional, Maryland, and Charles County legislative responsibilities. The 27-point assessment uses H.R. 3076 committee and voting records, the enacted statute, and a postal inspector general audit. The Grade 10 tracker now records ten lesson tasks across Units 10.1–10.3 and the earlier partial elections match. The source ledger records 68 open, four partly verified, and 64 supported claims.
+
 The scorecard and gates below record the original audit baseline.
 
 ## Executive scorecard

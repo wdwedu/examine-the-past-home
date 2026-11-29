@@ -386,146 +386,154 @@
         {
           "title": "How Congress Is Organized",
           "slug": "how-congress-is-organized",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate how congress is organized?",
-          "task": "Build a source-backed civic argument"
+          "essential": "How do Congress and the Maryland General Assembly organize representation and legislative work?",
+          "task": "Compare how members are distributed in the two chambers of Congress and in Maryland’s General Assembly. Name one power at each level and use the House committee report to explain what a committee can do before a floor vote."
         },
         {
           "title": "How a Bill Becomes Law",
           "slug": "how-a-bill-becomes-law",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate how a bill becomes law?",
-          "task": "Build a source-backed civic argument"
+          "essential": "What evidence shows when a federal proposal became law?",
+          "task": "Build a four-step timeline for H.R. 3076 from committee recommendation to enactment. Label what each dated record establishes. Explain how the March 7 Senate vote differs from the March 8 vote."
         },
         {
           "title": "Congressional Representation and Oversight",
           "slug": "congressional-representation-and-oversight",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate congressional representation and oversight?",
-          "task": "Build a source-backed civic argument"
+          "essential": "How do local, state, and national lawmakers make decisions and check how services are carried out?",
+          "task": "Assign national postal policy, Maryland’s statewide budget, and the county operating budget to the bodies with authority over them. Then explain one difference between what the 2020 postal hearing and audit can establish, and name evidence you would use to evaluate the 2022 law."
         }
       ],
       "sources": [
         {
-          "label": "Document A · Constitution Article I",
-          "title": "Constitution Article I",
-          "creator": "Constitutional Convention",
-          "date": "1787",
-          "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "sourceUrl": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "sourceType": "Primary historical text",
-          "excerpt": "Article I gives legislative power to a bicameral Congress; a law's passage requires multiple institutional stages.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Congress has two chambers: the House of Representatives, apportioned among states by population, and the Senate, with two senators per state. House members have two-year terms; senators have six-year staggered terms. Committees specialize in subjects, hold hearings, draft bills and conduct oversight, but they do not enact laws on their own."
+          "label": "Document A · Committee recommendation",
+          "title": "House Report 117-89, Part 1, H.R. 3076 recommendation",
+          "creator": "House Committee on Oversight and Reform",
+          "date": "July 16, 2021",
+          "url": "https://www.govinfo.gov/content/pkg/CRPT-117hrpt89/pdf/CRPT-117hrpt89-pt1.pdf",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/CRPT-117hrpt89/pdf/CRPT-117hrpt89-pt1.pdf",
+          "sourceType": "Primary government record",
+          "excerpt": "The committee recommended that the House pass H.R. 3076 with an amendment.",
+          "limitation": "The recommendation records committee action. Later votes and the public law establish what happened next."
         },
         {
-          "label": "Document B · How Our Laws Are Made",
-          "title": "How Our Laws Are Made",
-          "creator": "U.S. House of Representatives",
-          "date": "Modern guide",
-          "url": "https://www.house.gov/the-house-explained/the-legislative-process",
-          "sourceUrl": "https://www.house.gov/the-house-explained/the-legislative-process",
-          "sourceType": "Secondary institutional context",
-          "excerpt": "The House explains committee, chamber, reconciliation and presentation procedures; a guide describes legal procedure but not why any specific bill passes.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Most proposed federal laws are introduced as bills, referred for committee consideration and voted on by the House and Senate. Both chambers must generally agree to the same text before a bill is presented to the president. The president may sign or veto; a veto can be overridden by two-thirds of each chamber. Other constitutional outcomes include a bill becoming law without signature in defined circumstances and the pocket veto."
+          "label": "Document B · House passage record",
+          "title": "House Roll Call 38, H.R. 3076",
+          "creator": "Clerk of the U.S. House of Representatives",
+          "date": "February 8, 2022",
+          "url": "https://clerk.house.gov/Votes/202238",
+          "sourceUrl": "https://clerk.house.gov/Votes/202238",
+          "sourceType": "Primary government record",
+          "excerpt": "The House passed H.R. 3076 by 342 votes to 92.",
+          "limitation": "This record establishes the House result, one stage in the bill’s progress."
         },
         {
-          "label": "Document C · Congressional Oversight",
-          "title": "Congressional Oversight",
-          "creator": "Congressional Research Service / Congress",
-          "date": "Modern research",
-          "url": "https://www.congress.gov/crs-products",
-          "sourceUrl": "https://www.congress.gov/crs-products",
-          "sourceType": "Secondary institutional context",
-          "excerpt": "Oversight can involve hearings, investigations and information demands. Congress's authority is subject to constitutional and statutory limits.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Congress represents constituents through lawmaking, appropriations, oversight and casework. Committees may hold hearings and request information from executive agencies. Oversight investigates whether public programs follow law and use resources appropriately; it is not automatically evidence of misconduct."
+          "label": "Document C · Public Law 117-108",
+          "title": "Public Law 117-108, Postal Service Reform Act of 2022",
+          "creator": "United States Congress",
+          "date": "April 6, 2022",
+          "url": "https://www.govinfo.gov/app/details/PLAW-117publ108",
+          "sourceUrl": "https://www.govinfo.gov/app/details/PLAW-117publ108",
+          "sourceType": "Primary government record",
+          "excerpt": "H.R. 3076 became Public Law 117-108 when the president signed it.",
+          "limitation": "Enactment establishes legal status. Service and financial data are needed to evaluate the law’s results."
+        },
+        {
+          "label": "Document D · Postal oversight audit",
+          "title": "Operational Changes to Mail Delivery, audit 20-292-R21",
+          "creator": "U.S. Postal Service Office of Inspector General",
+          "date": "October 19, 2020",
+          "url": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/20-292-R21.pdf",
+          "sourceUrl": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/20-292-R21.pdf",
+          "sourceType": "Primary audit report",
+          "excerpt": "The audit reported declining service performance beginning in July 2020 and identified operational changes and pandemic-related employee availability as contributing factors.",
+          "limitation": "The report addresses a 2020 service problem. Data after April 2022 are needed to evaluate the later law."
         }
       ],
       "questions": [
         {
-          "prompt": "A bill concerns a specialized federal transportation policy. Which procedural explanation is strongest?",
+          "prompt": "What can you conclude from Document A?",
           "choices": [
-            "A committee may study and revise it, but passage still requires both chambers and applicable constitutional steps.",
-            "A committee vote alone makes it federal law.",
-            "Only senators can introduce all federal legislation."
+            "The committee recommended passage with an amendment.",
+            "Both chambers approved the final text.",
+            "The president approved the proposal."
           ],
           "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The report records a committee recommendation. Floor proceedings and the public law establish later steps."
         },
         {
-          "prompt": "A news headline says the House passed a bill. What fact is still needed before stating it became law?",
+          "prompt": "What event does Document B directly establish?",
           "choices": [
-            "Assume the House vote itself creates a federal statute.",
-            "Check only whether the bill has an attractive title.",
-            "Check Senate action, agreement on text and the constitutionally required presidential stage."
-          ],
-          "answer": 2,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A hearing witness alleges misuse of funds. What is the best next step?",
-          "choices": [
-            "Assume oversight hearings themselves rewrite the funding statute.",
-            "Compare testimony with audited records and agency responses before reaching a conclusion.",
-            "Treat one allegation as a final judicial judgment."
+            "Senate passage by 79–19.",
+            "House passage by 342–92.",
+            "Enactment on April 6, 2022."
           ],
           "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The House Clerk reports the House vote for passage."
         },
         {
-          "prompt": "The House approves a bill and the Senate passes a different version. What follows before final presentation?",
+          "prompt": "What fact makes Document C the strongest evidence that the bill became law?",
           "choices": [
-            "The House version is automatically enrolled.",
-            "Both chambers must generally agree to identical final text.",
-            "A committee chairman can issue the final statute unilaterally."
-          ],
-          "answer": 1,
-          "explain": "Bicameral agreement is required."
-        },
-        {
-          "prompt": "An oversight hearing includes a disputed witness claim. Which next evidence is strongest?",
-          "choices": [
-            "The witness's volume and speaking speed.",
-            "The number of news clips repeating the accusation.",
-            "Agency records, documentary evidence and responses from multiple involved parties."
+            "It records the first committee recommendation.",
+            "It lists the vote to limit Senate debate.",
+            "It identifies the enacted statute and its April 6, 2022 date."
           ],
           "answer": 2,
-          "explain": "Hearings require corroboration of allegations."
+          "explain": "The published law confirms enactment and the enacted text."
         },
         {
-          "prompt": "Which claim about congressional committees is best supported?",
+          "prompt": "What distinction should a reader make between the March 7 and March 8 Senate votes discussed in the lesson?",
           "choices": [
-            "Committees can investigate and revise bills, while enactment requires further constitutional steps.",
-            "A single committee can enact binding federal laws without either chamber.",
-            "Committees are part of the judiciary."
+            "The first addressed debate. The second was final passage.",
+            "The first was Senate passage. The second was the president’s signature.",
+            "Both were House committee votes."
           ],
           "answer": 0,
-          "explain": "Committees support, but do not replace, congressional procedure."
+          "explain": "The question printed on each Senate roll call identifies cloture or passage."
+        },
+        {
+          "prompt": "Which legislative body acts on Maryland’s statewide budget?",
+          "choices": [
+            "The U.S. Senate alone.",
+            "The Maryland General Assembly acts on the state budget.",
+            "The Charles County commissioners allocate the statewide budget."
+          ],
+          "answer": 1,
+          "explain": "The General Assembly acts on Maryland’s state budget. County commissioners handle county budgets."
+        },
+        {
+          "prompt": "How can a reader use Document D when researching the 2022 law?",
+          "choices": [
+            "Use its date to determine the result of the House vote.",
+            "Use it as proof that the 2022 statute improved service.",
+            "Use it as evidence of service conditions before enactment, then compare later measures."
+          ],
+          "answer": 2,
+          "explain": "The audit studied conditions in 2020. Evaluating the law requires data from after it took effect."
         }
       ],
       "matchingOptions": [
-        "Constitution Article I",
-        "How Our Laws Are Made",
-        "Congressional Oversight"
+        "House committee report",
+        "House roll call",
+        "Published public law"
       ],
       "matchingPrompts": [
         {
-          "prompt": "Which original constitutional article gives Congress lawmaking powers?",
+          "prompt": "Which source establishes committee action on an amended proposal?",
           "answer": 0
         },
         {
-          "prompt": "Which official guide describes committee review, bicameral action and presidential presentation?",
+          "prompt": "Which source establishes how the full House voted?",
           "answer": 1
         },
         {
-          "prompt": "Which research collection explains the scope and limits of congressional investigations?",
+          "prompt": "Which source establishes enactment and the legal text?",
           "answer": 2
         }
       ],
-      "inquiryPrompt": "A proposed federal school-safety bill passes one chamber and a committee alleges agency misconduct. What separate steps turn the bill into law and verify the oversight claim?",
+      "inquiryPrompt": "How can you determine what happened to a bill and what the resulting law achieved?",
       "inquirySteps": [
-        "Trace a federal bill through committee consideration and explain what the committee has and has not approved.",
-        "Locate the bicameral and presentment steps in Article I, Section 7, using the House procedural guide.",
-        "Evaluate an oversight claim separately from whether the proposal became an enacted statute."
+        "Compare the dated committee, floor, and enactment records.",
+        "Identify the bill, jurisdiction, and status claim to be investigated.",
+        "Draw a conclusion about legal status and identify data to test the law’s effects."
       ],
       "inquiryAnswers": [
         1,
@@ -533,21 +541,22 @@
         2
       ],
       "conclusions": [
-        "A committee hearing can collect evidence and scrutinize agency decisions without itself creating a new law.",
-        "House passage alone is enough to make a bill a public law regardless of Senate action.",
-        "Presentment and the potential presidential veto are relevant after both chambers have agreed to a bill."
+        "Documents A and B establish distinct stages of House consideration.",
+        "Document D proves that the 2022 law improved delivery times.",
+        "Document C establishes that the proposal became Public Law 117-108."
       ],
       "conclusionKey": [
         true,
         false,
         true
       ],
-      "writing": "Prepare a memorandum distinguishing a committee hearing, passage of a bill by one chamber, bicameral agreement, and enactment. Cite Article I and an official congressional procedural source.",
-      "challenge": "Civic Policy Lab: create a nonpartisan brief or mock hearing packet about The Legislative Branch. Identify the decision-making body, make a sourced recommendation, compare at least two affected perspectives, and propose measurable outcomes.",
-      "standards": "Maryland American Government framework: unit-level inquiry and civics skills. Exact edition, indicators and alignment require separate verification.",
-      "framework": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-      "sourceAudit": "Three attributed linked records or official resources, with primary, secondary and collection status labeled per document. These are instructional summaries, not verified verbatim excerpts. Exact standards indicators and historical/legal quotations require source-level editorial confirmation.",
-      "sampleAnswer": "Congress makes federal law through a bicameral process involving both the House of Representatives and the Senate. Article I establishes the legislative branch, while the House's official process guide explains how committees, chamber votes and presentation to the president operate.\n\nA proposed transportation bill might receive hearings and amendment in a committee, but a committee vote alone cannot enact it. Both chambers must generally approve identical text before the constitutional presidential stage. If the president vetoes, Congress may attempt to override by the required two-thirds vote in each chamber.\n\nOne might argue that committees hold so much influence that the full legislature is only ceremonial. Committees do affect which proposals advance, but their role does not erase the distinct constitutional stages. Official bill histories provide a way to examine how a real proposal changed.\n\nCongressional oversight is another responsibility. Hearings may identify agency problems, but testimony is not a judicial verdict. A sound civic judgment compares allegations with records and affected perspectives before recommending legislative or administrative action."
+      "writing": "Write a memo explaining how H.R. 3076 moved from committee to law. Use Documents A, B, and C and the Senate passage record from the lesson. Then use Document D to explain what Congress could investigate and identify one measure that would help evaluate the law’s effects. Address a plausible claim that a recorded vote alone establishes the bill’s legal status.",
+      "challenge": "Find a dated bill from Congress or the Maryland General Assembly. Use its official history to trace where it advanced, changed, or stopped. Identify one record of public input and explain what that record can establish.",
+      "standards": "June 2025 Maryland High School American Government Framework, p. 14. Selected evidence for GOV.2.1.a and GOV.2.1.b.",
+      "framework": "https://msde.maryland.gov/media/17919#page=14",
+      "sourceAudit": "Use the committee recommendation, roll-call question, public law, and inspector general’s audit to distinguish the legislative stage from policy outcomes. The Senate passage record is linked from How a Bill Becomes Law.",
+      "sampleAnswer": "The House Committee on Oversight and Reform recommended that H.R. 3076 pass with an amendment. The full House then passed it 342–92 on February 8, 2022. Senate Roll Call 71 records passage by 79–19 on March 8. The president signed the bill on April 6 and the published statute identifies it as Public Law 117-108.\n\nA House vote could be mistaken for enactment because the word passed appears on the official record. The question and chamber on that record limit the claim to House passage. The Senate roll call and enacted law establish separate steps.\n\nThe 2020 audit identified operational changes and staffing challenges as factors in service problems. It shows what investigators were examining before the reform and helps identify a question for oversight.\n\nI would compare on-time delivery rates by mail class before and after enactment, using consistent definitions and time periods. Information about other operational or staffing changes would help test whether the law contributed to any improvement.",
+      "writingGuide": "a source-backed memo of approximately 3–5 developed paragraphs, with a dated sequence, a response to a competing claim, and a measure for evaluating outcomes"
     },
     "10.4": {
       "id": "10.4",

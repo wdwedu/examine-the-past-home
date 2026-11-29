@@ -1287,18 +1287,18 @@
       "unitTitle": "The Legislative Branch",
       "seq": 1,
       "total": 3,
-      "essential": "How can we use credible sources and constitutional reasoning to investigate how congress is organized?",
+      "essential": "How do Congress and the Maryland General Assembly organize representation and legislative work?",
       "paragraphs": [
-        "Congress has two chambers: the House of Representatives, apportioned among states by population, and the Senate, with two senators per state. House members have two-year terms; senators have six-year staggered terms. Committees specialize in subjects, hold hearings, draft bills and conduct oversight, but they do not enact laws on their own.",
-        "The House allocates representation among states by population and members serve two-year terms; the Senate has two senators per state serving staggered six-year terms. Committees investigate, hold hearings and review proposals, while chamber rules affect the legislative agenda. Trace a bill through a committee and explain why introduction does not imply a floor vote. Students should not confuse legislative representation with the separate role of electors in presidential elections. A constituent's policy concern may be directed to an appropriate member and committee, depending on its scope. Data about representation should be connected to actual legal rules and populations.",
-        "Committees help Congress organize its work, but a committee vote is not the same as a federal statute. Take a hypothetical transportation bill and follow its referral to the House or Senate committee with jurisdiction. Then identify the votes and steps still required before it could become law. Use the Constitution and the House's description of procedure, not a campaign advertisement."
+        "Congress is bicameral, meaning it has two chambers. The House apportions seats among states by population, and representatives serve two-year terms. Each state has two U.S. senators, who serve staggered six-year terms. The two chambers represent people through different rules and have distinct powers. Revenue bills originate in the House. The Senate can propose or agree to amendments to those bills.",
+        "Maryland also has two chambers, the Senate and the House of Delegates. The General Assembly’s overview lists 47 senators and 141 delegates across 47 legislative districts. Maryland’s senators represent districts within the state, while U.S. senators represent entire states. The General Assembly makes state laws and appropriates money for state programs. Congress’s powers cover national matters such as establishing post offices and post roads.",
+        "Committees divide legislative work by subject. They may gather information, revise a bill, and recommend whether their chamber should act. A recommendation is one step. In 2021 the House Committee on Oversight and Reform recommended passage of H.R. 3076 with an amendment. Later records show how the full House, Senate, and president acted."
       ],
       "activity": "How Congress Is Organized · Civic Evidence and Decision Lab",
-      "task": "Use the House and Senate committee pages to follow a hypothetical infrastructure bill. Identify which chamber's committee would examine it and why a committee action is not enactment.",
+      "task": "Compare how members are distributed in the two chambers of Congress and in Maryland’s General Assembly. Name one power at each level and use the House committee report to explain what a committee can do before a floor vote.",
       "investigation": [
-        "Read Article I to distinguish House and Senate representation.",
-        "Use the House legislative-process guide and a named committee to explain what happens before full-chamber consideration.",
-        "Use the House and Senate committee pages to follow a hypothetical infrastructure bill. Identify which chamber's committee would examine it and why a committee action is not enactment."
+        "Use Article I and the Maryland overview to label the four chambers and compare their representation rules.",
+        "Find one federal power and one Maryland legislative responsibility.",
+        "Read the committee report’s recommendation for H.R. 3076 and explain what decision was still ahead."
       ],
       "options": [
         "A committee vote alone makes it federal law.",
@@ -1309,9 +1309,9 @@
       "depth": "Grade 10 civic reasoning · constitutional analysis, source interpretation, civil argument and policy evaluation",
       "vocabulary": [
         "bicameral",
+        "apportionment",
         "committee",
-        "oversight",
-        "veto"
+        "jurisdiction"
       ],
       "checks": [
         {
@@ -1344,49 +1344,41 @@
       ],
       "visual": {
         "labels": [
-          "Constitutional or legal basis",
-          "Public decision and actors",
-          "Effects and competing claims"
+          "U.S. Congress",
+          "Maryland General Assembly",
+          "Committees"
         ],
         "descriptions": [
-          "Congress has two chambers: the House of Representatives, apportioned among states by population, and the Senate, with two senators per state. House members have two-year terms; senators",
-          "Students should not confuse legislative representation with the separate role of electors in presidential elections. A constituent's policy concern may be directed to an appropriate mem",
-          "Civic investigation: A bill concerns a specialized federal transportation policy. Which procedural explanation is strongest? Use Constitution Article I (1787) to identify the governing "
+          "The House apportions by population. Each state has two U.S. senators.",
+          "State senators and delegates represent Maryland legislative districts.",
+          "A committee can report a bill and recommend action by its chamber."
         ]
       },
       "investigationKind": "debate",
       "references": [
         {
-          "title": "Constitution Article I",
+          "title": "U.S. Constitution, Article I, §§2–3 and 7–8",
           "creator": "Constitutional Convention",
           "date": "1787",
-          "type": "Primary",
+          "type": "Primary government record",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "summary": "Article I gives legislative power to a bicameral Congress; a law's passage requires multiple institutional stages."
+          "summary": "Article I establishes the two chambers, sets representation and terms, and assigns powers including establishing post offices and post roads. Section 7 governs presentment."
         },
         {
-          "title": "How Our Laws Are Made",
-          "creator": "U.S. House of Representatives",
-          "date": "Modern guide",
-          "type": "Secondary",
-          "url": "https://www.house.gov/the-house-explained/the-legislative-process",
-          "summary": "The House explains committee, chamber, reconciliation and presentation procedures; a guide describes legal procedure but not why any specific bill passes."
+          "title": "About the Maryland General Assembly, composition and functions",
+          "creator": "Maryland General Assembly",
+          "date": "Institutional overview",
+          "type": "Official institutional overview",
+          "url": "https://mgaleg.maryland.gov/mgawebsite/Information/Text/about_mga",
+          "summary": "Maryland’s legislature has a Senate and a House of Delegates. It describes 47 legislative districts, 47 senators, and 141 delegates, and lists lawmaking and budget responsibilities."
         },
         {
-          "title": "Congressional Oversight",
-          "creator": "Congressional Research Service / Congress",
-          "date": "Modern research",
-          "type": "Secondary",
-          "url": "https://www.congress.gov/crs-products",
-          "summary": "Oversight can involve hearings, investigations and information demands. Congress's authority is subject to constitutional and statutory limits."
-        },
-        {
-          "title": "Congressional Committee System",
-          "creator": "Congressional Research Service",
-          "date": "Modern congressional procedures; research publication",
-          "url": "https://www.congress.gov/crs_external_products/RS/PDF/RS20794/RS20794.6.pdf",
-          "type": "Secondary institutional report",
-          "summary": "Explains legislative and oversight roles of congressional committees. Read as process guidance, not a statute."
+          "title": "House Report 117-89, Part 1, H.R. 3076 recommendation",
+          "creator": "House Committee on Oversight and Reform",
+          "date": "July 2021",
+          "type": "Primary government record",
+          "url": "https://www.govinfo.gov/content/pkg/CRPT-117hrpt89/pdf/CRPT-117hrpt89-pt1.pdf",
+          "summary": "The committee recommended that the House pass H.R. 3076 with an amendment."
         }
       ],
       "isPresidentsGame": false,
@@ -1394,7 +1386,29 @@
         "Congressional Committees · Crash Course Government #7",
         "evLR90Dx79M",
         0
-      ]
+      ],
+      "conceptQuestion": "Which explanation best describes the role of a committee reviewing a transportation bill?",
+      "marylandAlignment": {
+        "code": "GOV.2.1.a",
+        "page": 14,
+        "objective": "Compare how Congress and Maryland’s General Assembly organize representation and assign committee work.",
+        "prompt": "Compare how members are distributed in the two chambers of Congress and in Maryland’s General Assembly. Name one power at each level and use the House committee report to explain what a committee can do before a floor vote.",
+        "criteria": "Identify both chambers at each level. Explain how representation differs, cite one example of a power at each level, and distinguish a committee recommendation from full-chamber passage.",
+        "sources": [
+          {
+            "title": "U.S. Constitution, Article I, §§2–3 and 7–8",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          {
+            "title": "About the Maryland General Assembly, composition and functions",
+            "url": "https://mgaleg.maryland.gov/mgawebsite/Information/Text/about_mga"
+          },
+          {
+            "title": "House Report 117-89, Part 1, H.R. 3076 recommendation",
+            "url": "https://www.govinfo.gov/content/pkg/CRPT-117hrpt89/pdf/CRPT-117hrpt89-pt1.pdf"
+          }
+        ]
+      }
     },
     "how-a-bill-becomes-law": {
       "title": "How a Bill Becomes Law",
@@ -1402,18 +1416,18 @@
       "unitTitle": "The Legislative Branch",
       "seq": 2,
       "total": 3,
-      "essential": "How can we use credible sources and constitutional reasoning to investigate how a bill becomes law?",
+      "essential": "What evidence shows when a federal proposal became law?",
       "paragraphs": [
-        "Most proposed federal laws are introduced as bills, referred for committee consideration and voted on by the House and Senate. Both chambers must generally agree to the same text before a bill is presented to the president. The president may sign or veto; a veto can be overridden by two-thirds of each chamber. Other constitutional outcomes include a bill becoming law without signature in defined circumstances and the pocket veto.",
-        "A proposal may pass a committee, receive floor consideration and require agreement by both chambers before reaching the president. Conference negotiations or amendment exchanges can reconcile different texts. A presidential veto can be overridden only by the constitutionally required supermajorities. Draw branches in a process diagram, including ways a bill can stall or fail. Students can follow a real bill on Congress.gov and distinguish introduced, engrossed, enrolled and enacted versions. A headline saying lawmakers 'approved a bill' may describe only one chamber. Evidence of a final public law requires the correct legislative history.",
-        "A headline saying 'House passes bill' does not mean the law is in effect. Follow the measure through the Senate, agreement on final language, and presidential presentment. Include the possibility of a veto and override under Article I. Students should be able to identify the exact moment when a proposal became an enacted public law."
+        "A bill introduced in Congress is usually referred to a committee. A committee can hold hearings, revise the proposal, and report it to the chamber. The House and Senate must agree on the same text before a bill is presented to the president. If they pass different versions, they can resolve the differences through exchanges of amendments or a conference. Article I also describes signatures, vetoes and overrides, and what can happen when a president takes neither action.",
+        "The records for H.R. 3076 show which steps actually occurred. A House committee recommended passage with an amendment in 2021. The full House passed the bill 342–92 on February 8, 2022. The Senate’s March 7 cloture vote limited debate. The March 8 vote recorded Senate passage by 79–19. Students can distinguish the two Senate votes by reading the question at the top of each roll call.",
+        "The president signed H.R. 3076 on April 6, 2022, and it became Public Law 117-108. The public law confirms the enacted text and date. A committee report, a vote tally, and the published statute answer different questions. To judge whether the law achieved its goals, look for service or financial records from after enactment."
       ],
       "activity": "How a Bill Becomes Law · Civic Evidence and Decision Lab",
-      "task": "Trace the same introduced bill through House passage, Senate revision, agreement on text, and presentment. Indicate where it could fail, and distinguish a bill's progress from the status of an enacted public law.",
+      "task": "Build a four-step timeline for H.R. 3076 from committee recommendation to enactment. Label what each dated record establishes. Explain how the March 7 Senate vote differs from the March 8 vote.",
       "investigation": [
-        "Use Article I, Section 7 to identify the presentment requirement and presidential options.",
-        "Use the House process guide to track a proposal when the chambers adopt different text.",
-        "Trace the same introduced bill through House passage, Senate revision, agreement on text, and presentment. Indicate where it could fail, and distinguish a bill's progress from the status of an enacted public law."
+        "Read the committee recommendation and the House roll call. Identify which institution acted at each stage.",
+        "Compare the question and outcome on the two Senate vote pages.",
+        "Use the public law to record the date and explain which record confirms enactment."
       ],
       "options": [
         "Check only whether the bill has an attractive title.",
@@ -1423,10 +1437,10 @@
       "correct": 1,
       "depth": "Grade 10 civic reasoning · constitutional analysis, source interpretation, civil argument and policy evaluation",
       "vocabulary": [
-        "bicameral",
         "committee",
-        "oversight",
-        "veto"
+        "roll call",
+        "cloture",
+        "presentment"
       ],
       "checks": [
         {
@@ -1459,41 +1473,65 @@
       ],
       "visual": {
         "labels": [
-          "Constitutional or legal basis",
-          "Public decision and actors",
-          "Effects and competing claims"
+          "Committee",
+          "Floor action",
+          "Enactment"
         ],
         "descriptions": [
-          "Most proposed federal laws are introduced as bills, referred for committee consideration and voted on by the House and Senate. Both chambers must generally agree to the same text before",
-          "Students can follow a real bill on Congress.gov and distinguish introduced, engrossed, enrolled and enacted versions. A headline saying lawmakers 'approved a bill' may describe only one",
-          "Civic investigation: A news headline says the House passed a bill. What fact is still needed before stating it became law? Use Constitution Article I (1787) to identify the governing ru"
+          "The report recommends passage with an amendment.",
+          "The House and Senate passage records show two distinct decisions.",
+          "Public Law 117-108 dates the final legal action."
         ]
       },
       "investigationKind": "gallery",
       "references": [
         {
-          "title": "Constitution Article I",
+          "title": "U.S. Constitution, Article I, §§2–3 and 7–8",
           "creator": "Constitutional Convention",
           "date": "1787",
-          "type": "Primary",
+          "type": "Primary government record",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "summary": "Article I gives legislative power to a bicameral Congress; a law's passage requires multiple institutional stages."
+          "summary": "Article I establishes the two chambers, sets representation and terms, and assigns powers including establishing post offices and post roads. Section 7 governs presentment."
         },
         {
-          "title": "How Our Laws Are Made",
-          "creator": "U.S. House of Representatives",
-          "date": "Modern guide",
-          "type": "Secondary",
-          "url": "https://www.house.gov/the-house-explained/the-legislative-process",
-          "summary": "The House explains committee, chamber, reconciliation and presentation procedures; a guide describes legal procedure but not why any specific bill passes."
+          "title": "House Report 117-89, Part 1, H.R. 3076 recommendation",
+          "creator": "House Committee on Oversight and Reform",
+          "date": "July 16, 2021",
+          "type": "Primary government record",
+          "url": "https://www.govinfo.gov/content/pkg/CRPT-117hrpt89/pdf/CRPT-117hrpt89-pt1.pdf",
+          "summary": "The committee recommended that the House pass H.R. 3076 with an amendment."
         },
         {
-          "title": "Congressional Oversight",
-          "creator": "Congressional Research Service / Congress",
-          "date": "Modern research",
-          "type": "Secondary",
-          "url": "https://www.congress.gov/crs-products",
-          "summary": "Oversight can involve hearings, investigations and information demands. Congress's authority is subject to constitutional and statutory limits."
+          "title": "House Roll Call 38, H.R. 3076",
+          "creator": "Clerk of the U.S. House of Representatives",
+          "date": "February 8, 2022",
+          "type": "Primary government record",
+          "url": "https://clerk.house.gov/Votes/202238",
+          "summary": "The House passed H.R. 3076 by 342 votes to 92."
+        },
+        {
+          "title": "Senate Roll Call 69, motion on H.R. 3076",
+          "creator": "Secretary of the U.S. Senate",
+          "date": "March 7, 2022",
+          "type": "Primary government record",
+          "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00069.htm",
+          "summary": "The Senate agreed to end debate on H.R. 3076 by 74 votes to 17."
+        },
+        {
+          "title": "Senate Roll Call 71, H.R. 3076",
+          "creator": "Secretary of the U.S. Senate",
+          "date": "March 8, 2022",
+          "type": "Primary government record",
+          "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00071.htm",
+          "summary": "The Senate passed H.R. 3076 by 79 votes to 19."
+        },
+        {
+          "title": "Public Law 117-108, Postal Service Reform Act of 2022",
+          "creator": "United States Congress",
+          "date": "April 6, 2022",
+          "type": "Primary government record",
+          "url": "https://www.govinfo.gov/app/details/PLAW-117publ108",
+          "summary": "H.R. 3076 became Public Law 117-108 when the president signed it."
         }
       ],
       "isPresidentsGame": false,
@@ -1501,7 +1539,41 @@
         "How a Bill Becomes a Law · Crash Course #9",
         "66f4-NKEYz4",
         0
-      ]
+      ],
+      "conceptQuestion": "What should you verify before calling a House-passed bill an enacted law?",
+      "marylandAlignment": {
+        "code": "GOV.2.1.a",
+        "page": 14,
+        "objective": "Trace a federal bill through committee consideration, floor passage, bicameral agreement, and presidential action.",
+        "prompt": "Build a four-step timeline for H.R. 3076 from committee recommendation to enactment. Label what each dated record establishes. Explain how the March 7 Senate vote differs from the March 8 vote.",
+        "criteria": "Identify committee recommendation, House passage, Senate passage, and enactment. Cite the vote question when distinguishing cloture from passage, and cite the public law number and date.",
+        "sources": [
+          {
+            "title": "U.S. Constitution, Article I, §§2–3 and 7–8",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          {
+            "title": "House Report 117-89, Part 1, H.R. 3076 recommendation",
+            "url": "https://www.govinfo.gov/content/pkg/CRPT-117hrpt89/pdf/CRPT-117hrpt89-pt1.pdf"
+          },
+          {
+            "title": "House Roll Call 38, H.R. 3076",
+            "url": "https://clerk.house.gov/Votes/202238"
+          },
+          {
+            "title": "Senate Roll Call 69, motion on H.R. 3076",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00069.htm"
+          },
+          {
+            "title": "Senate Roll Call 71, H.R. 3076",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00071.htm"
+          },
+          {
+            "title": "Public Law 117-108, Postal Service Reform Act of 2022",
+            "url": "https://www.govinfo.gov/app/details/PLAW-117publ108"
+          }
+        ]
+      }
     },
     "congressional-representation-and-oversight": {
       "title": "Congressional Representation and Oversight",
@@ -1509,18 +1581,18 @@
       "unitTitle": "The Legislative Branch",
       "seq": 3,
       "total": 3,
-      "essential": "How can we use credible sources and constitutional reasoning to investigate congressional representation and oversight?",
+      "essential": "How do local, state, and national lawmakers make decisions and check how services are carried out?",
       "paragraphs": [
-        "Congress represents constituents through lawmaking, appropriations, oversight and casework. Committees may hold hearings and request information from executive agencies. Oversight investigates whether public programs follow law and use resources appropriately; it is not automatically evidence of misconduct.",
-        "Representatives balance constituent interests, party positions, deliberation and the practical work of lawmaking. Congressional oversight includes hearings, document requests, budget authority and investigation, but the legal basis and limits of particular requests matter. Compare a public committee hearing with an agency report, distinguishing political claims from documented findings. Students should distinguish an allegation, testimony, an investigative finding and an enacted policy response. A witness may have relevant experience but a limited view. The constitutional and statutory boundaries of congressional investigations also matter.",
-        "A congressional committee hearing may expose misconduct, but allegations offered by witnesses do not automatically become proven facts. Compare a hearing record with an independent audit or agency response. Identify the committee's jurisdiction, what Congress can investigate, and what separate actions would be needed to change the law or prosecute wrongdoing."
+        "Congress exercises national powers, including authority to establish post offices and post roads. Maryland’s General Assembly sets state law and makes decisions about the statewide budget. Charles County’s commissioners raise revenue for county operating and capital budgets and adopt local measures. Each body serves a different jurisdiction. A service problem can involve several levels, so start by identifying which body has authority over the specific decision.",
+        "Legislatures can also examine how laws and programs are carried out. In August 2020 a House committee questioned Postmaster General Louis DeJoy about mail delivery. The hearing transcript identifies the witness, the questions, and the answers. The Postal Service inspector general separately studied performance data. Its October report found a decline beginning in July 2020 and identified operational changes and pandemic-related staffing constraints as contributing factors.",
+        "A hearing, an audit, and a law document three different actions. The hearing shows legislative scrutiny. The audit investigates agency performance. The Postal Service Reform Act records a later policy change. Use dated records to evaluate what happened. To judge effects of the 2022 law, start with service figures measured after enactment and compare them with an appropriate baseline."
       ],
       "activity": "Congressional Representation and Oversight · Civic Evidence and Decision Lab",
-      "task": "Select an actual congressional committee hearing and identify witnesses, sworn or unsworn evidence, and oversight jurisdiction. Compare testimony with a separate agency or audit record before judging the claim.",
+      "task": "Assign national postal policy, Maryland’s statewide budget, and the county operating budget to the bodies with authority over them. Then explain one difference between what the 2020 postal hearing and audit can establish, and name evidence you would use to evaluate the 2022 law.",
       "investigation": [
-        "Identify Congress's legislative and oversight responsibilities from Article I and an institutional committee source.",
-        "Distinguish a specific hearing witness's allegation from corroborated facts and the committee's potential policy response.",
-        "Select an actual congressional committee hearing and identify witnesses, sworn or unsworn evidence, and oversight jurisdiction. Compare testimony with a separate agency or audit record before judging the claim."
+        "Use the three government sources to match postal policy and the two budgets to the appropriate bodies.",
+        "Compare one issue raised in the House hearing with the type of evidence used by the postal inspector general.",
+        "Choose a measurable outcome and a comparison period for evaluating the law."
       ],
       "options": [
         "Compare testimony with audited records and agency responses before reaching a conclusion.",
@@ -1530,10 +1602,10 @@
       "correct": 0,
       "depth": "Grade 10 civic reasoning · constitutional analysis, source interpretation, civil argument and policy evaluation",
       "vocabulary": [
-        "bicameral",
-        "committee",
+        "jurisdiction",
         "oversight",
-        "veto"
+        "audit",
+        "baseline"
       ],
       "checks": [
         {
@@ -1566,49 +1638,65 @@
       ],
       "visual": {
         "labels": [
-          "Constitutional or legal basis",
-          "Public decision and actors",
-          "Effects and competing claims"
+          "Jurisdiction",
+          "Oversight",
+          "Outcomes"
         ],
         "descriptions": [
-          "Congress represents constituents through lawmaking, appropriations, oversight and casework. Committees may hold hearings and request information from executive agencies. Oversight inves",
-          "Students should distinguish an allegation, testimony, an investigative finding and an enacted policy response. A witness may have relevant experience but a limited view. The constitutio",
-          "Civic investigation: A hearing witness alleges misuse of funds. What is the best next step? Use Constitution Article I (1787) to identify the governing rule, then compare it with How Ou"
+          "Congress, Maryland lawmakers, and county commissioners act at different levels.",
+          "A hearing records testimony. An audit examines records and performance.",
+          "An evaluation needs evidence from the period after a policy takes effect."
         ]
       },
       "investigationKind": "council",
       "references": [
         {
-          "title": "Constitution Article I",
+          "title": "U.S. Constitution, Article I, §§2–3 and 7–8",
           "creator": "Constitutional Convention",
           "date": "1787",
-          "type": "Primary",
+          "type": "Primary government record",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "summary": "Article I gives legislative power to a bicameral Congress; a law's passage requires multiple institutional stages."
+          "summary": "Article I establishes the two chambers, sets representation and terms, and assigns powers including establishing post offices and post roads. Section 7 governs presentment."
         },
         {
-          "title": "How Our Laws Are Made",
-          "creator": "U.S. House of Representatives",
-          "date": "Modern guide",
-          "type": "Secondary",
-          "url": "https://www.house.gov/the-house-explained/the-legislative-process",
-          "summary": "The House explains committee, chamber, reconciliation and presentation procedures; a guide describes legal procedure but not why any specific bill passes."
+          "title": "About the Maryland General Assembly, composition and functions",
+          "creator": "Maryland General Assembly",
+          "date": "Institutional overview",
+          "type": "Official institutional overview",
+          "url": "https://mgaleg.maryland.gov/mgawebsite/Information/Text/about_mga",
+          "summary": "Maryland’s legislature has a Senate and a House of Delegates. It describes 47 legislative districts, 47 senators, and 141 delegates, and lists lawmaking and budget responsibilities."
         },
         {
-          "title": "Congressional Oversight",
-          "creator": "Congressional Research Service / Congress",
-          "date": "Modern research",
-          "type": "Secondary",
-          "url": "https://www.congress.gov/crs-products",
-          "summary": "Oversight can involve hearings, investigations and information demands. Congress's authority is subject to constitutional and statutory limits."
+          "title": "Board of Charles County Commissioners, responsibilities",
+          "creator": "Charles County Government",
+          "date": "Institutional overview",
+          "type": "Official institutional overview",
+          "url": "https://www.charlescountymd.gov/government/charles-county-commissioners",
+          "summary": "The county commissioners adopt local measures and raise revenue to fund the county’s operating and capital budgets."
         },
         {
-          "title": "Types of Committee Hearings",
-          "creator": "Congressional Research Service",
-          "date": "Current revised congressional procedural report",
-          "url": "https://www.congress.gov/crs_external_products/RS/PDF/98-317/98-317.19.pdf",
-          "type": "Secondary institutional report",
-          "summary": "Distinguishes legislative, oversight and investigative hearings; testimony is not automatically proven factual."
+          "title": "Protecting the Timely Delivery of Mail, Medicine, and Mail-In Ballots",
+          "creator": "House Committee on Oversight and Reform",
+          "date": "August 24, 2020",
+          "type": "Primary government record",
+          "url": "https://www.govinfo.gov/app/details/CHRG-116hhrg41938",
+          "summary": "The committee took testimony from Postmaster General Louis DeJoy on mail service."
+        },
+        {
+          "title": "Operational Changes to Mail Delivery, audit 20-292-R21",
+          "creator": "U.S. Postal Service Office of Inspector General",
+          "date": "October 19, 2020",
+          "type": "Primary audit report",
+          "url": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/20-292-R21.pdf",
+          "summary": "The audit reported declining service performance beginning in July 2020 and identified operational changes and pandemic-related employee availability as contributing factors."
+        },
+        {
+          "title": "Public Law 117-108, Postal Service Reform Act of 2022",
+          "creator": "United States Congress",
+          "date": "April 6, 2022",
+          "type": "Primary government record",
+          "url": "https://www.govinfo.gov/app/details/PLAW-117publ108",
+          "summary": "H.R. 3076 became Public Law 117-108 when the president signed it."
         }
       ],
       "isPresidentsGame": false,
@@ -1616,7 +1704,41 @@
         "Congressional Decisions · Crash Course Government #10",
         "ZT9ipQdYL-s",
         0
-      ]
+      ],
+      "conceptQuestion": "How should lawmakers evaluate a claim made by a hearing witness?",
+      "marylandAlignment": {
+        "code": "GOV.2.1.b",
+        "page": 14,
+        "objective": "Compare legislative responsibilities at three levels and distinguish federal oversight evidence from proof of policy results.",
+        "prompt": "Assign national postal policy, Maryland’s statewide budget, and the county operating budget to the bodies with authority over them. Then explain one difference between what the 2020 postal hearing and audit can establish, and name evidence you would use to evaluate the 2022 law.",
+        "criteria": "Name the three institutions and their jurisdictions. Explain what testimony and audited data each contribute. Choose an outcome measure and explain when it would need to be collected.",
+        "sources": [
+          {
+            "title": "U.S. Constitution, Article I, §§2–3 and 7–8",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          {
+            "title": "About the Maryland General Assembly, composition and functions",
+            "url": "https://mgaleg.maryland.gov/mgawebsite/Information/Text/about_mga"
+          },
+          {
+            "title": "Board of Charles County Commissioners, responsibilities",
+            "url": "https://www.charlescountymd.gov/government/charles-county-commissioners"
+          },
+          {
+            "title": "Protecting the Timely Delivery of Mail, Medicine, and Mail-In Ballots",
+            "url": "https://www.govinfo.gov/app/details/CHRG-116hhrg41938"
+          },
+          {
+            "title": "Operational Changes to Mail Delivery, audit 20-292-R21",
+            "url": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/20-292-R21.pdf"
+          },
+          {
+            "title": "Public Law 117-108, Postal Service Reform Act of 2022",
+            "url": "https://www.govinfo.gov/app/details/PLAW-117publ108"
+          }
+        ]
+      }
     },
     "the-powers-of-the-president": {
       "title": "The Powers of the President",

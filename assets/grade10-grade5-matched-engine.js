@@ -26,6 +26,17 @@ Object.assign(vocabularyGuide, {
  "proposal": "the formal recommendation of a constitutional amendment under Article V",
  "judicial interpretation": "a court’s explanation of how a law or constitutional provision applies"
 });
+Object.assign(vocabularyGuide, {
+ "bicameral": "having two legislative chambers",
+ "committee": "a group of lawmakers who work on assigned subjects or responsibilities",
+ "jurisdiction": "the area, subject, or people over which a government body has authority",
+ "roll call": "a recorded vote that identifies how individual lawmakers voted",
+ "cloture": "a Senate procedure for limiting debate on a pending matter",
+ "presentment": "sending a bill approved by both houses to the president for action",
+ "oversight": "legislative review of how laws and public programs are carried out",
+ "audit": "a systematic examination of records or performance",
+ "baseline": "a starting measure used to compare later changes"
+});
 const fieldTrips={"9.1":[["National Archives education","https://www.archives.gov/education"],["Library of Congress classroom resources","https://www.loc.gov/classroom-materials/"]],"9.2":[["National Archives education","https://www.archives.gov/education"],["Library of Congress classroom resources","https://www.loc.gov/classroom-materials/"]],"9.3":[["National Archives education","https://www.archives.gov/education"],["Library of Congress classroom resources","https://www.loc.gov/classroom-materials/"]],"9.4":[["National Archives education","https://www.archives.gov/education"],["Library of Congress classroom resources","https://www.loc.gov/classroom-materials/"]],"9.5":[["National Archives education","https://www.archives.gov/education"],["Library of Congress classroom resources","https://www.loc.gov/classroom-materials/"]],"9.6":[["National Archives education","https://www.archives.gov/education"],["Library of Congress classroom resources","https://www.loc.gov/classroom-materials/"]],"9.7":[["National Archives education","https://www.archives.gov/education"],["Library of Congress classroom resources","https://www.loc.gov/classroom-materials/"]],"9.8":[["National Archives education","https://www.archives.gov/education"],["Library of Congress classroom resources","https://www.loc.gov/classroom-materials/"]],"9.9":[["National Archives education","https://www.archives.gov/education"],["Library of Congress classroom resources","https://www.loc.gov/classroom-materials/"]],"9.10":[["National Archives education","https://www.archives.gov/education"],["Library of Congress classroom resources","https://www.loc.gov/classroom-materials/"]],"9.11":[["National Archives education","https://www.archives.gov/education"],["Library of Congress classroom resources","https://www.loc.gov/classroom-materials/"]]};
 const S=(id,color,kicker,title,body)=>'<section class="g5-panel g5-color-'+color+'" id="'+id+'"><div class="g5-kicker">'+kicker+'</div><h2>'+title+'</h2>'+body+'</section>';
 const D=(title,body)=>'<details><summary>'+title+'</summary><div class="g5-detail">'+body+'</div></details>';
@@ -222,5 +233,5 @@ function wire(d){
  QA("[data-source-good]").forEach(b=>b.onclick=()=>{const ok=b.dataset.sourceGood==="true";Q("#g5-source-result").textContent=ok?"Correct. Corroboration and missing perspectives matter.":"Review historical sourcing. Context matters more than confidence.";assess("reliability",ok,b)});
  Q("#g5-copy").onclick=()=>{const txt=Q("#g5-written").value,o=Q("#g5-copy-result");if(!txt.trim()){o.textContent="Write a response first.";return}if(navigator.clipboard&&isSecureContext)navigator.clipboard.writeText(txt).then(()=>o.textContent="Copied.").catch(()=>o.textContent="Select text manually.");else{Q("#g5-written").select();o.textContent="Selected. Copy using your device."}};
 }
-fetch(root+"assets/grade10-grade5-matched-data.json?v=20261128-constitution").then(r=>{if(!r.ok)throw Error("Data unavailable");return r.json()}).then(all=>{if(!all.lessons[slug])throw Error("Lesson missing");build(all.lessons[slug],all)}).catch(err=>{console.error(err);const target=page.querySelector(".etp-preview-label");if(target)target.textContent="Lesson content unavailable. Refresh or return to course.";});
+fetch(root+"assets/grade10-grade5-matched-data.json?v=20261128-legislative-branch").then(r=>{if(!r.ok)throw Error("Data unavailable");return r.json()}).then(all=>{if(!all.lessons[slug])throw Error("Lesson missing");build(all.lessons[slug],all)}).catch(err=>{console.error(err);const target=page.querySelector(".etp-preview-label");if(target)target.textContent="Lesson content unavailable. Refresh or return to course.";});
 })();

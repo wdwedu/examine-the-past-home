@@ -289,7 +289,7 @@ async function checkMixedFormat(page, data) {
     assert.ok(await page.getByRole("heading", { name: "Document A · Treaty of Paris" }).isVisible());
   }
 
-  if (["10.1", "10.2"].includes(data.id)) {
+  if (["10.1", "10.2", "10.3"].includes(data.id)) {
     assert.ok(await page.locator("#performance").getByText(data.writing, { exact: true }).isVisible());
     for (const source of data.sources) {
       assert.ok(await page.getByRole("heading", { name: source.label, exact: true }).isVisible());
@@ -474,6 +474,8 @@ try {
               "Document D · Seventeenth Amendment");
             await checkGrade10Alignment(page, "10.2", ["GOV.1.2.d", "GOV.1.3.a", "GOV.1.3.b", "GOV.1.3.c"],
               "Document D · Marbury v. Madison");
+            await checkGrade10Alignment(page, "10.3", ["GOV.2.1.a", "GOV.2.1.a", "GOV.2.1.b"],
+              "Document D · Postal oversight audit");
             assert.deepEqual(errors, [], "Grade 10 lesson browser errors");
           }
           if (grade === 11) {
