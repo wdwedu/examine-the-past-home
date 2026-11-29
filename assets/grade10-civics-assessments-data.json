@@ -195,174 +195,187 @@
         {
           "title": "The Constitutional Convention",
           "slug": "the-constitutional-convention",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate the constitutional convention?",
-          "task": "Build a source-backed civic argument"
+          "essential": "What problems did the delegates try to solve in 1787, and who gained power from their decisions?",
+          "task": "Use Article VIII of the Articles and Article I, Section 8 of the Constitution to explain how the financing of common expenses changed. Then use Article I, Section 2 to explain one consequence of the apportionment rule for people who could not vote."
         },
         {
           "title": "Federalism and Separation of Powers",
           "slug": "federalism-and-separation-of-powers",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate federalism and separation of powers?",
-          "task": "Build a source-backed civic argument"
+          "essential": "How can we tell which level and which branch of government can act?",
+          "task": "Use the Constitution and Tenth Amendment to classify four actions: Congress regulates interstate shipments, a state runs public schools, both levels levy taxes, and a state attempts to make a treaty. Then explain which level and branch would act if a federal court heard a shipping dispute and when federal law would have priority."
         },
         {
           "title": "Checks and Balances",
           "slug": "checks-and-balances",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate checks and balances?",
-          "task": "Build a source-backed civic argument"
+          "essential": "When can one branch prevent another branch’s decision from taking effect?",
+          "task": "Use Article I, Section 7 to explain what happens when the House reaches the override threshold but the Senate falls short. Compare that check with the kind of limit the Court applied in Marbury. Explain one benefit or cost of requiring multiple institutions to act."
         },
         {
           "title": "Constitutional Change and Interpretation",
           "slug": "constitutional-change-and-interpretation",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate constitutional change and interpretation?",
-          "task": "Build a source-backed civic argument"
+          "essential": "How does changing the Constitution’s wording differ from changing how its rules are applied?",
+          "task": "Map both Article V proposal routes and identify the shared ratification threshold. Compare one Article V rule with Article XIII of the Articles. Explain why Marbury is an example of interpretation and give one reason the framers might have required broad support for formal change."
         }
       ],
       "sources": [
         {
-          "label": "Document A · Constitution — Articles I–III",
-          "title": "Constitution — Articles I–III",
+          "label": "Document A · Articles of Confederation",
+          "title": "Articles of Confederation, Articles V, VIII and XIII",
+          "creator": "Continental Congress",
+          "date": "Adopted 1777; effective 1781",
+          "url": "https://www.archives.gov/milestone-documents/articles-of-confederation",
+          "sourceUrl": "https://www.archives.gov/milestone-documents/articles-of-confederation",
+          "sourceType": "Primary founding document",
+          "excerpt": "Each state had one vote in Congress. States supplied the common treasury and their legislatures levied the taxes for their shares. Altering the Articles required approval by Congress and every state legislature.",
+          "limitation": "The text assigns obligations. Treasury or state records would show how much states paid.",
+          "lessonContext": "Compare Article VIII with the taxing power in Document B."
+        },
+        {
+          "label": "Document B · U.S. Constitution",
+          "title": "U.S. Constitution, Article I, §§1–3 and 7–10; Articles II, III, V and VI",
           "creator": "Constitutional Convention",
           "date": "1787",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
           "sourceUrl": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "sourceType": "Primary historical text",
-          "excerpt": "The articles distribute legislative, executive and judicial powers; constitutional powers and actual institutional influence should be examined separately.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Delegates met in Philadelphia in 1787 after difficulties under the Articles of Confederation. They debated representation, federal powers, slavery and the balance between national and state authority. The Connecticut Compromise helped create different representation rules for the House and Senate, while the Three-Fifths Clause strengthened slaveholding states' representation without granting enslaved people political rights."
+          "sourceType": "Primary founding document",
+          "excerpt": "Congress received taxing power, the House and Senate used different representation rules, and the president received a veto subject to override. The text also establishes the branches, sets procedures for amendments, and gives constitutional federal law priority over conflicting state law.",
+          "limitation": "The original text records the rules adopted in 1787. Evidence from cases, votes, or later amendments shows how specific rules were applied or changed.",
+          "lessonContext": "Use Article I for representation, taxes and vetoes, Article V for amendment, and Article VI for supremacy."
         },
         {
-          "label": "Document B · Federalist No. 51",
-          "title": "Federalist No. 51",
-          "creator": "James Madison (under the name Publius)",
-          "date": "1788",
-          "url": "https://guides.loc.gov/federalist-papers/text-51-60",
-          "sourceUrl": "https://guides.loc.gov/federalist-papers/text-51-60",
-          "sourceType": "Primary historical text",
-          "excerpt": "Madison defended checks among branches; this is an argument for ratification, not proof that checks always work as designed.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Federalism divides responsibilities between national and state governments, while separation of powers distributes federal authority among legislative, executive and judicial branches. These are different arrangements. Congress legislates within constitutional authority; the president executes federal law; federal courts resolve cases within their jurisdiction."
-        },
-        {
-          "label": "Document C · Bill of Rights",
-          "title": "Bill of Rights",
-          "creator": "U.S. Congress / ratifying states",
-          "date": "1789–1791",
+          "label": "Document C · Tenth Amendment",
+          "title": "Bill of Rights, Tenth Amendment",
+          "creator": "U.S. Congress and ratifying states",
+          "date": "1791",
           "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
           "sourceUrl": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
-          "sourceType": "Primary historical text",
-          "excerpt": "The first ten amendments set protections and constraints on federal power; later amendments and case law shaped their application.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Checks and balances give institutions ways to limit other institutions while performing their own assigned responsibilities. The president may veto legislation; Congress may override a veto by the required supermajority; the Senate exercises advice-and-consent powers for certain appointments and treaties. Courts may review governmental actions in cases properly before them."
+          "sourceType": "Primary constitutional amendment",
+          "excerpt": "Powers neither delegated to the United States nor prohibited to the states are reserved to the states or the people.",
+          "limitation": "The reservation rule alone cannot settle whether a specific federal policy is within a delegated power.",
+          "lessonContext": "Read this alongside the delegated powers in Document B."
+        },
+        {
+          "label": "Document D · Marbury v. Madison",
+          "title": "Marbury v. Madison, opinion on original jurisdiction and conflicting laws",
+          "creator": "U.S. Supreme Court, Chief Justice John Marshall",
+          "date": "1803",
+          "url": "https://www.archives.gov/milestone-documents/marbury-v-madison",
+          "sourceUrl": "https://www.archives.gov/milestone-documents/marbury-v-madison",
+          "sourceType": "Primary judicial opinion",
+          "excerpt": "The Court declined to order delivery of Marbury’s commission. It concluded that Congress could not expand the Court’s original jurisdiction beyond the Constitution and applied the Constitution over a conflicting statutory provision.",
+          "limitation": "The ruling concerns the Court’s authority to issue a particular order in a case brought directly to it.",
+          "lessonContext": "Compare the statutory provision discussed in the opinion with the Constitution’s limits on original jurisdiction."
         }
       ],
       "questions": [
         {
-          "prompt": "Which evidence best supports a nuanced evaluation of the Constitutional Convention?",
+          "prompt": "A state falls behind on its share of common expenses. Which comparison best explains what changed from Document A to Document B?",
           "choices": [
-            "Read only a modern summary of the word compromise.",
-            "Compare proposed plans, convention debates and the final compromises, noting who had no seat in the debates.",
-            "Treat the finished Constitution as proof that delegates never disagreed."
-          ],
-          "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A state and federal rule conflict over a regulated issue. What must a student establish first?",
-          "choices": [
-            "Identify the constitutional authority for each rule and whether the federal rule is valid in the relevant field.",
-            "Assume state policy automatically wins because schools are local.",
-            "Assume every federal announcement overrides the Constitution."
+            "Document B allows Congress to levy federal taxes; Document A relied on state legislatures to levy their shares.",
+            "Document B transfers control of all taxes to the courts; Document A assigned it to Congress.",
+            "Document B requires the states to approve every federal tax; Document A allowed the president to collect it."
           ],
           "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "Article VIII put collection of each state’s share under its legislature. Article I, Section 8 grants federal taxing power to Congress."
         },
         {
-          "prompt": "Congress wants to enact a bill despite a presidential veto. What demonstrates the constitutional check?",
+          "prompt": "Under the original Constitution, how did including three-fifths of the enslaved population affect representation?",
           "choices": [
-            "The Supreme Court must rewrite the bill before a vote.",
-            "The vice president alone can sign the vetoed bill into law.",
-            "Both houses can attempt a two-thirds override under Article I."
-          ],
-          "answer": 2,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A proposal would directly change the constitutional text. Which path is appropriate?",
-          "choices": [
-            "Require only a presidential press release and no ratification.",
-            "Follow the amendment procedures in Article V rather than treating an ordinary statute as a textual amendment.",
-            "Have one federal judge rewrite the Constitution without a case."
+            "It gave enslaved people a direct vote for House members.",
+            "It increased House representation for states with slavery compared with excluding enslaved residents from the count.",
+            "It increased the number of Senate seats for states with larger enslaved populations."
           ],
           "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "Article I, Section 2 applied the count to House apportionment. It gave enslaved people no voting rights."
         },
         {
-          "prompt": "A proposed reform changes the actual words of the federal Constitution. Which action is required?",
+          "prompt": "A federal and state shipping rule demand opposite conduct. What should a court determine before giving the federal rule priority?",
           "choices": [
-            "A presidential order that is published once.",
-            "Article V proposal and ratification procedures.",
-            "A simple committee vote in the House."
-          ],
-          "answer": 1,
-          "explain": "Formal amendment is distinct from legislation or interpretation."
-        },
-        {
-          "prompt": "Which fact best distinguishes federalism from separation of powers?",
-          "choices": [
-            "They are names for the same power held by judges alone.",
-            "Federalism means the president controls all state legislatures.",
-            "Federalism divides authority between national and state levels; separation allocates roles among branches."
+            "Whether the state rule was enacted after the federal rule.",
+            "Whether the state also has a legislature and a court system.",
+            "Whether the federal rule rests on valid federal authority and applies to the dispute."
           ],
           "answer": 2,
-          "explain": "The arrangements distribute power in different directions."
+          "explain": "Article VI gives priority to valid federal law in a conflict. The Tenth Amendment helps frame the question of delegated authority."
+        },
+        {
+          "prompt": "Both houses pass a bill. After a veto, the House reaches the override threshold but the Senate falls short. What follows?",
+          "choices": [
+            "The veto stands because both chambers must reach the threshold.",
+            "The override succeeds if the combined count reaches two-thirds.",
+            "The original majority in the Senate is enough for an override."
+          ],
+          "answer": 0,
+          "explain": "Article I, Section 7 requires the supermajority in each chamber."
+        },
+        {
+          "prompt": "A proposed reform would change the wording of the Constitution. Which process can accomplish that?",
+          "choices": [
+            "A federal court publishes a new interpretation of the existing provision.",
+            "An Article V proposal is ratified by three-fourths of the states.",
+            "Congress passes a statute and the president signs it."
+          ],
+          "answer": 1,
+          "explain": "Article V governs formal amendment. A ruling can change how an existing provision applies without amending its text."
+        },
+        {
+          "prompt": "Why did the Supreme Court decline to issue the order at issue in Document D?",
+          "choices": [
+            "It held that all disputes over federal offices belonged in state legislatures.",
+            "It held that the Constitution left original jurisdiction entirely to Congress.",
+            "It concluded the statute could not enlarge the original jurisdiction fixed by the Constitution."
+          ],
+          "answer": 2,
+          "explain": "The opinion applied the Constitution when the statutory provision and the constitutional rule were in conflict."
         }
       ],
       "matchingOptions": [
-        "Constitution — Articles I–III",
-        "Federalist No. 51",
-        "Bill of Rights"
+        "Document D · Marbury v. Madison",
+        "Document A · Articles of Confederation",
+        "Document C · Tenth Amendment"
       ],
       "matchingPrompts": [
         {
-          "prompt": "Which original text assigns legislative, executive and judicial authority?",
-          "answer": 0
-        },
-        {
-          "prompt": "Which essay defends institutional checks against concentrations of power during the ratification debate?",
+          "prompt": "Which source assigns the levying of taxes for each state’s share to that state’s legislature?",
           "answer": 1
         },
         {
-          "prompt": "Which adopted amendments provide early explicit protections against federal governmental action?",
+          "prompt": "Which source describes how powers neither delegated nor prohibited are reserved?",
           "answer": 2
+        },
+        {
+          "prompt": "Which source shows a court applying a constitutional jurisdiction rule over a conflicting statute?",
+          "answer": 0
         }
       ],
-      "inquiryPrompt": "A proposal changes the written Constitution while another only changes the application of an existing clause. Which institutions and procedures distinguish those paths?",
+      "inquiryPrompt": "How would you test whether the Constitution addressed a weakness in national funding under the Articles?",
       "inquirySteps": [
-        "Identify a concrete constitutional provision for legislative, executive and judicial powers in Articles I–III.",
-        "Use Federalist No. 51 to compare an advocate's reasoning with the adopted constitutional rules; include the amendment process if textual change is proposed.",
-        "Explain how the relevant check, federal-state division or amendment route would operate in the chosen case."
+        "Explain how the change could affect revenue and identify a record that would show actual collections.",
+        "Compare the actor responsible for levying taxes under each text.",
+        "Identify the problem and locate the funding provisions in both documents."
       ],
       "inquiryAnswers": [
+        2,
         1,
-        0,
-        2
+        0
       ],
       "conclusions": [
-        "A presidential veto can be ignored permanently by a simple majority of the House alone.",
-        "Article V sets constitutional amendment procedures that differ from the passage of an ordinary statute.",
-        "The Constitutional Convention's compromises affected power and representation, including unequal treatment of enslaved people."
+        "Documents A and B use different rules for raising funds for common expenses.",
+        "Document C means every state law takes priority over every federal law.",
+        "Document D describes how a constitutional rule governed the outcome of a dispute over the Court’s authority."
       ],
       "conclusionKey": [
-        false,
         true,
+        false,
         true
       ],
-      "writing": "Evaluate a constitutional dispute using Article I, Article V, and a dated ratification-era source. Identify what changes through an amendment rather than judicial interpretation or an ordinary statute.",
-      "challenge": "Civic Policy Lab: create a nonpartisan brief or mock hearing packet about The Constitution. Identify the decision-making body, make a sourced recommendation, compare at least two affected perspectives, and propose measurable outcomes.",
-      "standards": "Maryland American Government framework: unit-level inquiry and civics skills. Exact edition, indicators and alignment require separate verification.",
-      "framework": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-      "sourceAudit": "Three attributed linked records or official resources, with primary, secondary and collection status labeled per document. These are instructional summaries, not verified verbatim excerpts. Exact standards indicators and historical/legal quotations require source-level editorial confirmation.",
-      "sampleAnswer": "The Constitution attempts to limit concentrated power by distributing responsibilities among institutions and levels of government. Article I gives Congress legislative power, Article II assigns executive power and Article III establishes a federal judicial branch. Federalism adds a distinct division between national and state authority.\n\nFederalist No. 51 is a persuasive ratification-era argument for institutional checks, not a neutral measurement of how the new system would work. Its argument should be compared with the actual text of the Constitution, including vetoes, appointments and the relationship between federal and state powers.\n\nA critic could argue that such divisions delay decisions even when a proposal is popular. Delay is a real possible cost, but the design also aims to make important actions answerable to several institutions. The Bill of Rights later specified constraints that popular majorities also must respect.\n\nThe more defensible conclusion is that the constitutional structure creates mechanisms for accountability rather than guaranteeing perfect balance. A student should examine a specific conflict, identify each actor's legal power and evaluate how the checks operated in practice."
+      "writing": "Did the Constitution address the Confederation’s funding problem while placing workable limits on federal power? Compare Article VIII of Document A with Article I of Document B. Analyze one limit using Document C or D. Address a plausible drawback and identify a record that could test one claim about how the system worked in practice.",
+      "challenge": "Find one actual veto and follow it through the president’s veto message and the official House and Senate records. Explain where the bill stopped or how it became law. Compare what the voting record proves with what the veto message can tell you.",
+      "standards": "June 2025 Maryland High School American Government Framework, pp. 11–12. Selected tasks assess GOV.1.2.d and GOV.1.3.a–c.",
+      "framework": "https://msde.maryland.gov/media/17919#page=11",
+      "sourceAudit": "Compare Articles V, VIII and XIII of the Confederation with Constitution Articles I, II, III, V and VI. Use the Tenth Amendment for reserved powers and the Marbury opinion for the dispute over original jurisdiction. The cards give teaching summaries of linked primary records.",
+      "sampleAnswer": "The Constitution addressed the Confederation’s funding problem by giving Congress its own taxing power. Article VIII of the Articles relied on each state legislature to levy the taxes for its share of common expenses. Under Article I, Section 8, Congress could levy federal taxes. That reduced the national government’s reliance on each state to raise the needed money.\n\nA national power can still have limits. In Marbury, the Court treated the Constitution’s allocation of original jurisdiction as controlling when a statute conflicted with it. That shows Congress could have substantial authority in one area, such as taxation, while remaining subject to constitutional limits in another.\n\nA critic might worry that federal taxation weakened state control over revenue decisions. The gain was a national government better able to support common expenses.\n\nThe texts show who had authority. To test whether the change helped in practice, I would compare state payments toward Confederation expenses with early federal Treasury receipts.",
+      "writingGuide": "a 3–5 paragraph argument comparing an exact rule from Documents A and B, analyzing a limit with Document C or D, and explaining a trade-off and a source limitation"
     },
     "10.3": {
       "id": "10.3",

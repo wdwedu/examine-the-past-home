@@ -161,15 +161,14 @@ async function checkGrade9Alignment(page) {
   console.log("PASS 44 Grade 9 alignments, July Crisis source links, and lesson-to-assessment navigation");
 }
 
-async function checkGrade10Foundations(page) {
+async function checkGrade10Alignment(page, unit, expectedCodes, finalDocument) {
   const response = await fetch(new URL("assets/grade10-grade5-matched-data.json", root));
   assert.ok(response.ok);
   const { lessons } = await response.json();
-  const foundationLessons = Object.entries(lessons).filter(([, lesson]) => lesson.unit === "10.1");
-  assert.equal(foundationLessons.length, 3);
-  const codes = foundationLessons.flatMap(([, lesson]) => lesson.marylandAlignment.code.split(" and "));
-  assert.deepEqual(codes.sort(), ["GOV.1.2.a", "GOV.1.2.b", "GOV.1.2.c", "GOV.1.2.e"]);
-  for (const [slug, lesson] of foundationLessons) {
+  const unitLessons = Object.entries(lessons).filter(([, lesson]) => lesson.unit === unit);
+  assert.equal(unitLessons.length, civics[unit].lessons.length);
+  assert.deepEqual(unitLessons.flatMap(([, lesson]) => lesson.marylandAlignment.code.split(" and ")).sort(), expectedCodes);
+  for (const [slug, lesson] of unitLessons) {
     const url = new URL(`lessons/curriculum/${courses[10]}/${slug}/`, root);
     assert.ok((await page.goto(url.href, { waitUntil: "domcontentloaded" }))?.ok(), slug);
     const alignment = lesson.marylandAlignment;
@@ -177,7 +176,7 @@ async function checkGrade10Foundations(page) {
     await standards.locator("summary").click();
     assert.ok((await standards.innerText()).includes(alignment.code));
     assert.equal(await standards.getByRole("link", { name: "Open Maryland framework" }).getAttribute("href"),
-      "https://msde.maryland.gov/media/17919#page=11");
+      `https://msde.maryland.gov/media/17919#page=${alignment.page}`);
     const objectives = page.locator("#plan details").filter({ has: page.getByText("Objectives", { exact: true }) });
     await objectives.locator("summary").click();
     assert.ok((await objectives.innerText()).includes(alignment.objective));
@@ -207,12 +206,12 @@ async function checkGrade10Foundations(page) {
     const preview = page.locator(".civic-final-preview");
     await preview.locator("summary").click();
     await Promise.all([
-      page.waitForURL("**/unit-10-1-assessment/"),
-      preview.getByRole("link", { name: "Open the full Unit 10.1 Assessment" }).click(),
+      page.waitForURL(`**/unit-${unit.replace(".", "-")}-assessment/`),
+      preview.getByRole("link", { name: `Open the full Unit ${unit} Assessment` }).click(),
     ]);
-    await page.getByRole("heading", { name: "Document D · Seventeenth Amendment" }).waitFor();
+    await page.getByRole("heading", { name: finalDocument }).waitFor();
   }
-  console.log("PASS Grade 10 foundations readings, four Maryland objectives, exit tickets, and assessment navigation");
+  console.log(`PASS Grade 10 · Unit ${unit} · Maryland objectives, readings, exit tickets, and assessment navigation`);
 }
 
 const worldHistoryResponse = await fetch(new URL("assets/grade11-grade5-matched-data.json", root));
@@ -290,7 +289,7 @@ async function checkMixedFormat(page, data) {
     assert.ok(await page.getByRole("heading", { name: "Document A · Treaty of Paris" }).isVisible());
   }
 
-  if (data.id === "10.1") {
+  if (["10.1", "10.2"].includes(data.id)) {
     assert.ok(await page.locator("#performance").getByText(data.writing, { exact: true }).isVisible());
     for (const source of data.sources) {
       assert.ok(await page.getByRole("heading", { name: source.label, exact: true }).isVisible());
@@ -471,7 +470,10 @@ try {
             assert.deepEqual(errors, [], "Grade 9 lesson browser errors");
           }
           if (grade === 10) {
-            await checkGrade10Foundations(page);
+            await checkGrade10Alignment(page, "10.1", ["GOV.1.2.a", "GOV.1.2.b", "GOV.1.2.c", "GOV.1.2.e"],
+              "Document D · Seventeenth Amendment");
+            await checkGrade10Alignment(page, "10.2", ["GOV.1.2.d", "GOV.1.3.a", "GOV.1.3.b", "GOV.1.3.c"],
+              "Document D · Marbury v. Madison");
             assert.deepEqual(errors, [], "Grade 10 lesson browser errors");
           }
           if (grade === 11) {

@@ -44,8 +44,8 @@
     },
     "10.2": {
       "source": [
-        "Constitution — Articles I–III",
-        "https://www.archives.gov/founding-docs/constitution-transcript"
+        "Articles of Confederation, National Archives",
+        "https://www.archives.gov/milestone-documents/articles-of-confederation"
       ],
       "video": [
         "Separation of Powers and Checks and Balances: Crash Course Government #3",
@@ -781,106 +781,98 @@
       "unitTitle": "The Constitution",
       "seq": 1,
       "total": 4,
-      "essential": "How can we use credible sources and constitutional reasoning to investigate the constitutional convention?",
+      "essential": "What problems did the delegates try to solve in 1787, and who gained power from their decisions?",
       "paragraphs": [
-        "Delegates met in Philadelphia in 1787 after difficulties under the Articles of Confederation. They debated representation, federal powers, slavery and the balance between national and state authority. The Connecticut Compromise helped create different representation rules for the House and Senate, while the Three-Fifths Clause strengthened slaveholding states' representation without granting enslaved people political rights.",
-        "Delegates met in Philadelphia in 1787 after dissatisfaction with the Articles of Confederation. They debated representation, executive authority, federal powers and the relationship between slavery and political apportionment. The Great Compromise established equal state representation in the Senate and population-based House seats. Examine whose interests a compromise protected and whose voices were absent from the convention. The Constitution was written through negotiation and ratification disputes, not unanimous agreement about all problems. Women, enslaved people and most Indigenous nations were not delegates. Historians distinguish constitutional architecture from the unequal participation of the founding era.",
-        "The convention was not a gathering of delegates who agreed on every question. Place the House and Senate compromises in the context of different state interests, then consider the Three-Fifths Clause and who was denied representation. Compare the final Constitution with a documented debate from 1787. An agreement among delegates is not evidence of agreement among everyone governed."
+        "The Constitutional Convention opened in Philadelphia in 1787 as a meeting to revise the Articles of Confederation. Under Article VIII, Congress could approve common expenses, but state legislatures levied the taxes for their shares. If a state did not supply its share, the national government still had bills to pay. The Constitution gave Congress power to levy federal taxes directly under Article I, Section 8.",
+        "Under the Articles each state cast one vote in Congress. The Constitution kept equal state representation in the Senate and tied House seats to an apportionment count. Under the original Three-Fifths Clause, that count included three-fifths of the enslaved population. Compared with leaving enslaved people out of the count, the rule increased the representation of states with slavery while giving enslaved people no vote.",
+        "Compare the enacted rules to see what the delegates chose. The fiscal change reduced dependence on state tax collection. The representation settlement protected equal state standing in one chamber and made population matter in the other. The documents establish the rules. Delegate notes and ratification debates would help explain why particular groups supported them."
       ],
       "activity": "The Constitutional Convention · Civic Evidence and Decision Lab",
-      "task": "Compare the final Article I apportionment rules with evidence of the convention's competing proposals. Explain both the representative structure created and the political advantage slaveholding states obtained.",
+      "task": "Use Article VIII of the Articles and Article I, Section 8 of the Constitution to explain how the financing of common expenses changed. Then use Article I, Section 2 to explain one consequence of the apportionment rule for people who could not vote.",
       "investigation": [
-        "Locate Article I's different rules for Senate and House membership, and identify the rule's original date.",
-        "Compare an attributed convention debate or ratification argument with the final text; identify a delegate's position and whose interests it protected.",
-        "Compare the final Article I apportionment rules with evidence of the convention's competing proposals. Explain both the representative structure created and the political advantage slaveholding states obtained."
+        "Underline the actor responsible for levying taxes in each system.",
+        "Compare state voting under Article V of the Articles with representation in the two chambers.",
+        "Explain how counting enslaved residents affected House representation while leaving those residents without voting power."
       ],
       "options": [
-        "Compare proposed plans, convention debates and the final compromises, noting who had no seat in the debates.",
-        "Treat the finished Constitution as proof that delegates never disagreed.",
-        "Read only a modern summary of the word compromise."
+        "Giving each state two senators",
+        "Giving Congress power to levy federal taxes",
+        "Requiring state legislatures to levy each state’s share"
       ],
-      "correct": 0,
+      "correct": 1,
       "depth": "Grade 10 civic reasoning · constitutional analysis, source interpretation, civil argument and policy evaluation",
       "vocabulary": [
-        "federalism",
-        "separation of powers",
-        "checks and balances",
+        "Articles of Confederation",
+        "levy",
+        "apportionment",
         "ratification"
       ],
       "checks": [
         {
-          "prompt": "Which evidence best supports a nuanced evaluation of the Constitutional Convention?",
+          "prompt": "Which change reduced Congress’s reliance on state tax collection?",
           "options": [
-            "Compare proposed plans, convention debates and the final compromises, noting who had no seat in the debates.",
-            "Treat the finished Constitution as proof that delegates never disagreed.",
-            "Read only a modern summary of the word compromise."
-          ],
-          "answer": 0
-        },
-        {
-          "prompt": "What was the central representation compromise of 1787?",
-          "options": [
-            "A directly elected president for life",
-            "Equal Senate seats by state and population-based House representation",
-            "One state voting equally in both chambers"
+            "Giving each state two senators",
+            "Giving Congress power to levy federal taxes",
+            "Requiring state legislatures to levy each state’s share"
           ],
           "answer": 1
         },
         {
-          "prompt": "Which claim correctly describes the Three-Fifths Clause?",
+          "prompt": "How did the Constitution balance different state interests in representation?",
           "options": [
-            "It granted enslaved people three-fifths of a vote",
-            "It ended slavery in 1787",
-            "It counted three-fifths of enslaved persons for apportionment without granting their political rights"
+            "House seats depended on apportionment and Senate seats were equal by state",
+            "Each state received one vote in both chambers",
+            "Both chambers used only population"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Who benefited politically from the original Three-Fifths Clause?",
+          "options": [
+            "Enslaved residents gained the right to vote",
+            "States with no enslaved residents gained seats because of the clause",
+            "Slaveholding states gained greater representation than under a count excluding enslaved residents"
           ],
           "answer": 2
         }
       ],
       "visual": {
         "labels": [
-          "Constitutional or legal basis",
-          "Public decision and actors",
-          "Effects and competing claims"
+          "State shares",
+          "Federal taxes",
+          "Representation"
         ],
         "descriptions": [
-          "Delegates met in Philadelphia in 1787 after difficulties under the Articles of Confederation. They debated representation, federal powers, slavery and the balance between national and s",
-          "The Constitution was written through negotiation and ratification disputes, not unanimous agreement about all problems. Women, enslaved people and most Indigenous nations were not deleg",
-          "Civic investigation: Which evidence best supports a nuanced evaluation of the Constitutional Convention? Use Constitution — Articles I–III (1787) to identify the governing rule, then co"
+          "State legislatures levied taxes for their shares of common expenses.",
+          "The Constitution gave Congress authority to levy federal taxes.",
+          "The Senate gave states equal seats. House apportionment included three-fifths of the enslaved population."
         ]
       },
       "investigationKind": "gallery",
       "references": [
         {
-          "title": "Constitution — Articles I–III",
+          "title": "Articles of Confederation, Articles V, VIII and XIII",
+          "creator": "Continental Congress",
+          "date": "Adopted 1777; effective 1781",
+          "type": "Primary founding document",
+          "url": "https://www.archives.gov/milestone-documents/articles-of-confederation",
+          "summary": "Each state had one vote in Congress. States supplied the common treasury and their legislatures levied the taxes for their shares. Altering the Articles required approval by Congress and every state legislature."
+        },
+        {
+          "title": "U.S. Constitution, Article I, §§1–3 and 7–10; Articles II, III, V and VI",
           "creator": "Constitutional Convention",
           "date": "1787",
-          "type": "Primary",
+          "type": "Primary founding document",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "summary": "The articles distribute legislative, executive and judicial powers; constitutional powers and actual institutional influence should be examined separately."
+          "summary": "Congress received taxing power, the House and Senate used different representation rules, and the president received a veto subject to override. The text also establishes the branches, sets procedures for amendments, and gives constitutional federal law priority over conflicting state law."
         },
         {
-          "title": "Federalist No. 51",
-          "creator": "James Madison (under the name Publius)",
-          "date": "1788",
-          "type": "Primary",
-          "url": "https://guides.loc.gov/federalist-papers/text-51-60",
-          "summary": "Madison defended checks among branches; this is an argument for ratification, not proof that checks always work as designed."
-        },
-        {
-          "title": "Bill of Rights",
-          "creator": "U.S. Congress / ratifying states",
-          "date": "1789–1791",
-          "type": "Primary",
-          "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
-          "summary": "The first ten amendments set protections and constraints on federal power; later amendments and case law shaped their application."
-        },
-        {
-          "title": "Constitutional Convention debates and Madison's notes",
-          "creator": "James Madison and other convention delegates; Library of Congress context",
-          "date": "May–September 1787",
-          "url": "https://www.loc.gov/exhibits/creating-the-united-states/convention-and-ratification.html",
-          "type": "Period records within historical exhibition",
-          "summary": "Compare deliberation and ratification with the finished document; identify exact item before citing a specific delegate's words."
+          "title": "National Archives, background on the Constitutional Convention",
+          "creator": "National Archives",
+          "date": "Historical overview",
+          "type": "Institutional historical context",
+          "url": "https://www.archives.gov/milestone-documents/constitution",
+          "summary": "Delegates convened in Philadelphia in May 1787 to revise the Articles and turned to drafting a new form of government."
         }
       ],
       "isPresidentsGame": false,
@@ -888,7 +880,29 @@
         "Constitutional Compromises · Crash Course Government #5",
         "kCCmuftyj8A",
         0
-      ]
+      ],
+      "conceptQuestion": "Which change reduced Congress’s reliance on state tax collection?",
+      "marylandAlignment": {
+        "code": "GOV.1.2.d",
+        "page": 11,
+        "objective": "Compare taxation and representation under the Articles and Constitution. Explain which problem the delegates addressed and whose political power the settlement increased.",
+        "prompt": "Use Article VIII of the Articles and Article I, Section 8 of the Constitution to explain how the financing of common expenses changed. Then use Article I, Section 2 to explain one consequence of the apportionment rule for people who could not vote.",
+        "criteria": "Identify who levied taxes under each system and why that mattered. Explain who gained representation from the Three-Fifths Clause and identify who lacked voting power.",
+        "sources": [
+          {
+            "title": "Articles of Confederation, Articles V, VIII and XIII",
+            "url": "https://www.archives.gov/milestone-documents/articles-of-confederation"
+          },
+          {
+            "title": "U.S. Constitution, Article I, §§1–3 and 7–10; Articles II, III, V and VI",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          {
+            "title": "National Archives, background on the Constitutional Convention",
+            "url": "https://www.archives.gov/milestone-documents/constitution"
+          }
+        ]
+      }
     },
     "federalism-and-separation-of-powers": {
       "title": "Federalism and Separation of Powers",
@@ -896,98 +910,91 @@
       "unitTitle": "The Constitution",
       "seq": 2,
       "total": 4,
-      "essential": "How can we use credible sources and constitutional reasoning to investigate federalism and separation of powers?",
+      "essential": "How can we tell which level and which branch of government can act?",
       "paragraphs": [
-        "Federalism divides responsibilities between national and state governments, while separation of powers distributes federal authority among legislative, executive and judicial branches. These are different arrangements. Congress legislates within constitutional authority; the president executes federal law; federal courts resolve cases within their jurisdiction.",
-        "Federalism allocates governmental authority between national and state levels; separation of powers distributes functions among legislative, executive and judicial branches. These are distinct axes of government design. The Supremacy Clause, enumerated powers and Tenth Amendment matter when jurisdictions disagree. Sort a set of decisions by level of government and branch, and identify cases where authority overlaps. Issues such as education, environmental regulation and public safety can involve overlapping jurisdictions. The Supremacy Clause gives valid federal law priority when it conflicts with state law, but not every federal policy is constitutionally authorized. The core inquiry is which level or branch has a particular power and why.",
-        "A school, a state legislature and a federal agency may all be involved in public policy, but they do not exercise the same legal powers. Use Articles I–III and VI to sort the branches from levels of government. Then test a concrete hypothetical conflict against federal constitutional authority and the Tenth Amendment instead of assuming that federal law always wins."
+        "Federalism divides authority between the national and state governments. Separation of powers divides authority among branches. When Congress regulates commerce among the states, Article I assigns a power to the national government. It also tells us which federal branch makes the law. A federal court hearing a dispute about that law is at the same level of government and acts in a different branch.",
+        "Delegated powers are granted to the national government. Reserved powers stay with the states or the people under the Tenth Amendment, subject to constitutional limits. Running a local school system illustrates an area primarily under state and local authority. Levying taxes is a concurrent power because both levels can tax within their authority. Some powers are denied. Article I, Section 10 bars states from making treaties.",
+        "Imagine a valid federal shipping law and a state rule that requires the opposite action for the same shipment. The Supremacy Clause gives the federal law priority in that conflict. In a different case, rules from both levels may operate together. Identify the authority for the federal law and the point of conflict before deciding the result."
       ],
       "activity": "Federalism and Separation of Powers · Civic Evidence and Decision Lab",
-      "task": "Map one hypothetical environmental dispute by federal/state jurisdiction and by the branch taking action. Use Articles I–III, VI and the Tenth Amendment, then distinguish a valid legal conflict from a policy disagreement.",
+      "task": "Use the Constitution and Tenth Amendment to classify four actions: Congress regulates interstate shipments, a state runs public schools, both levels levy taxes, and a state attempts to make a treaty. Then explain which level and branch would act if a federal court heard a shipping dispute and when federal law would have priority.",
       "investigation": [
-        "Identify a federal power in the Constitution and a state authority potentially relevant to a hypothetical environmental rule.",
-        "Apply the Supremacy Clause and Tenth Amendment to the example, explaining why valid legal authority matters before conflict rules.",
-        "Map one hypothetical environmental dispute by federal/state jurisdiction and by the branch taking action. Use Articles I–III, VI and the Tenth Amendment, then distinguish a valid legal conflict from a policy disagreement."
+        "Mark each action’s level and branch before classifying its power.",
+        "Find the commerce and treaty provisions in Article I and the reservation rule in the Tenth Amendment.",
+        "Compare a case where both shipping rules can be followed with one where the rules require opposite conduct."
       ],
       "options": [
-        "Assume state policy automatically wins because schools are local.",
-        "Assume every federal announcement overrides the Constitution.",
-        "Identify the constitutional authority for each rule and whether the federal rule is valid in the relevant field."
+        "A state entering a treaty",
+        "Congress regulating trade among states",
+        "Both federal and state governments levying taxes within their authority"
       ],
       "correct": 2,
       "depth": "Grade 10 civic reasoning · constitutional analysis, source interpretation, civil argument and policy evaluation",
       "vocabulary": [
-        "federalism",
-        "separation of powers",
-        "checks and balances",
-        "ratification"
+        "delegated power",
+        "reserved power",
+        "concurrent power",
+        "denied power",
+        "supremacy"
       ],
       "checks": [
         {
-          "prompt": "A state and federal rule conflict over a regulated issue. What must a student establish first?",
+          "prompt": "Which example shows a concurrent power?",
           "options": [
-            "Assume state policy automatically wins because schools are local.",
-            "Assume every federal announcement overrides the Constitution.",
-            "Identify the constitutional authority for each rule and whether the federal rule is valid in the relevant field."
+            "A state entering a treaty",
+            "Congress regulating trade among states",
+            "Both federal and state governments levying taxes within their authority"
           ],
           "answer": 2
         },
         {
-          "prompt": "Which Constitution provision makes valid federal law supreme over conflicting state law?",
+          "prompt": "Which level and branch is a federal court hearing a shipping dispute?",
           "options": [
-            "Article VI Supremacy Clause",
-            "Article V amendment clause",
-            "First Amendment"
-          ],
-          "answer": 0
-        },
-        {
-          "prompt": "Which distinction is accurate?",
-          "options": [
-            "Federalism separates only executive and judicial officials",
-            "Federalism concerns national/state power; separation of powers concerns branches",
-            "Both terms mean exactly the same institutional design"
+            "State executive",
+            "National judicial",
+            "National legislative"
           ],
           "answer": 1
+        },
+        {
+          "prompt": "Why does a valid federal law prevail when it directly conflicts with a state law?",
+          "options": [
+            "Article VI makes valid federal law supreme",
+            "The Tenth Amendment gives states every power",
+            "Each congressional chamber may override a court on its own"
+          ],
+          "answer": 0
         }
       ],
       "visual": {
         "labels": [
-          "Constitutional or legal basis",
-          "Public decision and actors",
-          "Effects and competing claims"
+          "Level",
+          "Branch",
+          "Conflict"
         ],
         "descriptions": [
-          "Federalism divides responsibilities between national and state governments, while separation of powers distributes federal authority among legislative, executive and judicial branches. ",
-          "Issues such as education, environmental regulation and public safety can involve overlapping jurisdictions. The Supremacy Clause gives valid federal law priority when it conflicts with ",
-          "Civic investigation: A state and federal rule conflict over a regulated issue. What must a student establish first? Use Constitution — Articles I–III (1787) to identify the governing ru"
+          "Federalism distinguishes national from state authority.",
+          "Separation of powers distinguishes the federal lawmaker, executive and courts.",
+          "The Constitution and valid federal law take priority when state law conflicts."
         ]
       },
       "investigationKind": "council",
       "references": [
         {
-          "title": "Constitution — Articles I–III",
+          "title": "U.S. Constitution, Article I, §§1–3 and 7–10; Articles II, III, V and VI",
           "creator": "Constitutional Convention",
           "date": "1787",
-          "type": "Primary",
+          "type": "Primary founding document",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "summary": "The articles distribute legislative, executive and judicial powers; constitutional powers and actual institutional influence should be examined separately."
+          "summary": "Congress received taxing power, the House and Senate used different representation rules, and the president received a veto subject to override. The text also establishes the branches, sets procedures for amendments, and gives constitutional federal law priority over conflicting state law."
         },
         {
-          "title": "Federalist No. 51",
-          "creator": "James Madison (under the name Publius)",
-          "date": "1788",
-          "type": "Primary",
-          "url": "https://guides.loc.gov/federalist-papers/text-51-60",
-          "summary": "Madison defended checks among branches; this is an argument for ratification, not proof that checks always work as designed."
-        },
-        {
-          "title": "Bill of Rights",
-          "creator": "U.S. Congress / ratifying states",
-          "date": "1789–1791",
-          "type": "Primary",
+          "title": "Bill of Rights, Tenth Amendment",
+          "creator": "U.S. Congress and ratifying states",
+          "date": "1791",
+          "type": "Primary constitutional amendment",
           "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
-          "summary": "The first ten amendments set protections and constraints on federal power; later amendments and case law shaped their application."
+          "summary": "Powers neither delegated to the United States nor prohibited to the states are reserved to the states or the people."
         }
       ],
       "isPresidentsGame": false,
@@ -995,7 +1002,25 @@
         "Separation of Powers and Checks and Balances · Crash Course #3",
         "0bf3CwYCxXw",
         0
-      ]
+      ],
+      "conceptQuestion": "Which example shows a concurrent power?",
+      "marylandAlignment": {
+        "code": "GOV.1.3.b",
+        "page": 12,
+        "objective": "Classify delegated, reserved, concurrent and denied powers, then distinguish the level of government from the branch acting.",
+        "prompt": "Use the Constitution and Tenth Amendment to classify four actions: Congress regulates interstate shipments, a state runs public schools, both levels levy taxes, and a state attempts to make a treaty. Then explain which level and branch would act if a federal court heard a shipping dispute and when federal law would have priority.",
+        "criteria": "Correctly classify all four examples. Identify the national judicial branch, cite Article VI, and explain why validity and actual conflict matter.",
+        "sources": [
+          {
+            "title": "U.S. Constitution, Article I, §§1–3 and 7–10; Articles II, III, V and VI",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          {
+            "title": "Bill of Rights, Tenth Amendment",
+            "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+          }
+        ]
+      }
     },
     "checks-and-balances": {
       "title": "Checks and Balances",
@@ -1003,106 +1028,91 @@
       "unitTitle": "The Constitution",
       "seq": 3,
       "total": 4,
-      "essential": "How can we use credible sources and constitutional reasoning to investigate checks and balances?",
+      "essential": "When can one branch prevent another branch’s decision from taking effect?",
       "paragraphs": [
-        "Checks and balances give institutions ways to limit other institutions while performing their own assigned responsibilities. The president may veto legislation; Congress may override a veto by the required supermajority; the Senate exercises advice-and-consent powers for certain appointments and treaties. Courts may review governmental actions in cases properly before them.",
-        "Congress can enact laws and exercise oversight, the president can veto legislation, and federal courts can decide cases within their jurisdiction. None of these powers ensures a particular political outcome. Some actions involve appointments, appropriations and litigation spanning multiple institutions. Build a sequence for a contested executive action and specify the legal process required for each potential check. A check can delay action, force negotiation or protect institutional boundaries. Students should identify the actual power, the actor using it and the conditions under which it operates. Political disagreements are not themselves proof of a constitutional crisis.",
-        "Imagine Congress passes a bill that the president vetoes. Article I does not leave the situation to whichever official is more popular: it provides an override procedure. Trace the votes required in both chambers, and compare that check with the Senate's constitutional role in confirming some appointments. Each check has a distinct purpose and legal basis."
+        "Article I assigns federal legislative power to Congress, Article II assigns executive power to the president, and Article III establishes federal judicial power. Checks and balances connect those separate roles. After Congress passes a bill, the president can return it with objections. Each chamber can reconsider. If two-thirds of the votes cast in each chamber support passage, with a quorum present, Congress can override the veto.",
+        "Consent of the Senate is required for appointments such as Supreme Court justices. In a case within its jurisdiction, a court may also determine whether a law conflicts with the Constitution. In Marbury v. Madison, the Court held that a statutory provision could not expand its original jurisdiction, meaning the types of cases that could begin there. It declined to issue the order Marbury sought.",
+        "Consider a bill passed by simple majorities in both chambers. A veto forces another vote if Congress wants to enact it through an override. If the House reaches two-thirds but the Senate falls short, the override fails. The rule creates time for reconsideration and can stop a proposal supported by majorities in both chambers."
       ],
       "activity": "Checks and Balances · Civic Evidence and Decision Lab",
-      "task": "Trace a bill through a presidential veto and possible override using Article I, Section 7. Explain why checks and balances create independent institutional roles rather than guaranteeing conflict-free policymaking.",
+      "task": "Use Article I, Section 7 to explain what happens when the House reaches the override threshold but the Senate falls short. Compare that check with the kind of limit the Court applied in Marbury. Explain one benefit or cost of requiring multiple institutions to act.",
       "investigation": [
-        "Read Article I, Section 7 to identify what happens to a vetoed bill.",
-        "Contrast the override process with the Senate's Article II advice-and-consent role; distinguish the actions Congress can and cannot take.",
-        "Trace a bill through a presidential veto and possible override using Article I, Section 7. Explain why checks and balances create independent institutional roles rather than guaranteeing conflict-free policymaking."
+        "Trace who passes a bill, returns it with objections, and votes to override.",
+        "Distinguish Senate consent for a nomination from a veto override.",
+        "Compare the decision made by Congress during reconsideration with the decision made by a court in Marbury."
       ],
       "options": [
-        "The vice president alone can sign the vetoed bill into law.",
-        "Both houses can attempt a two-thirds override under Article I.",
-        "The Supreme Court must rewrite the bill before a vote."
+        "The override succeeds if the overall tally reaches two-thirds",
+        "The override fails",
+        "The bill goes directly to the Supreme Court for approval"
       ],
       "correct": 1,
       "depth": "Grade 10 civic reasoning · constitutional analysis, source interpretation, civil argument and policy evaluation",
       "vocabulary": [
-        "federalism",
-        "separation of powers",
-        "checks and balances",
-        "ratification"
+        "veto",
+        "override",
+        "advice and consent",
+        "judicial review",
+        "original jurisdiction"
       ],
       "checks": [
         {
-          "prompt": "Congress wants to enact a bill despite a presidential veto. What demonstrates the constitutional check?",
+          "prompt": "What happens when the House reaches two-thirds on an override and the Senate falls short?",
           "options": [
-            "The vice president alone can sign the vetoed bill into law.",
-            "Both houses can attempt a two-thirds override under Article I.",
-            "The Supreme Court must rewrite the bill before a vote."
+            "The override succeeds if the overall tally reaches two-thirds",
+            "The override fails",
+            "The bill goes directly to the Supreme Court for approval"
           ],
           "answer": 1
         },
         {
-          "prompt": "What fraction of votes is needed in each house to override a presidential veto?",
+          "prompt": "Which actor provides advice and consent on a Supreme Court nomination?",
           "options": [
-            "A simple majority of one house",
-            "Unanimity in the Senate only",
-            "Two-thirds in both House and Senate"
-          ],
-          "answer": 2
-        },
-        {
-          "prompt": "What is the Senate's role regarding many presidential appointments?",
-          "options": [
-            "Advice and consent under Article II",
-            "Automatic selection of every executive officer",
-            "Rewriting the Constitution without states"
+            "The Senate",
+            "The House of Representatives",
+            "The state legislatures collectively"
           ],
           "answer": 0
+        },
+        {
+          "prompt": "Which action illustrates judicial review in Marbury?",
+          "options": [
+            "Congress expanding a court’s authority by a veto override",
+            "The Senate voting on a nominee",
+            "The Court applying the Constitution over a conflicting statute in a case"
+          ],
+          "answer": 2
         }
       ],
       "visual": {
         "labels": [
-          "Constitutional or legal basis",
-          "Public decision and actors",
-          "Effects and competing claims"
+          "Bill",
+          "Override",
+          "Review"
         ],
         "descriptions": [
-          "Checks and balances give institutions ways to limit other institutions while performing their own assigned responsibilities. The president may veto legislation; Congress may override a ",
-          "A check can delay action, force negotiation or protect institutional boundaries. Students should identify the actual power, the actor using it and the conditions under which it operates",
-          "Civic investigation: Congress wants to enact a bill despite a presidential veto. What demonstrates the constitutional check? Use Constitution — Articles I–III (1787) to identify the gov"
+          "Both chambers pass a bill and present it to the president.",
+          "A vetoed bill can become law if each chamber reaches the required two-thirds threshold.",
+          "In Marbury the Court applied the Constitution over a conflicting statutory provision."
         ]
       },
       "investigationKind": "flow",
       "references": [
         {
-          "title": "Constitution — Articles I–III",
+          "title": "U.S. Constitution, Article I, §§1–3 and 7–10; Articles II, III, V and VI",
           "creator": "Constitutional Convention",
           "date": "1787",
-          "type": "Primary",
+          "type": "Primary founding document",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "summary": "The articles distribute legislative, executive and judicial powers; constitutional powers and actual institutional influence should be examined separately."
+          "summary": "Congress received taxing power, the House and Senate used different representation rules, and the president received a veto subject to override. The text also establishes the branches, sets procedures for amendments, and gives constitutional federal law priority over conflicting state law."
         },
         {
-          "title": "Federalist No. 51",
-          "creator": "James Madison (under the name Publius)",
-          "date": "1788",
-          "type": "Primary",
-          "url": "https://guides.loc.gov/federalist-papers/text-51-60",
-          "summary": "Madison defended checks among branches; this is an argument for ratification, not proof that checks always work as designed."
-        },
-        {
-          "title": "Bill of Rights",
-          "creator": "U.S. Congress / ratifying states",
-          "date": "1789–1791",
-          "type": "Primary",
-          "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
-          "summary": "The first ten amendments set protections and constraints on federal power; later amendments and case law shaped their application."
-        },
-        {
-          "title": "Presidential Veto and Congressional Override",
-          "creator": "U.S. National Archives",
-          "date": "Constitutional Article I; institutional educational record",
-          "url": "https://www.archives.gov/legislative/resources/education/veto",
-          "type": "Government source guide with original records",
-          "summary": "Specifically identifies Article I Section 7 veto procedures, not a blanket power of one branch over all others."
+          "title": "Marbury v. Madison, opinion on original jurisdiction and conflicting laws",
+          "creator": "U.S. Supreme Court, Chief Justice John Marshall",
+          "date": "1803",
+          "type": "Primary judicial opinion",
+          "url": "https://www.archives.gov/milestone-documents/marbury-v-madison",
+          "summary": "The Court declined to order delivery of Marbury’s commission. It concluded that Congress could not expand the Court’s original jurisdiction beyond the Constitution and applied the Constitution over a conflicting statutory provision."
         }
       ],
       "isPresidentsGame": false,
@@ -1110,7 +1120,25 @@
         "Separation of Powers and Checks and Balances · Crash Course #3",
         "0bf3CwYCxXw",
         0
-      ]
+      ],
+      "conceptQuestion": "What happens when the House reaches two-thirds on an override and the Senate falls short?",
+      "marylandAlignment": {
+        "code": "GOV.1.3.a",
+        "page": 12,
+        "objective": "Explain how vetoes, overrides and judicial review check other branches and evaluate one effect on government action.",
+        "prompt": "Use Article I, Section 7 to explain what happens when the House reaches the override threshold but the Senate falls short. Compare that check with the kind of limit the Court applied in Marbury. Explain one benefit or cost of requiring multiple institutions to act.",
+        "criteria": "Explain why both chambers must reach the threshold and why Marbury rests on constitutional limits in a case. Tie the benefit or cost to a specific mechanism.",
+        "sources": [
+          {
+            "title": "U.S. Constitution, Article I, §§1–3 and 7–10; Articles II, III, V and VI",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          {
+            "title": "Marbury v. Madison, opinion on original jurisdiction and conflicting laws",
+            "url": "https://www.archives.gov/milestone-documents/marbury-v-madison"
+          }
+        ]
+      }
     },
     "constitutional-change-and-interpretation": {
       "title": "Constitutional Change and Interpretation",
@@ -1118,106 +1146,106 @@
       "unitTitle": "The Constitution",
       "seq": 4,
       "total": 4,
-      "essential": "How can we use credible sources and constitutional reasoning to investigate constitutional change and interpretation?",
+      "essential": "How does changing the Constitution’s wording differ from changing how its rules are applied?",
       "paragraphs": [
-        "Article V creates an amendment process requiring substantial agreement across national and state institutions. Judicial interpretation through cases and constitutional practice can also influence how governmental powers and rights are applied, but interpretation is not the same process as formally changing the document's text.",
-        "Article V sets a demanding amendment process; judicial interpretation, legislation and ordinary political practice can also change how government operates. A constitutional amendment and a Supreme Court precedent are different kinds of authority. Contrast the text of the Fourteenth Amendment with a later court interpretation and identify what changed in law and implementation. The Reconstruction Amendments and later voting-rights amendments show how the Constitution changed over time. Each development emerged from political struggles involving unequal participation, competing ideas about citizenship and enforcement. Ask whether a proposed change requires an amendment, legislation or a judicial ruling.",
-        "Changing the Constitution is different from interpreting it. Article V describes the proposal and ratification requirements for amendments, whereas a court decides how a constitutional provision applies in a properly presented case. Compare an actual amendment's ratification record with a court judgment and explain why neither a judge's opinion nor a presidential announcement rewrites constitutional text."
+        "Article V sets two proposal routes. Two-thirds of each house of Congress may propose an amendment. If legislatures in two-thirds of the states apply for a convention to propose amendments, Congress must call one. These routes lead to proposals. For a proposal to take effect, three-fourths of the states must ratify it through state legislatures or state conventions, depending on the mode Congress chooses.",
+        "The Articles of Confederation required agreement in Congress and confirmation by every state legislature for an alteration. Article V changed that design while still requiring broad support across states. Broad agreement can make the basic rules more durable. It can also make widely debated reforms difficult to adopt.",
+        "Judicial interpretation works through cases. In Marbury v. Madison the Court interpreted the limits of its original jurisdiction and applied the Constitution over the statute it found in conflict. The text itself stayed the same. Compare the opinion with the Tenth Amendment, which entered the Constitution through proposal and ratification."
       ],
       "activity": "Constitutional Change and Interpretation · Civic Evidence and Decision Lab",
-      "task": "Compare an actual amendment's proposal/ratification record with a court's interpretation of an existing clause. Identify why changing the written Constitution differs from applying existing language.",
+      "task": "Map both Article V proposal routes and identify the shared ratification threshold. Compare one Article V rule with Article XIII of the Articles. Explain why Marbury is an example of interpretation and give one reason the framers might have required broad support for formal change.",
       "investigation": [
-        "Inspect Article V and name the ordinary congressional proposal and state ratification thresholds.",
-        "Compare an actual amendment's history with a judicial interpretation, distinguishing changes in the constitutional text from changes in its application.",
-        "Compare an actual amendment's proposal/ratification record with a court's interpretation of an existing clause. Identify why changing the written Constitution differs from applying existing language."
+        "Diagram the two ways to propose and the two possible modes of ratification.",
+        "Compare Article XIII’s ratification rule with Article V’s threshold and explain their effect on one dissenting state.",
+        "Use Marbury and the Tenth Amendment to distinguish a decision interpreting existing text from a change to the text."
       ],
       "options": [
-        "Follow the amendment procedures in Article V rather than treating an ordinary statute as a textual amendment.",
-        "Have one federal judge rewrite the Constitution without a case.",
-        "Require only a presidential press release and no ratification."
+        "Ratification by three-fourths of the states",
+        "Approval by the president",
+        "Approval by any one federal court"
       ],
       "correct": 0,
       "depth": "Grade 10 civic reasoning · constitutional analysis, source interpretation, civil argument and policy evaluation",
       "vocabulary": [
-        "federalism",
-        "separation of powers",
-        "checks and balances",
-        "ratification"
+        "amendment",
+        "proposal",
+        "ratification",
+        "judicial interpretation"
       ],
       "checks": [
         {
-          "prompt": "A proposal would directly change the constitutional text. Which path is appropriate?",
+          "prompt": "After an Article V proposal, what is still required?",
           "options": [
-            "Follow the amendment procedures in Article V rather than treating an ordinary statute as a textual amendment.",
-            "Have one federal judge rewrite the Constitution without a case.",
-            "Require only a presidential press release and no ratification."
+            "Ratification by three-fourths of the states",
+            "Approval by the president",
+            "Approval by any one federal court"
           ],
           "answer": 0
         },
         {
-          "prompt": "Which article governs amendments to the U.S. Constitution?",
+          "prompt": "How does the proposal convention route begin?",
           "options": [
-            "Article I",
-            "Article V",
-            "Article III"
+            "Three-fourths of governors jointly call a convention",
+            "Applications from two-thirds of state legislatures require Congress to call a convention",
+            "A simple majority of the Senate calls a convention by itself"
           ],
           "answer": 1
         },
         {
-          "prompt": "Which requirement applies to a proposed federal constitutional amendment under the ordinary congressional route?",
+          "prompt": "Which statement distinguishes Marbury from a formal amendment?",
           "options": [
-            "Approval by one federal judge",
-            "Signature of all governors",
-            "Proposal by two-thirds of each house and ratification by three-fourths of states"
+            "Marbury replaced Article III with new text",
+            "Marbury lowered the state ratification threshold",
+            "Marbury interpreted existing constitutional rules in a case"
           ],
           "answer": 2
         }
       ],
       "visual": {
         "labels": [
-          "Constitutional or legal basis",
-          "Public decision and actors",
-          "Effects and competing claims"
+          "Proposal",
+          "Ratification",
+          "Interpretation"
         ],
         "descriptions": [
-          "Article V creates an amendment process requiring substantial agreement across national and state institutions. Judicial interpretation through cases and constitutional practice can also",
-          "The Reconstruction Amendments and later voting-rights amendments show how the Constitution changed over time. Each development emerged from political struggles involving unequal partici",
-          "Civic investigation: A proposal would directly change the constitutional text. Which path is appropriate? Use Constitution — Articles I–III (1787) to identify the governing rule, then c"
+          "Congress can propose an amendment, or a convention can propose one after the required state applications.",
+          "Three-fourths of the states must ratify using the mode Congress selects.",
+          "The Court applied constitutional jurisdiction rules in Marbury without changing the written document."
         ]
       },
       "investigationKind": "map",
       "references": [
         {
-          "title": "Constitution — Articles I–III",
+          "title": "Articles of Confederation, Articles V, VIII and XIII",
+          "creator": "Continental Congress",
+          "date": "Adopted 1777; effective 1781",
+          "type": "Primary founding document",
+          "url": "https://www.archives.gov/milestone-documents/articles-of-confederation",
+          "summary": "Each state had one vote in Congress. States supplied the common treasury and their legislatures levied the taxes for their shares. Altering the Articles required approval by Congress and every state legislature."
+        },
+        {
+          "title": "U.S. Constitution, Article I, §§1–3 and 7–10; Articles II, III, V and VI",
           "creator": "Constitutional Convention",
           "date": "1787",
-          "type": "Primary",
+          "type": "Primary founding document",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "summary": "The articles distribute legislative, executive and judicial powers; constitutional powers and actual institutional influence should be examined separately."
+          "summary": "Congress received taxing power, the House and Senate used different representation rules, and the president received a veto subject to override. The text also establishes the branches, sets procedures for amendments, and gives constitutional federal law priority over conflicting state law."
         },
         {
-          "title": "Federalist No. 51",
-          "creator": "James Madison (under the name Publius)",
-          "date": "1788",
-          "type": "Primary",
-          "url": "https://guides.loc.gov/federalist-papers/text-51-60",
-          "summary": "Madison defended checks among branches; this is an argument for ratification, not proof that checks always work as designed."
-        },
-        {
-          "title": "Bill of Rights",
-          "creator": "U.S. Congress / ratifying states",
-          "date": "1789–1791",
-          "type": "Primary",
+          "title": "Bill of Rights, Tenth Amendment",
+          "creator": "U.S. Congress and ratifying states",
+          "date": "1791",
+          "type": "Primary constitutional amendment",
           "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
-          "summary": "The first ten amendments set protections and constraints on federal power; later amendments and case law shaped their application."
+          "summary": "Powers neither delegated to the United States nor prohibited to the states are reserved to the states or the people."
         },
         {
-          "title": "Article V of the U.S. Constitution",
-          "creator": "Constitutional Convention",
-          "date": "1787",
-          "url": "https://www.archives.gov/federal-register/constitution/article-v.html",
-          "type": "Primary constitutional text",
-          "summary": "Requires a particular amendment proposal and ratification process; a presidential action or court interpretation is not textual amendment."
+          "title": "Marbury v. Madison, opinion on original jurisdiction and conflicting laws",
+          "creator": "U.S. Supreme Court, Chief Justice John Marshall",
+          "date": "1803",
+          "type": "Primary judicial opinion",
+          "url": "https://www.archives.gov/milestone-documents/marbury-v-madison",
+          "summary": "The Court declined to order delivery of Marbury’s commission. It concluded that Congress could not expand the Court’s original jurisdiction beyond the Constitution and applied the Constitution over a conflicting statutory provision."
         }
       ],
       "isPresidentsGame": true,
@@ -1225,7 +1253,33 @@
         "Separation of Powers and Checks and Balances: Crash Course Government #3",
         "0bf3CwYCxXw",
         0
-      ]
+      ],
+      "conceptQuestion": "After an Article V proposal, what is still required?",
+      "marylandAlignment": {
+        "code": "GOV.1.3.c",
+        "page": 12,
+        "objective": "Describe both proposal routes under Article V, explain ratification, and distinguish a formal amendment from judicial interpretation.",
+        "prompt": "Map both Article V proposal routes and identify the shared ratification threshold. Compare one Article V rule with Article XIII of the Articles. Explain why Marbury is an example of interpretation and give one reason the framers might have required broad support for formal change.",
+        "criteria": "Identify both two-thirds proposal thresholds and the three-fourths state threshold. Explain that the Articles required every state legislature, and connect Marbury to an actual case and a constitutional limit.",
+        "sources": [
+          {
+            "title": "Articles of Confederation, Articles V, VIII and XIII",
+            "url": "https://www.archives.gov/milestone-documents/articles-of-confederation"
+          },
+          {
+            "title": "U.S. Constitution, Article I, §§1–3 and 7–10; Articles II, III, V and VI",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          {
+            "title": "Bill of Rights, Tenth Amendment",
+            "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+          },
+          {
+            "title": "Marbury v. Madison, opinion on original jurisdiction and conflicting laws",
+            "url": "https://www.archives.gov/milestone-documents/marbury-v-madison"
+          }
+        ]
+      }
     },
     "how-congress-is-organized": {
       "title": "How Congress Is Organized",

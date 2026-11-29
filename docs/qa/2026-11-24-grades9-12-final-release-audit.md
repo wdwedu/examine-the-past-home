@@ -119,6 +119,10 @@ Unit 9.11 adds source-linked exit tickets across the four existing lessons. The 
 
 Unit 10.1 links three revised lessons and source-based exit tickets to selected cases for GOV.1.2.a–c and GOV.1.2.e. The 27-point assessment incorporates the 1777 Massachusetts petition for freedom and the Seventeenth Amendment as primary evidence. The Grade 10 crosswalk now has four documented lesson matches, including the earlier partial elections match. The source ledger records 75 open, four partly verified, and 57 supported claims. The next unit takes up the Articles of Confederation and the Constitution.
 
+### Grade 10 The Constitution · November 28
+
+Unit 10.2 adds four Maryland-mapped lessons with source-specific readings, exit tickets and teacher review criteria. It covers GOV.1.2.d and GOV.1.3.a–c through federal taxing power, apportionment, federalism, vetoes, judicial review and amendments. The 27-point assessment uses the Articles of Confederation, Constitution, Tenth Amendment and Marbury. The source ledger now records 71 open, four partly verified, and 61 supported claims. The next unit is 10.3 on the legislative branch.
+
 The scorecard and gates below record the original audit baseline.
 
 ## Executive scorecard
