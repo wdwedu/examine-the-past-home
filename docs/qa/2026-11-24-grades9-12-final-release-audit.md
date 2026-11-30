@@ -85,6 +85,12 @@ The course now presents its own learning goals, evidence tasks, and teacher note
 
 All 40 lessons now identify a specific source and passage or object, with questions about perspective, corroboration, and the limits of the evidence. The longer reading in each lesson uses shorter paragraphs. The 54 case studies and 11 unit writing tasks remain in the course. All 11 assessments now include a linked evidence packet. The Grade 11 ledger records at least one supported claim per lesson. Across the four grades there are 20 open claims and 114 supported claims. Public deployment, assistive-technology testing, and review of student writing are release checks.
 
+### Grade 12 Social Studies Electives · November 30
+
+All 20 lessons retain their reading content and add guided source comparisons, a lesson-specific research method, and criteria for an evidence-based exit ticket. The five assessments now each include a focused senior argument, a linked evidence packet, and teacher guidance. Students document the procedure behind a conclusion, address a rival explanation, and name evidence that would change their judgment. Part A keeps its six automatic checks per unit. The existing local response storage and teacher-scored research rubric remain in use.
+
+One scoped source claim is documented for each Grade 12 lesson. The cross-grade ledger has 132 supported entries and four open Grade 9 entries. This is a check of the ledger’s stated claims. A public-deployment check, accessibility review and teacher review of student writing remain release steps.
+
 The scorecard and gates below record the original audit baseline.
 
 ## Executive scorecard
@@ -144,7 +150,7 @@ Relevant official sources:
 - Maryland grades 9–12 disciplinary literacy: `https://marylandpublicschools.org/programs/documents/ela/disciplinaryliteracystandards/grades9-12disciplinaryliteracyframeworkreadinghistorysocialstudies.pdf`.
 - Common Core RH.11–12 / WHST.11–12 define independent source reading, evaluation of conflicting claims and evidence-based writing.
 
-The crosswalk currently offers **broad topical domains only** (History, Civics, Geography, Economics, Skills and Processes). **No claim of exact indicator-by-indicator state or Charles County approval** is made. The Grade 12 elective structure may need local-course expectations rather than being treated as one statewide stand-alone Grade 12 curriculum.
+The crosswalk currently offers **broad topical domains only** (History, Civics, Geography, Economics, Skills and Processes). **No claim of exact indicator-by-indicator state or Charles County approval** is made. The Grade 12 elective structure groups independent research by disciplinary topic.
 
 **Decision:** OPEN until each objective and assessment is mapped to a verified current framework indicator and teacher/district approver signs off.
 

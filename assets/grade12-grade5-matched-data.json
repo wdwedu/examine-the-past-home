@@ -88,7 +88,7 @@
       "essential": "Examine one dated document's creator, intended audience, custody and omissions. Then explain how two historians could interpret it differently without inventing facts?",
       "paragraphs": [
         "History is more than arranging accurate dates. Historians explain why developments occurred using records that survive unevenly. A document's creation, preservation and later cataloging all shape what can be known. Start with a concrete historical disagreement and ask what each participant can actually establish.",
-        "Historians distinguish a record made at the time from a later interpretation, but a primary document is not automatically accurate. A government census, a diary, and a newspaper can each reveal different aspects of the same event. Missing voices, translation choices, collection practices, and surviving archives shape the possible answers. A good historical argument states exactly what its evidence can and cannot establish. Examine one dated document's creator, intended audience, custody and omissions. Then explain how two historians could interpret it differently without inventing facts. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. A reliable historical inquiry also tracks what cannot be recovered. Fire, deliberate destruction, uneven literacy and collecting institutions determine whose records enter archives. Explain how this selection changes both the questions historians ask and the confidence of their answers.",
+        "Historians distinguish a record made at the time from a later interpretation, but a primary document is not automatically accurate. A government census, a diary, and a newspaper can each reveal different aspects of the same event. Missing voices, translation choices, collection practices, and surviving archives shape the possible answers. A good historical argument states exactly what its evidence can and cannot establish. Examine one dated document's creator, intended audience, custody and omissions.\n\nThen explain how two historians could interpret it differently without inventing facts. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. A reliable historical inquiry also tracks what cannot be recovered. Fire, deliberate destruction, uneven literacy and collecting institutions determine whose records enter archives. Explain how this selection changes both the questions historians ask and the confidence of their answers.",
         "A responsible historical explanation survives scrutiny because its central claim is narrower than the evidence it cannot explain. Give sources their full identities, consider how the archive was assembled, and distinguish a documented fact from an inference. Acknowledging uncertainty strengthens rather than diminishes historical scholarship."
       ],
       "activity": "What Do Historians Actually Do? · Senior research inquiry",
@@ -149,9 +149,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "History is more than arranging accurate dates. Historians explain why developments occurred using records that survive unevenly. A document's creation, preservation and later catal",
-          "Historians distinguish a record made at the time from a later interpretation, but a primary document is not automatically accurate. A government census, a diary, and a newspaper ca",
-          "A responsible historical explanation survives scrutiny because its central claim is narrower than the evidence it cannot explain. Give sources their full identities, consider how t"
+          "Use a primary record and a later interpretation to distinguish observation, inference, and explanation.",
+          "The order delegated exclusion authority to military officials. Its text does not name a particular ancestry group.",
+          "Keep authorship, what is observable, and what is inferred distinct."
         ]
       },
       "references": [
@@ -181,19 +181,46 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — What Do Historians Actually Do?",
+        "focus": "Compare the order’s language with the storefront photograph. Trace the origin of each record and test one inference about the gap between official authority and a person’s experience.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Define one question about exclusion, then record two direct observations and the inference connecting them.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Executive Order 9066",
+          "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+        }
+      },
+      "sourceFocus": {
+        "title": "Executive Order 9066",
+        "url": "https://www.archives.gov/milestone-documents/executive-order-9066",
+        "provenance": "President Franklin D. Roosevelt · February 19, 1942 · Primary executive order",
+        "locator": "Provision authorizing the designation of military areas and the exclusion of persons",
+        "claim": "The order delegated exclusion authority to military officials. Its text does not name a particular ancestry group.",
+        "task": "Compare the order’s language with the storefront photograph. Trace the origin of each record and test one inference about the gap between official authority and a person’s experience.",
+        "compareSources": [
+          {
+            "title": "Oakland storefront photograph",
+            "url": "https://www.archives.gov/education/lessons/japanese-relocation"
+          },
+          {
+            "title": "Civil Liberties Act of 1988",
+            "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg903.pdf"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Use a primary record and a later interpretation to distinguish observation, inference, and explanation.",
+        "evidence": "State one factual claim about the order, one inference from the photograph, and one record that could test the inference.",
+        "criteria": "Keep authorship, what is observable, and what is inferred distinct."
       }
     },
     "evaluating-primary-and-secondary-sources": {
@@ -205,7 +232,7 @@
       "essential": "Choose a period poster and a later scholarly article about the same campaign. Compare source purpose, evidentiary claims and the later author's treatment of counterevidence?",
       "paragraphs": [
         "Imagine a campaign poster promising reform and a later article evaluating the campaign's impact. The poster is immediate evidence of persuasion; the article is an interpretation built from selected materials. Neither genre is intrinsically true or false. The problem is determining what question each can answer.",
-        "Consider a contemporary political poster, a later textbook chapter and a scholarly article about the same campaign. The poster documents an argument made to persuade people; it does not directly measure how voters responded. The textbook synthesizes evidence, while the article may make a narrower, contested argument. Their different dates, audiences and methods should determine what each can support. Choose a period poster and a later scholarly article about the same campaign. Compare source purpose, evidentiary claims and the later author's treatment of counterevidence. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. A source is primary in relation to a particular research question, not because it has a permanent quality badge. A later interview can be primary evidence for how a witness remembers an earlier event. Evaluate its recording date as well as the event recalled.",
+        "Consider a contemporary political poster, a later textbook chapter and a scholarly article about the same campaign. The poster documents an argument made to persuade people; it does not directly measure how voters responded. The textbook synthesizes evidence, while the article may make a narrower, contested argument. Their different dates, audiences and methods should determine what each can support. Choose a period poster and a later scholarly article about the same campaign.\n\nCompare source purpose, evidentiary claims and the later author's treatment of counterevidence. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. A source is primary in relation to a particular research question, not because it has a permanent quality badge. A later interview can be primary evidence for how a witness remembers an earlier event. Evaluate its recording date as well as the event recalled.",
         "An advanced reader should move between sources without mistaking one document's audience for the population's response. Cite the poster's creator and production context, identify the article's argument and method, and test whether independently produced records support the same conclusion. Record what would change your judgment."
       ],
       "activity": "Evaluating Primary and Secondary Sources · Senior research inquiry",
@@ -266,9 +293,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "Imagine a campaign poster promising reform and a later article evaluating the campaign's impact. The poster is immediate evidence of persuasion; the article is an interpretation bu",
-          "Consider a contemporary political poster, a later textbook chapter and a scholarly article about the same campaign. The poster documents an argument made to persuade people; it doe",
-          "An advanced reader should move between sources without mistaking one document's audience for the population's response. Cite the poster's creator and production context, identify t"
+          "Evaluate a photograph, an executive order, and a later history for the claims each can support.",
+          "The photograph records an assertion of belonging at a specific storefront. The caption supplies identification and timing.",
+          "Match claims to the type, date, and audience of each record."
         ]
       },
       "references": [
@@ -298,19 +325,46 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Evaluating Primary and Secondary Sources",
+        "focus": "Test the claim that a storefront image alone establishes what happened to everyone in the area. Use the federal order and a later historian’s account to narrow or revise it.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Build a source grid with creator, intended audience, date, and one appropriate use for each genre.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Oakland storefront photograph",
+          "url": "https://www.archives.gov/education/lessons/japanese-relocation"
+        }
+      },
+      "sourceFocus": {
+        "title": "Oakland storefront photograph",
+        "url": "https://www.archives.gov/education/lessons/japanese-relocation",
+        "provenance": "Dorothea Lange, War Relocation Authority photographer · March 1942 · Primary photograph with archival description",
+        "locator": "The “I am an American” storefront image and caption in the lesson’s document set",
+        "claim": "The photograph records an assertion of belonging at a specific storefront. The caption supplies identification and timing.",
+        "task": "Test the claim that a storefront image alone establishes what happened to everyone in the area. Use the federal order and a later historian’s account to narrow or revise it.",
+        "compareSources": [
+          {
+            "title": "Executive Order 9066",
+            "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+          },
+          {
+            "title": "Japanese American Incarceration during World War II",
+            "url": "https://www.nps.gov/subjects/worldwarii/confinement.htm"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Evaluate a photograph, an executive order, and a later history for the claims each can support.",
+        "evidence": "Choose the best source for a claim about legal authority and for a claim about public self-representation. Explain one blind spot for each.",
+        "criteria": "Match claims to the type, date, and audience of each record."
       }
     },
     "historical-interpretation-and-competing-narratives": {
@@ -322,7 +376,7 @@
       "essential": "Create a historiography comparison chart identifying each historian's thesis, evidence, chronological scale and possible test of their disagreement?",
       "paragraphs": [
         "Two historians can accept the same factory-production figures yet disagree over why industrialization accelerated. One may foreground energy, another institutions or imperial access to resources. Their disagreement is substantive only if their explanations make claims that evidence could test.",
-        "Historians may agree on the date of an event while differing about its causes, significance or periodization. For example, explanations of industrialization emphasize different combinations of technology, empire, fossil energy, labor and capital. A disagreement is not proof that all interpretations are equally supported. Test the evidence each author uses, the questions each asks and the alternatives each neglects. Create a historiography comparison chart identifying each historian's thesis, evidence, chronological scale and possible test of their disagreement. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Strong scholars compare rival theories using more than one confirming example. Identify a case each explanation struggles to account for, then examine whether the disagreement comes from data selection, geographic scope, periodization or what the historian treats as a cause.",
+        "Historians may agree on the date of an event while differing about its causes, significance or periodization. For example, explanations of industrialization emphasize different combinations of technology, empire, fossil energy, labor and capital. A disagreement is not proof that all interpretations are equally supported. Test the evidence each author uses, the questions each asks and the alternatives each neglects. Create a historiography comparison chart identifying each historian's thesis, evidence, chronological scale and possible test of their disagreement.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Strong scholars compare rival theories using more than one confirming example. Identify a case each explanation struggles to account for, then examine whether the disagreement comes from data selection, geographic scope, periodization or what the historian treats as a cause.",
         "A historiographical comparison should not declare the most persuasive writer the winner. Reconstruct each argument, trace the evidence and chronological assumptions, and evaluate the consequences of changing the period or geographic scale. Explain which interpretation best accounts for exceptions as well as confirming cases."
       ],
       "activity": "Historical Interpretation and Competing Narratives · Senior research inquiry",
@@ -383,9 +437,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "Two historians can accept the same factory-production figures yet disagree over why industrialization accelerated. One may foreground energy, another institutions or imperial acces",
-          "Historians may agree on the date of an event while differing about its causes, significance or periodization. For example, explanations of industrialization emphasize different com",
-          "A historiographical comparison should not declare the most persuasive writer the winner. Reconstruct each argument, trace the evidence and chronological assumptions, and evaluate t"
+          "Compare a wartime justification with a later official reassessment and identify competing explanations.",
+          "Congress acknowledged and apologized for injustices and described racial prejudice, wartime hysteria, and a failure of political leadership as motivating factors.",
+          "Distinguish the genre and timing of the sources and identify a concrete test."
         ]
       },
       "references": [
@@ -415,19 +469,46 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Historical Interpretation and Competing Narratives",
+        "focus": "Compare the stated authority in 1942 with Congress’s later description of motives. Examine what evidence would distinguish a claim about wartime policy from a claim about prejudice and political leadership.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "State two plausible historical explanations and set a rule for evidence that would count against each.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Civil Liberties Act of 1988",
+          "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg903.pdf"
+        }
+      },
+      "sourceFocus": {
+        "title": "Civil Liberties Act of 1988",
+        "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg903.pdf",
+        "provenance": "U.S. Congress · August 10, 1988 · Primary legislation",
+        "locator": "Public Law 100-383, §§2–3 and Title I",
+        "claim": "Congress acknowledged and apologized for injustices and described racial prejudice, wartime hysteria, and a failure of political leadership as motivating factors.",
+        "task": "Compare the stated authority in 1942 with Congress’s later description of motives. Examine what evidence would distinguish a claim about wartime policy from a claim about prejudice and political leadership.",
+        "compareSources": [
+          {
+            "title": "Executive Order 9066",
+            "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+          },
+          {
+            "title": "Japanese American Incarceration during World War II",
+            "url": "https://www.nps.gov/subjects/worldwarii/confinement.htm"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Compare a wartime justification with a later official reassessment and identify competing explanations.",
+        "evidence": "Name a claim from 1942 and a finding from 1988. Explain which one directly addresses motives and what further record could challenge your conclusion.",
+        "criteria": "Distinguish the genre and timing of the sources and identify a concrete test."
       }
     },
     "designing-an-independent-historical-investigation": {
@@ -439,7 +520,7 @@
       "essential": "Write a research proposal specifying geography, years, evidence to collect, rival hypotheses, permissions and a documented way to handle incomplete data?",
       "paragraphs": [
         "An independent research project begins by narrowing an interesting historical puzzle into a question that records can answer. A study of one city's transit ridership across specified decades has a viable scope; a question about all historical change does not.",
-        "A workable historical question has boundaries: a specified place, period, group and outcome. 'Why did society change?' is untestably broad; 'How did public transportation affect commuting in one city between two censuses?' permits evidence collection. Ethical research distinguishes what the sources document from what the investigator assumes and reports uncertainty rather than inventing missing data. Write a research proposal specifying geography, years, evidence to collect, rival hypotheses, permissions and a documented way to handle incomplete data. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Before gathering records, anticipate a disconfirming case and define what finding would undermine the preferred argument. Record the archive's sampling biases and distinguish missing evidence from evidence that nothing occurred. A realistic plan also identifies how notes and citations will be preserved.",
+        "A workable historical question has boundaries: a specified place, period, group and outcome. 'Why did society change?' is untestably broad; 'How did public transportation affect commuting in one city between two censuses?' permits evidence collection. Ethical research distinguishes what the sources document from what the investigator assumes and reports uncertainty rather than inventing missing data. Write a research proposal specifying geography, years, evidence to collect, rival hypotheses, permissions and a documented way to handle incomplete data.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Before gathering records, anticipate a disconfirming case and define what finding would undermine the preferred argument. Record the archive's sampling biases and distinguish missing evidence from evidence that nothing occurred. A realistic plan also identifies how notes and citations will be preserved.",
         "Before collecting evidence, state the population, period, measures, sampling limitations and ethical obligations. Identify which archives might preserve records and whose experiences those collections overlook. Conclude with a realistic research plan and a transparent criterion for revising the initial hypothesis."
       ],
       "activity": "Designing an Independent Historical Investigation · Senior research inquiry",
@@ -500,9 +581,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "An independent research project begins by narrowing an interesting historical puzzle into a question that records can answer. A study of one city's transit ridership across specifi",
-          "A workable historical question has boundaries: a specified place, period, group and outcome. 'Why did society change?' is untestably broad; 'How did public transportation affect co",
-          "Before collecting evidence, state the population, period, measures, sampling limitations and ethical obligations. Identify which archives might preserve records and whose experienc"
+          "Design a bounded and reproducible historical investigation using independent records.",
+          "The history places the order within subsequent exclusion and confinement actions and discusses Japanese American experiences.",
+          "Use a feasible scope and explain why your method could yield a different result."
         ]
       },
       "references": [
@@ -532,19 +613,50 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Designing an Independent Historical Investigation",
+        "focus": "Use one place and a short date range to study a change connected to wartime exclusion. Compare at least two independently produced records and plan how to handle a source that contradicts your first interpretation.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Specify place, dates, group, outcome, selection rule, and where another student can find each record.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Japanese American Incarceration during World War II",
+          "url": "https://www.nps.gov/subjects/worldwarii/confinement.htm"
+        }
+      },
+      "sourceFocus": {
+        "title": "Japanese American Incarceration during World War II",
+        "url": "https://www.nps.gov/subjects/worldwarii/confinement.htm",
+        "provenance": "National Park Service · Later historical synthesis",
+        "locator": "Discussion of exclusion, incarceration, and the federal response",
+        "claim": "The history places the order within subsequent exclusion and confinement actions and discusses Japanese American experiences.",
+        "task": "Use one place and a short date range to study a change connected to wartime exclusion. Compare at least two independently produced records and plan how to handle a source that contradicts your first interpretation.",
+        "compareSources": [
+          {
+            "title": "Executive Order 9066",
+            "url": "https://www.archives.gov/milestone-documents/executive-order-9066"
+          },
+          {
+            "title": "Oakland storefront photograph",
+            "url": "https://www.archives.gov/education/lessons/japanese-relocation"
+          },
+          {
+            "title": "Civil Liberties Act of 1988",
+            "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg903.pdf"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Design a bounded and reproducible historical investigation using independent records.",
+        "evidence": "Write a bounded research question, an inclusion rule, and one type of evidence that could unsettle your hypothesis.",
+        "criteria": "Use a feasible scope and explain why your method could yield a different result."
       }
     },
     "scarcity-choice-and-opportunity-cost": {
@@ -556,7 +668,7 @@
       "essential": "Analyze a hypothetical town choice between bridge repairs and bus service; define one measurable benefit forgone and who bears it. Distinguish budget figures invented for class from actual evidence?",
       "paragraphs": [
         "A town cannot fund every infrastructure project at once. Choosing bridge safety rather than additional bus service creates an opportunity cost: the benefit of the most valuable rejected alternative. That definition is precise, but its value depends on whose needs are included.",
-        "Opportunity cost is the value of the next-best foregone alternative, not the sum of all rejected possibilities. A town deciding between bridge repair and expanded bus service faces limited resources and multiple objectives. Actual choices also involve distribution: costs and benefits may fall on different neighborhoods. Budget accounting alone cannot tell us whether a choice is fair. Analyze a hypothetical town choice between bridge repairs and bus service; define one measurable benefit forgone and who bears it. Distinguish budget figures invented for class from actual evidence. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. The value of a foregone option may include accessibility, time and risks that do not appear as a financial line item. A distributional analysis asks whether one group's benefits require another group to bear costs, and whether compensating policies could alter the conclusion.",
+        "Opportunity cost is the value of the next-best foregone alternative, not the sum of all rejected possibilities. A town deciding between bridge repair and expanded bus service faces limited resources and multiple objectives. Actual choices also involve distribution: costs and benefits may fall on different neighborhoods. Budget accounting alone cannot tell us whether a choice is fair. Analyze a hypothetical town choice between bridge repairs and bus service; define one measurable benefit forgone and who bears it.\n\nDistinguish budget figures invented for class from actual evidence. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. The value of a foregone option may include accessibility, time and risks that do not appear as a financial line item. A distributional analysis asks whether one group's benefits require another group to bear costs, and whether compensating policies could alter the conclusion.",
         "Compare two clearly labeled hypothetical project budgets using the same period and outcome measures. Identify benefits lost, effects on different neighborhoods and uncertainties in the cost estimates. A recommendation should make its assumptions explicit rather than mistaking the cheapest proposal for the fairest one."
       ],
       "activity": "Scarcity, Choice, and Opportunity Cost · Senior research inquiry",
@@ -617,9 +729,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "A town cannot fund every infrastructure project at once. Choosing bridge safety rather than additional bus service creates an opportunity cost: the benefit of the most valuable rej",
-          "Opportunity cost is the value of the next-best foregone alternative, not the sum of all rejected possibilities. A town deciding between bridge repair and expanded bus service faces",
-          "Compare two clearly labeled hypothetical project budgets using the same period and outcome measures. Identify benefits lost, effects on different neighborhoods and uncertainties in"
+          "Construct a constrained choice and distinguish the next-best alternative from all feasible alternatives.",
+          "A budget constraint describes feasible choices. The opportunity cost is the value of the next-best alternative forgone.",
+          "Make the choice feasible and distinguish observed prices from model assumptions."
         ]
       },
       "references": [
@@ -649,19 +761,42 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Scarcity, Choice, and Opportunity Cost",
+        "focus": "Using a clearly labeled hypothetical budget, model two combinations of travel and other spending before and after a price change. State what is held constant and test a change in one assumption.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Show a two-good budget with units, fixed income and prices. Identify the next-best alternative under each scenario.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Budget constraints and opportunity cost",
+          "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint"
+        }
+      },
+      "sourceFocus": {
+        "title": "Budget constraints and opportunity cost",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+        "provenance": "OpenStax · Principles of Economics 3e · Textbook model",
+        "locator": "Section 2.1, opportunity cost and the budget constraint",
+        "claim": "A budget constraint describes feasible choices. The opportunity cost is the value of the next-best alternative forgone.",
+        "task": "Using a clearly labeled hypothetical budget, model two combinations of travel and other spending before and after a price change. State what is held constant and test a change in one assumption.",
+        "compareSources": [
+          {
+            "title": "Consumer Price Index, December 2022",
+            "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Construct a constrained choice and distinguish the next-best alternative from all feasible alternatives.",
+        "evidence": "Explain which option you give up at your chosen point and how a different price or preference could change it.",
+        "criteria": "Make the choice feasible and distinguish observed prices from model assumptions."
       }
     },
     "markets-and-economic-systems": {
@@ -673,7 +808,7 @@
       "essential": "Construct two different supply-demand explanations consistent with a price increase and identify independent evidence that would discriminate between them?",
       "paragraphs": [
         "A price increase is evidence of a change, not a complete explanation of its cause. Supply shocks, rising demand, restrictions on competition and changes in information can produce different patterns of prices and quantities.",
-        "Supply and demand describe how price and quantity may adjust under particular conditions; they do not imply markets always distribute goods fairly. Historical markets differed in property rights, labor arrangements, public regulation, information and bargaining power. A price increase can arise from changing supply, changing demand, or both, so an observed price alone does not identify the cause. Construct two different supply-demand explanations consistent with a price increase and identify independent evidence that would discriminate between them. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. A supply-demand diagram assumes particular market conditions. Test those conditions against information asymmetry, market concentration, regulation and the ability of buyers to change suppliers. A statistical finding should also specify whether its price measure has been adjusted for inflation or seasonality.",
+        "Supply and demand describe how price and quantity may adjust under particular conditions; they do not imply markets always distribute goods fairly. Historical markets differed in property rights, labor arrangements, public regulation, information and bargaining power. A price increase can arise from changing supply, changing demand, or both, so an observed price alone does not identify the cause. Construct two different supply-demand explanations consistent with a price increase and identify independent evidence that would discriminate between them.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. A supply-demand diagram assumes particular market conditions. Test those conditions against information asymmetry, market concentration, regulation and the ability of buyers to change suppliers. A statistical finding should also specify whether its price measure has been adjusted for inflation or seasonality.",
         "Develop two models that could explain the same price trend and identify independent evidence that would separate them. Historical property rules, bargaining power and public regulation matter because the assumptions of a simplified competitive market may not hold. Defend the model that explains the observed evidence with fewer unsupported assumptions."
       ],
       "activity": "Markets and Economic Systems · Senior research inquiry",
@@ -734,9 +869,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "A price increase is evidence of a change, not a complete explanation of its cause. Supply shocks, rising demand, restrictions on competition and changes in information can produce ",
-          "Supply and demand describe how price and quantity may adjust under particular conditions; they do not imply markets always distribute goods fairly. Historical markets differed in p",
-          "Develop two models that could explain the same price trend and identify independent evidence that would separate them. Historical property rules, bargaining power and public regula"
+          "Compare a price level with an index change and test what the records can explain about a market.",
+          "The series reports an average level for regular gasoline in dollars per gallon. It is distinct from the CPI gasoline index.",
+          "Use consistent dates and units and distinguish a price change from its cause."
         ]
       },
       "references": [
@@ -758,19 +893,42 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Markets and Economic Systems",
+        "focus": "Calculate the November-to-December 2022 percentage change in EIA regular gasoline prices. Compare its direction with the BLS gasoline series. Explain why two different series need not yield identical percentages.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Show the two monthly values, formula, resulting change, series population, and one plausible rival explanation.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Monthly U.S. regular retail gasoline price",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=EMM_EPMR_PTE_NUS_DPG"
+        }
+      },
+      "sourceFocus": {
+        "title": "Monthly U.S. regular retail gasoline price",
+        "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=EMM_EPMR_PTE_NUS_DPG",
+        "provenance": "U.S. Energy Information Administration · Historical monthly series · Official survey data",
+        "locator": "2022 row, November and December, dollars per gallon",
+        "claim": "The series reports an average level for regular gasoline in dollars per gallon. It is distinct from the CPI gasoline index.",
+        "task": "Calculate the November-to-December 2022 percentage change in EIA regular gasoline prices. Compare its direction with the BLS gasoline series. Explain why two different series need not yield identical percentages.",
+        "compareSources": [
+          {
+            "title": "Consumer Price Index, December 2022",
+            "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Compare a price level with an index change and test what the records can explain about a market.",
+        "evidence": "Explain one reason the EIA average and the BLS index may differ. Name a source needed to test whether supply or demand drove the change.",
+        "criteria": "Use consistent dates and units and distinguish a price change from its cause."
       }
     },
     "government-and-the-economy": {
@@ -782,7 +940,7 @@
       "essential": "Evaluate a clearly defined intervention by distinguishing the statute, budget outlay, observed outcome, alternative explanation and distribution of effects?",
       "paragraphs": [
         "When a government subsidizes an industry or changes financial regulation, the law states a policy choice. Whether employment, output or safety later improved is a separate empirical question, complicated by economic conditions outside the program.",
-        "Governments shape economies through taxes, spending, rules, monetary institutions and public goods. Different tools operate through different mechanisms and time scales. A subsidy may increase production while transferring resources to beneficiaries; regulation may protect safety while imposing compliance costs. Evidence requires a counterfactual, not just observing that a change followed a policy. Evaluate a clearly defined intervention by distinguishing the statute, budget outlay, observed outcome, alternative explanation and distribution of effects. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Policies rarely arrive in isolation. A fiscal measure may overlap with changes in monetary conditions and private investment. Estimate effects with clearly defined treatment and comparison populations when possible, and explain when ethical or practical obstacles prevent a strong causal design.",
+        "Governments shape economies through taxes, spending, rules, monetary institutions and public goods. Different tools operate through different mechanisms and time scales. A subsidy may increase production while transferring resources to beneficiaries; regulation may protect safety while imposing compliance costs. Evidence requires a counterfactual, not just observing that a change followed a policy. Evaluate a clearly defined intervention by distinguishing the statute, budget outlay, observed outcome, alternative explanation and distribution of effects.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Policies rarely arrive in isolation. A fiscal measure may overlap with changes in monetary conditions and private investment. Estimate effects with clearly defined treatment and comparison populations when possible, and explain when ethical or practical obstacles prevent a strong causal design.",
         "Trace the legal authority, implementation date, funded activities and observed outcomes. Identify a meaningful comparison group or baseline and explain why change after a policy is not automatically change caused by it. Include the policy's distributional effects, not merely an aggregate success figure."
       ],
       "activity": "Government and the Economy · Senior research inquiry",
@@ -843,9 +1001,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "When a government subsidizes an industry or changes financial regulation, the law states a policy choice. Whether employment, output or safety later improved is a separate empirica",
-          "Governments shape economies through taxes, spending, rules, monetary institutions and public goods. Different tools operate through different mechanisms and time scales. A subsidy ",
-          "Trace the legal authority, implementation date, funded activities and observed outcomes. Identify a meaningful comparison group or baseline and explain why change after a policy is"
+          "Distinguish a budget estimate from a central-bank policy decision and specify a test for effects.",
+          "The estimate concerns a specified proposal and its projected effects rather than observed spending.",
+          "Separate projected effects, announced policy and later observed outcomes."
         ]
       },
       "references": [
@@ -883,19 +1041,46 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Government and the Economy",
+        "focus": "Compare a CBO projection with the Fed’s December 2022 decision. Identify the actor, mechanism, and expected outcome in each. Design a comparison using actual data for one claim.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "State the baseline, policy date or projection window, measured outcome and one confounder.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Estimated budgetary effects of Postal Service Reform",
+          "url": "https://www.cbo.gov/publication/57821"
+        }
+      },
+      "sourceFocus": {
+        "title": "Estimated budgetary effects of Postal Service Reform",
+        "url": "https://www.cbo.gov/publication/57821",
+        "provenance": "Congressional Budget Office · February 4, 2022 · Government cost estimate",
+        "locator": "Rules Committee Print 117-32 and the covered budget window",
+        "claim": "The estimate concerns a specified proposal and its projected effects rather than observed spending.",
+        "task": "Compare a CBO projection with the Fed’s December 2022 decision. Identify the actor, mechanism, and expected outcome in each. Design a comparison using actual data for one claim.",
+        "compareSources": [
+          {
+            "title": "Federal Open Market Committee statement, December 2022",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm"
+          },
+          {
+            "title": "Consumer Price Index, December 2022",
+            "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Distinguish a budget estimate from a central-bank policy decision and specify a test for effects.",
+        "evidence": "Explain what each record can establish and identify one observed outcome that could test a claim about either policy.",
+        "criteria": "Separate projected effects, announced policy and later observed outcomes."
       }
     },
     "economic-decisions-in-historical-context": {
@@ -907,7 +1092,7 @@
       "essential": "Compare a Depression-era Federal Reserve observation with a later series. Label nominal and real values, describe the statistical population and avoid attributing all outcomes to one policy?",
       "paragraphs": [
         "Comparing a 1930s budget with a contemporary budget requires historical context and consistent units. Nominal money amounts are not directly comparable across periods with different price levels; neither are employment estimates based on unequal populations.",
-        "The same economic policy can produce different effects depending on institutions, wars, technology and population change. Studying the Great Depression, for example, requires distinguishing banking distress, falling spending, unemployment and policy responses rather than labeling them one cause. Nominal dollar figures also require adjustment before comparisons across decades. Compare a Depression-era Federal Reserve observation with a later series. Label nominal and real values, describe the statistical population and avoid attributing all outcomes to one policy. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Contemporaries often confronted uncertain data that historians can later reconstruct more completely. Judge decisions using information available at the time rather than assuming leaders knew future outcomes. Contrast contemporaneous official forecasts with subsequent data to identify uncertainty and revised interpretation.",
+        "The same economic policy can produce different effects depending on institutions, wars, technology and population change. Studying the Great Depression, for example, requires distinguishing banking distress, falling spending, unemployment and policy responses rather than labeling them one cause. Nominal dollar figures also require adjustment before comparisons across decades. Compare a Depression-era Federal Reserve observation with a later series. Label nominal and real values, describe the statistical population and avoid attributing all outcomes to one policy.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Contemporaries often confronted uncertain data that historians can later reconstruct more completely. Judge decisions using information available at the time rather than assuming leaders knew future outcomes. Contrast contemporaneous official forecasts with subsequent data to identify uncertainty and revised interpretation.",
         "Use dated Federal Reserve or other official series to distinguish the conditions facing decision-makers from results that became visible later. Consider what contemporaries reasonably knew and which outcomes remain contested. A sound explanation avoids giving one intervention credit or blame for an entire economic era."
       ],
       "activity": "Economic Decisions in Historical Context · Senior research inquiry",
@@ -968,9 +1153,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "Comparing a 1930s budget with a contemporary budget requires historical context and consistent units. Nominal money amounts are not directly comparable across periods with differen",
-          "The same economic policy can produce different effects depending on institutions, wars, technology and population change. Studying the Great Depression, for example, requires disti",
-          "Use dated Federal Reserve or other official series to distinguish the conditions facing decision-makers from results that became visible later. Consider what contemporaries reasona"
+          "Explain how institutional conditions change the likely effects of an economic policy over time.",
+          "The essay describes an economy under financial stress and explains mechanisms linking banking panics to contraction.",
+          "Use dated evidence and explain how the constraint changes the comparison."
         ]
       },
       "references": [
@@ -1008,19 +1193,42 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Economic Decisions in Historical Context",
+        "focus": "Compare a financial problem during the banking panics with the Fed’s stated goals in 2022. Use a common analytical question about the policy mechanism while respecting differences in context and available data.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Select two bounded episodes. Record objectives, institutions, conditions and whether a common outcome measure is comparable.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Banking Panics of 1931–33",
+          "url": "https://www.federalreservehistory.org/essays/banking-panics-1931-33"
+        }
+      },
+      "sourceFocus": {
+        "title": "Banking Panics of 1931–33",
+        "url": "https://www.federalreservehistory.org/essays/banking-panics-1931-33",
+        "provenance": "Federal Reserve History · Later historical analysis",
+        "locator": "Sections on the national panics, bank failures, and policy responses",
+        "claim": "The essay describes an economy under financial stress and explains mechanisms linking banking panics to contraction.",
+        "task": "Compare a financial problem during the banking panics with the Fed’s stated goals in 2022. Use a common analytical question about the policy mechanism while respecting differences in context and available data.",
+        "compareSources": [
+          {
+            "title": "Federal Open Market Committee statement, December 2022",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Explain how institutional conditions change the likely effects of an economic policy over time.",
+        "evidence": "Name one institutional difference and one confounding factor that would limit comparing the two episodes.",
+        "criteria": "Use dated evidence and explain how the constraint changes the comparison."
       }
     },
     "democracy-and-authoritarianism": {
@@ -1032,7 +1240,7 @@
       "essential": "Select two countries and a single dated year. Compare constitutional text with a transparent governance-indicator methodology and document what the index does not measure?",
       "paragraphs": [
         "A country can hold elections without ensuring competitive opposition, independent courts or public freedoms. Measuring democracy therefore involves several institutions rather than simply labeling a nation according to its official constitutional name.",
-        "Political systems exist along multiple dimensions: contested elections, protections for expression, constraints on executives, independent adjudication and opportunities to organize. Election results by themselves do not establish the quality of democracy. A comparison also needs a specified year because institutions can change rapidly. Avoid treating every state in a broad regime category as identical. Select two countries and a single dated year. Compare constitutional text with a transparent governance-indicator methodology and document what the index does not measure. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Indicator datasets may differ in how expert judgments, legal texts and observed practices contribute to a score. Compare the methods before ranking states, and consider cases in which a formal election exists alongside restrictions that prevent meaningful political choice.",
+        "Political systems exist along multiple dimensions: contested elections, protections for expression, constraints on executives, independent adjudication and opportunities to organize. Election results by themselves do not establish the quality of democracy. A comparison also needs a specified year because institutions can change rapidly. Avoid treating every state in a broad regime category as identical. Select two countries and a single dated year. Compare constitutional text with a transparent governance-indicator methodology and document what the index does not measure.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Indicator datasets may differ in how expert judgments, legal texts and observed practices contribute to a score. Compare the methods before ranking states, and consider cases in which a formal election exists alongside restrictions that prevent meaningful political choice.",
         "Choose two countries and a specific historical year, then compare the enacted rules with a well-documented governance indicator. Evaluate who designed the index and which aspects of lived political participation it misses. The conclusion must recognize uncertainty without pretending all political systems provide equal protections."
       ],
       "activity": "Democracy and Authoritarianism · Senior research inquiry",
@@ -1093,9 +1301,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "A country can hold elections without ensuring competitive opposition, independent courts or public freedoms. Measuring democracy therefore involves several institutions rather than",
-          "Political systems exist along multiple dimensions: contested elections, protections for expression, constraints on executives, independent adjudication and opportunities to organiz",
-          "Choose two countries and a specific historical year, then compare the enacted rules with a well-documented governance indicator. Evaluate who designed the index and which aspects o"
+          "Evaluate how indicator selection changes a comparison of political systems.",
+          "The methodology measures representation, rights, rule of law, and participation as distinct dimensions.",
+          "Use comparable measures and explain what the index can and cannot capture."
         ]
       },
       "references": [
@@ -1133,19 +1341,46 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Democracy and Authoritarianism",
+        "focus": "Using the same edition and year for two countries, compare two IDEA dimensions. State why you chose them, then consider whether a different indicator would change your conclusion.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Define the dimensions and the comparison year. Record missing data and distinguish measurement choices from conclusions.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Global State of Democracy Indices methodology",
+          "url": "https://www.idea.int/publications/catalogue/gsod-indices-methodology-version-9-2025"
+        }
+      },
+      "sourceFocus": {
+        "title": "Global State of Democracy Indices methodology",
+        "url": "https://www.idea.int/publications/catalogue/gsod-indices-methodology-version-9-2025",
+        "provenance": "International IDEA · Version 9, 2025 · Published measurement methodology",
+        "locator": "Conceptual framework and the four categories used in the indices",
+        "claim": "The methodology measures representation, rights, rule of law, and participation as distinct dimensions.",
+        "task": "Using the same edition and year for two countries, compare two IDEA dimensions. State why you chose them, then consider whether a different indicator would change your conclusion.",
+        "compareSources": [
+          {
+            "title": "Basic Law for the Federal Republic of Germany",
+            "url": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html"
+          },
+          {
+            "title": "U.S. Constitution, original text",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Evaluate how indicator selection changes a comparison of political systems.",
+        "evidence": "Explain why evidence about elections can differ from evidence about the rule of law. Name one independent record that could test an indicator.",
+        "criteria": "Use comparable measures and explain what the index can and cannot capture."
       }
     },
     "comparing-political-institutions": {
@@ -1157,7 +1392,7 @@
       "essential": "Compare two dated national constitutions, identifying executive selection, removal, legislative relations and a real example of institutional practice?",
       "paragraphs": [
         "A prime minister reliant on legislative confidence holds office under a different arrangement from a separately elected president. Yet the contrast becomes misleading when the researcher ignores constitutions, coalition practices, courts and emergency powers.",
-        "A parliamentary system generally links executive leadership to the legislature, while a presidential system ordinarily elects a separately headed executive. These simplified models do not describe every constitutional arrangement. Coalition formation, electoral rules, federal structures and judicial powers can produce major differences within each category. Compare two dated national constitutions, identifying executive selection, removal, legislative relations and a real example of institutional practice. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Constitutional language alone may omit party discipline or conventions that determine how power is used. Choose a concrete dispute over executive accountability and compare the legal removal process with the political constraints that shaped whether officials could exercise that power.",
+        "A parliamentary system generally links executive leadership to the legislature, while a presidential system ordinarily elects a separately headed executive. These simplified models do not describe every constitutional arrangement. Coalition formation, electoral rules, federal structures and judicial powers can produce major differences within each category. Compare two dated national constitutions, identifying executive selection, removal, legislative relations and a real example of institutional practice.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Constitutional language alone may omit party discipline or conventions that determine how power is used. Choose a concrete dispute over executive accountability and compare the legal removal process with the political constraints that shaped whether officials could exercise that power.",
         "Study two specific national systems at clearly stated dates. Compare the formal rules for selecting and removing executive leadership and then analyze an instance of institutional practice. The goal is to explain variation within institutional types, not mechanically rank national governments by label."
       ],
       "activity": "Comparing Political Institutions · Senior research inquiry",
@@ -1218,9 +1453,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "A prime minister reliant on legislative confidence holds office under a different arrangement from a separately elected president. Yet the contrast becomes misleading when the rese",
-          "A parliamentary system generally links executive leadership to the legislature, while a presidential system ordinarily elects a separately headed executive. These simplified models",
-          "Study two specific national systems at clearly stated dates. Compare the formal rules for selecting and removing executive leadership and then analyze an instance of institutional "
+          "Compare executive selection and removal under two constitutional systems.",
+          "The Bundestag elects the Chancellor and can express no confidence by electing a successor by the required majority.",
+          "Use constitutional provisions and distinguish political confidence from the U.S. grounds and process for removal."
         ]
       },
       "references": [
@@ -1250,19 +1485,46 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Comparing Political Institutions",
+        "focus": "Construct matched scenarios for replacing the head of government in Germany and the United States. Apply the relevant provisions and test whether the formal rules address the same event.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Build a side-by-side comparison of selection, tenure, and removal. Verify one instance of practice from a dated public record.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Basic Law for the Federal Republic of Germany",
+          "url": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html"
+        }
+      },
+      "sourceFocus": {
+        "title": "Basic Law for the Federal Republic of Germany",
+        "url": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html",
+        "provenance": "German government legal portal · English translation of the Basic Law · Constitutional text",
+        "locator": "Articles 63 and 67, election of the Chancellor and vote of no confidence",
+        "claim": "The Bundestag elects the Chancellor and can express no confidence by electing a successor by the required majority.",
+        "task": "Construct matched scenarios for replacing the head of government in Germany and the United States. Apply the relevant provisions and test whether the formal rules address the same event.",
+        "compareSources": [
+          {
+            "title": "U.S. Constitution, original text",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          {
+            "title": "Global State of Democracy Indices methodology",
+            "url": "https://www.idea.int/publications/catalogue/gsod-indices-methodology-version-9-2025"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Compare executive selection and removal under two constitutional systems.",
+        "evidence": "Explain the difference between a constructive vote of no confidence and removal through impeachment and conviction.",
+        "criteria": "Use constitutional provisions and distinguish political confidence from the U.S. grounds and process for removal."
       }
     },
     "rights-and-citizenship-around-the-world": {
@@ -1274,7 +1536,7 @@
       "essential": "Compare a specific human-rights clause with one country's law and a dated independent implementation report. Distinguish residence, citizenship and voting eligibility?",
       "paragraphs": [
         "A declaration that protects an individual right may create an important moral expectation without guaranteeing a remedy in domestic courts. Citizenship, residency, public services and voting eligibility can also follow different rules within the same jurisdiction.",
-        "Universal rights statements establish moral and political aspirations, but enforcement depends on domestic law, courts, institutions and political conditions. Legal citizenship, residence, voting eligibility and access to social services are distinct questions. Compare the formal wording of a right with the means by which a person may seek protection. Compare a specific human-rights clause with one country's law and a dated independent implementation report. Distinguish residence, citizenship and voting eligibility. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. The same stated right may be enforced through constitutional litigation, ordinary statute or administrative processes. Examine who may bring a claim, whether legal assistance is available and whether a favorable ruling produces a remedy. International declarations and domestic procedures occupy different legal levels.",
+        "Universal rights statements establish moral and political aspirations, but enforcement depends on domestic law, courts, institutions and political conditions. Legal citizenship, residence, voting eligibility and access to social services are distinct questions. Compare the formal wording of a right with the means by which a person may seek protection. Compare a specific human-rights clause with one country's law and a dated independent implementation report. Distinguish residence, citizenship and voting eligibility.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. The same stated right may be enforced through constitutional litigation, ordinary statute or administrative processes. Examine who may bring a claim, whether legal assistance is available and whether a favorable ruling produces a remedy. International declarations and domestic procedures occupy different legal levels.",
         "Select one right and two legal systems. Identify the governing text, the population entitled to claim it, the enforcing institution and evidence of actual access. Compare the written promise with implementation, noting the distinction between international principle and enforceable national law."
       ],
       "activity": "Rights and Citizenship Around the World · Senior research inquiry",
@@ -1335,9 +1597,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "A declaration that protects an individual right may create an important moral expectation without guaranteeing a remedy in domestic courts. Citizenship, residency, public services ",
-          "Universal rights statements establish moral and political aspirations, but enforcement depends on domestic law, courts, institutions and political conditions. Legal citizenship, re",
-          "Select one right and two legal systems. Identify the governing text, the population entitled to claim it, the enforcing institution and evidence of actual access. Compare the writt"
+          "Distinguish an international declaration, a domestic right, and evidence of enforcement.",
+          "The constitution specifies citizens’ political rights and requires reasonable measures, within available resources, toward access to adequate housing.",
+          "State the legal level of each record and avoid inferring outcomes from text alone."
         ]
       },
       "references": [
@@ -1367,19 +1629,42 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Rights and Citizenship Around the World",
+        "focus": "Compare one right in the declaration and South Africa’s constitution. Specify who holds the right and what an institution must do, then identify a court or administrative record that could show application.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Record the exact article or section and whether the provision contains a condition or implementation obligation.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "South Africa’s Constitution, Bill of Rights",
+          "url": "https://www.justice.gov.za/legislation/constitution/chp02.html"
+        }
+      },
+      "sourceFocus": {
+        "title": "South Africa’s Constitution, Bill of Rights",
+        "url": "https://www.justice.gov.za/legislation/constitution/chp02.html",
+        "provenance": "Republic of South Africa · 1996 Constitution · Primary constitutional text",
+        "locator": "Sections 19 and 26, political rights and access to housing",
+        "claim": "The constitution specifies citizens’ political rights and requires reasonable measures, within available resources, toward access to adequate housing.",
+        "task": "Compare one right in the declaration and South Africa’s constitution. Specify who holds the right and what an institution must do, then identify a court or administrative record that could show application.",
+        "compareSources": [
+          {
+            "title": "Universal Declaration of Human Rights",
+            "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Distinguish an international declaration, a domestic right, and evidence of enforcement.",
+        "evidence": "Explain one similarity and one difference between the selected provisions, then identify evidence of enforcement.",
+        "criteria": "State the legal level of each record and avoid inferring outcomes from text alone."
       }
     },
     "political-systems-and-contemporary-challenges": {
@@ -1391,7 +1676,7 @@
       "essential": "Trace one cross-border policy through an international commitment and a domestic implementation mechanism. Analyze jurisdiction, trade-offs, local participation and a measurable result?",
       "paragraphs": [
         "Flooding, migration and digital privacy demand decisions across local, national and international jurisdictions. A global agreement may establish objectives but leave practical implementation to states, cities and agencies with different responsibilities.",
-        "Climate adaptation, migration and digital privacy create problems that cross administrative borders. Local authorities, national governments and international bodies may have different legal powers and resources. A proposed solution must name who can act, what evidence measures progress, what trade-offs exist and whose interests are represented. Trace one cross-border policy through an international commitment and a domestic implementation mechanism. Analyze jurisdiction, trade-offs, local participation and a measurable result. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. For cross-border policies, the authority to announce goals and the ability to deliver services may rest with different institutions. Map the policy chain from agreement to legislation to funding to implementation. Then explain which part of that chain is supported by available evidence.",
+        "Climate adaptation, migration and digital privacy create problems that cross administrative borders. Local authorities, national governments and international bodies may have different legal powers and resources. A proposed solution must name who can act, what evidence measures progress, what trade-offs exist and whose interests are represented. Trace one cross-border policy through an international commitment and a domestic implementation mechanism. Analyze jurisdiction, trade-offs, local participation and a measurable result.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. For cross-border policies, the authority to announce goals and the ability to deliver services may rest with different institutions. Map the policy chain from agreement to legislation to funding to implementation. Then explain which part of that chain is supported by available evidence.",
         "Analyze one bounded policy dispute from initial commitment through a documented implementation decision. Compare whose interests are represented, what resources are available, and how outcomes would be measured. Treat a summit announcement as evidence of official intent, not proof of local success."
       ],
       "activity": "Political Systems and Contemporary Challenges · Senior research inquiry",
@@ -1452,9 +1737,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "Flooding, migration and digital privacy demand decisions across local, national and international jurisdictions. A global agreement may establish objectives but leave practical imp",
-          "Climate adaptation, migration and digital privacy create problems that cross administrative borders. Local authorities, national governments and international bodies may have diffe",
-          "Analyze one bounded policy dispute from initial commitment through a documented implementation decision. Compare whose interests are represented, what resources are available, and "
+          "Design a comparative test of how governments turn a shared commitment into domestic action.",
+          "Each party prepares and communicates national contributions and pursues domestic mitigation measures. A contribution and its implementation are different records.",
+          "Explain who committed to what, what the metric measures, and one limit on comparison."
         ]
       },
       "references": [
@@ -1484,19 +1769,46 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Political Systems and Contemporary Challenges",
+        "focus": "Choose two parties to the Paris Agreement. Compare dated contributions on the same issue, then locate an implementation or reporting record and address a plausible alternative explanation for any difference.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Match the two time periods and outcomes. Record differences in legal authority, resources or reporting that affect comparability.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Paris Agreement, Article 4",
+          "url": "https://unfccc.int/resource/docs/2015/cop21/eng/10a01.pdf"
+        }
+      },
+      "sourceFocus": {
+        "title": "Paris Agreement, Article 4",
+        "url": "https://unfccc.int/resource/docs/2015/cop21/eng/10a01.pdf",
+        "provenance": "Parties to the UN climate convention · December 2015 · Primary international agreement",
+        "locator": "Decision 1/CP.21 annex, Article 4(2) and 4(9)",
+        "claim": "Each party prepares and communicates national contributions and pursues domestic mitigation measures. A contribution and its implementation are different records.",
+        "task": "Choose two parties to the Paris Agreement. Compare dated contributions on the same issue, then locate an implementation or reporting record and address a plausible alternative explanation for any difference.",
+        "compareSources": [
+          {
+            "title": "Basic Law for the Federal Republic of Germany",
+            "url": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html"
+          },
+          {
+            "title": "Global State of Democracy Indices methodology",
+            "url": "https://www.idea.int/publications/catalogue/gsod-indices-methodology-version-9-2025"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Design a comparative test of how governments turn a shared commitment into domestic action.",
+        "evidence": "Distinguish a stated contribution from a measured outcome and name a comparable indicator.",
+        "criteria": "Explain who committed to what, what the metric measures, and one limit on comparison."
       }
     },
     "population-and-migration-patterns": {
@@ -1508,7 +1820,7 @@
       "essential": "Choose two dated statistical series, reconcile their definitions of migration and population and build a comparison that distinguishes counts from rates?",
       "paragraphs": [
         "Population change results from births, deaths and net migration, but the same totals may conceal very different demographic processes. A migrant stock measured on a particular date differs from flows counted during a specified period.",
-        "Population change combines births, deaths and net migration. Absolute numbers, percentages and rates answer different questions; comparing two locations without common denominators can mislead. Forced displacement, labor migration and family reunification have distinct causes and available data may undercount informal or undocumented movement. Choose two dated statistical series, reconcile their definitions of migration and population and build a comparison that distinguishes counts from rates. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. People may be classified differently when borders change or governments revise categories. A survey that counts foreign-born residents is not equivalent to a register of annual arrivals. Check whether displaced people and temporary residents are included before drawing conclusions about mobility.",
+        "Population change combines births, deaths and net migration. Absolute numbers, percentages and rates answer different questions; comparing two locations without common denominators can mislead. Forced displacement, labor migration and family reunification have distinct causes and available data may undercount informal or undocumented movement. Choose two dated statistical series, reconcile their definitions of migration and population and build a comparison that distinguishes counts from rates.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. People may be classified differently when borders change or governments revise categories. A survey that counts foreign-born residents is not equivalent to a register of annual arrivals. Check whether displaced people and temporary residents are included before drawing conclusions about mobility.",
         "Choose two comparable datasets and audit their definitions, intervals and populations. Investigate undercounting, forced displacement and changing national boundaries before presenting a cross-country claim. Explain whether the observed trend supports a causal theory or simply documents movement."
       ],
       "activity": "Population and Migration Patterns · Senior research inquiry",
@@ -1569,9 +1881,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "Population change results from births, deaths and net migration, but the same totals may conceal very different demographic processes. A migrant stock measured on a particular date",
-          "Population change combines births, deaths and net migration. Absolute numbers, percentages and rates answer different questions; comparing two locations without common denominators",
-          "Choose two comparable datasets and audit their definitions, intervals and populations. Investigate undercounting, forced displacement and changing national boundaries before presen"
+          "Decompose population change and explain residual differences and data revisions.",
+          "The county tables report annual estimates and components including births, deaths, and domestic and international net migration.",
+          "Use one vintage and distinguish counts, rates, and residuals."
         ]
       },
       "references": [
@@ -1593,19 +1905,42 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Population and Migration Patterns",
+        "focus": "Choose two counties from the same Census vintage and one shared period. Compare births minus deaths with net migration, then account for any residual or definitions that affect reconciliation.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Record geography, vintage, period, and fields. Show arithmetic and explain which component accounts for the largest difference.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "County population totals and components, 2020–2024 (CSV)",
+          "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv"
+        }
+      },
+      "sourceFocus": {
+        "title": "County population totals and components, 2020–2024 (CSV)",
+        "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv",
+        "provenance": "U.S. Census Bureau · Vintage 2024 population estimates · Official data",
+        "locator": "County rows, POPESTIMATE2023 and POPESTIMATE2024, BIRTHS2024, DEATHS2024, NETMIG2024, and RESIDUAL2024",
+        "claim": "The county tables report annual estimates and components including births, deaths, and domestic and international net migration.",
+        "task": "Choose two counties from the same Census vintage and one shared period. Compare births minus deaths with net migration, then account for any residual or definitions that affect reconciliation.",
+        "compareSources": [
+          {
+            "title": "County population estimates and components file layout",
+            "url": "https://www2.census.gov/programs-surveys/popest/technical-documentation/file-layouts/2020-2024/CO-EST2024-ALLDATA.pdf"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Decompose population change and explain residual differences and data revisions.",
+        "evidence": "Explain why equal total growth can conceal different patterns of natural increase and migration.",
+        "criteria": "Use one vintage and distinguish counts, rates, and residuals."
       }
     },
     "urbanization-and-global-cities": {
@@ -1617,7 +1952,7 @@
       "essential": "Compare metropolitan areas using consistent geographic units and city definitions. Note administrative annexation, housing conditions and access to services before interpreting trends?",
       "paragraphs": [
         "An urban growth rate appears objective until the reader asks how a country defines a city. Administrative annexation or reclassification can increase a measured urban population even without migration by the residents newly included.",
-        "An urbanization rate describes the share of people counted as urban, which may depend on a country's definition of urban settlement. City boundaries can expand even when residents have not moved. Housing costs, informal settlements, water provision and transport access reveal patterns obscured by a single city-growth statistic. Compare metropolitan areas using consistent geographic units and city definitions. Note administrative annexation, housing conditions and access to services before interpreting trends. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. A city can gain population without improving residents' access to safe housing, water or transport. Compare spatial changes with service indicators, recognizing that metropolitan and municipal boundaries may differ. Unequal access can persist even where the aggregate urban economy expands.",
+        "An urbanization rate describes the share of people counted as urban, which may depend on a country's definition of urban settlement. City boundaries can expand even when residents have not moved. Housing costs, informal settlements, water provision and transport access reveal patterns obscured by a single city-growth statistic. Compare metropolitan areas using consistent geographic units and city definitions. Note administrative annexation, housing conditions and access to services before interpreting trends.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. A city can gain population without improving residents' access to safe housing, water or transport. Compare spatial changes with service indicators, recognizing that metropolitan and municipal boundaries may differ. Unequal access can persist even where the aggregate urban economy expands.",
         "Compare places using compatible boundaries and time periods, then bring housing, water, transport and employment into the analysis. Distinguish changes in measurement from changes in lived urban conditions. A meaningful conclusion must make the selected geographic scale visible."
       ],
       "activity": "Urbanization and Global Cities · Senior research inquiry",
@@ -1678,9 +2013,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "An urban growth rate appears objective until the reader asks how a country defines a city. Administrative annexation or reclassification can increase a measured urban population ev",
-          "An urbanization rate describes the share of people counted as urban, which may depend on a country's definition of urban settlement. City boundaries can expand even when residents ",
-          "Compare places using compatible boundaries and time periods, then bring housing, water, transport and employment into the analysis. Distinguish changes in measurement from changes "
+          "Evaluate how boundary and classification choices affect claims about urbanization.",
+          "The classification uses criteria for densely developed territory and minimum thresholds. An urban area need not share a city’s legal boundary.",
+          "Name the unit and definition and explain a consequence for comparisons."
         ]
       },
       "references": [
@@ -1710,19 +2045,46 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Urbanization and Global Cities",
+        "focus": "Compare a 2020 Census urban area definition with the UN harmonized or national-definition method. Explain how the category could affect measured urban share without changes in where anyone lives.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Make a comparison table for at least two definitions. Record threshold, geographic unit, and year.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "U.S. Census urban and rural classification",
+          "url": "https://www.census.gov/programs-surveys/geography/guidance/geo-areas/urban-rural.html"
+        }
+      },
+      "sourceFocus": {
+        "title": "U.S. Census urban and rural classification",
+        "url": "https://www.census.gov/programs-surveys/geography/guidance/geo-areas/urban-rural.html",
+        "provenance": "U.S. Census Bureau · 2020 Census criteria · Official geographic definition",
+        "locator": "2020 criteria for urban areas",
+        "claim": "The classification uses criteria for densely developed territory and minimum thresholds. An urban area need not share a city’s legal boundary.",
+        "task": "Compare a 2020 Census urban area definition with the UN harmonized or national-definition method. Explain how the category could affect measured urban share without changes in where anyone lives.",
+        "compareSources": [
+          {
+            "title": "World Urbanization Prospects methodology",
+            "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_methodological_report.pdf"
+          },
+          {
+            "title": "County population totals and components, 2020–2024 (CSV)",
+            "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Evaluate how boundary and classification choices affect claims about urbanization.",
+        "evidence": "Give an example of why municipal population and urban area population can differ.",
+        "criteria": "Name the unit and definition and explain a consequence for comparisons."
       }
     },
     "cultural-landscapes": {
@@ -1734,7 +2096,7 @@
       "essential": "Trace one named place using historic maps and oral accounts. Identify whose memory the map preserves, and how relocation or renaming affected different residents?",
       "paragraphs": [
         "A street name, monument or surviving building can be a record of political power and collective memory. Yet the built environment preserves some communities' choices more prominently than others, and landscapes change meaning across generations.",
-        "Cultural landscapes record relationships among environment, memory, labor, belief and power. Street names, land use, architecture and monuments are evidence of past choices, but surviving structures may privilege groups with resources or official recognition. Maps made at different dates can make change visible without revealing every resident's experience. Trace one named place using historic maps and oral accounts. Identify whose memory the map preserves, and how relocation or renaming affected different residents. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Maps preserve the categories and purposes of their makers. A property map, transport map and community sketch can show different aspects of the same place. Compare changes in features with residents' accounts before concluding that a redesigned landscape benefited the people who lived there.",
+        "Cultural landscapes record relationships among environment, memory, labor, belief and power. Street names, land use, architecture and monuments are evidence of past choices, but surviving structures may privilege groups with resources or official recognition. Maps made at different dates can make change visible without revealing every resident's experience. Trace one named place using historic maps and oral accounts. Identify whose memory the map preserves, and how relocation or renaming affected different residents.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Maps preserve the categories and purposes of their makers. A property map, transport map and community sketch can show different aspects of the same place. Compare changes in features with residents' accounts before concluding that a redesigned landscape benefited the people who lived there.",
         "Place two dated maps next to a community account or public planning record. Identify what was renamed, removed, protected or built and whose interpretation shaped that decision. Avoid treating one official memorial as evidence that all residents shared the same historical memory."
       ],
       "activity": "Cultural Landscapes · Senior research inquiry",
@@ -1795,9 +2157,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "A street name, monument or surviving building can be a record of political power and collective memory. Yet the built environment preserves some communities' choices more prominent",
-          "Cultural landscapes record relationships among environment, memory, labor, belief and power. Street names, land use, architecture and monuments are evidence of past choices, but su",
-          "Place two dated maps next to a community account or public planning record. Identify what was renamed, removed, protected or built and whose interpretation shaped that decision. Av"
+          "Read a historical landscape map as a document produced by an institution and compare it with independent place evidence.",
+          "The map shows categories assigned by HOLC. The categories encode the agency’s appraisals and do not describe residents’ own views.",
+          "Distinguish the institution’s categories from evidence of residents’ experiences."
         ]
       },
       "references": [
@@ -1827,19 +2189,46 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Cultural Landscapes",
+        "focus": "Choose one area on the 1937 Richmond map. Compare the mortgage-risk classification with a dated local record or a later, well-defined geographic measure. Explain how to match boundaries and what remains uncertain.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Record map title, date, legend, and scale. State how you will handle inconsistent boundaries and missing community voices.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Home Owners’ Loan Corporation map of Richmond",
+          "url": "https://www.lva.virginia.gov/events/exhibitions/online/oe/items/show/32"
+        }
+      },
+      "sourceFocus": {
+        "title": "Home Owners’ Loan Corporation map of Richmond",
+        "url": "https://www.lva.virginia.gov/events/exhibitions/online/oe/items/show/32",
+        "provenance": "Home Owners’ Loan Corporation · 1937 · Primary map presented by the Library of Virginia",
+        "locator": "Map legend and a selected graded area",
+        "claim": "The map shows categories assigned by HOLC. The categories encode the agency’s appraisals and do not describe residents’ own views.",
+        "task": "Choose one area on the 1937 Richmond map. Compare the mortgage-risk classification with a dated local record or a later, well-defined geographic measure. Explain how to match boundaries and what remains uncertain.",
+        "compareSources": [
+          {
+            "title": "U.S. Census urban and rural classification",
+            "url": "https://www.census.gov/programs-surveys/geography/guidance/geo-areas/urban-rural.html"
+          },
+          {
+            "title": "County population totals and components, 2020–2024 (CSV)",
+            "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Read a historical landscape map as a document produced by an institution and compare it with independent place evidence.",
+        "evidence": "Explain one thing the map establishes about HOLC’s classification and one thing it cannot establish about the neighborhood.",
+        "criteria": "Distinguish the institution’s categories from evidence of residents’ experiences."
       }
     },
     "geography-development-and-inequality": {
@@ -1851,7 +2240,7 @@
       "essential": "Compare a real GDP-per-capita series with an inequality and health/education measure for one country. Specify units, years, purchasing-power adjustment and missing data?",
       "paragraphs": [
         "A rising national income average is not the same thing as an improvement in every household's circumstances. Development also involves health, education, access to infrastructure and environmental risks; different indicators capture different dimensions.",
-        "Per-capita income is an average and can conceal inequality within a country. Purchasing-power adjustments help comparisons but cannot fully capture well-being; health, education, infrastructure and environmental burdens add context. Development indicators are produced through institutions with varying data capacity, so missing entries are not zeroes. Compare a real GDP-per-capita series with an inequality and health/education measure for one country. Specify units, years, purchasing-power adjustment and missing data. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Income inequality and poverty are distinct measures, and a country's standing can change depending on which index is selected. Report the indicator's definition, year and method. Consider how the distribution of income intersects with education, health and exposure to environmental risk.",
+        "Per-capita income is an average and can conceal inequality within a country. Purchasing-power adjustments help comparisons but cannot fully capture well-being; health, education, infrastructure and environmental burdens add context. Development indicators are produced through institutions with varying data capacity, so missing entries are not zeroes. Compare a real GDP-per-capita series with an inequality and health/education measure for one country. Specify units, years, purchasing-power adjustment and missing data.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Income inequality and poverty are distinct measures, and a country's standing can change depending on which index is selected. Report the indicator's definition, year and method. Consider how the distribution of income intersects with education, health and exposure to environmental risk.",
         "Compare a properly defined national income series with a distributional measure and a separate human-development outcome. Check currency basis, purchasing-power adjustment, observation date and missing data. Explain why aggregation can obscure the people most affected by unequal opportunities."
       ],
       "activity": "Geography, Development, and Inequality · Senior research inquiry",
@@ -1912,9 +2301,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "A rising national income average is not the same thing as an improvement in every household's circumstances. Development also involves health, education, access to infrastructure a",
-          "Per-capita income is an average and can conceal inequality within a country. Purchasing-power adjustments help comparisons but cannot fully capture well-being; health, education, i",
-          "Compare a properly defined national income series with a distributional measure and a separate human-development outcome. Check currency basis, purchasing-power adjustment, observa"
+          "Compare average output with distribution and document why two countries may be difficult to compare.",
+          "The indicator reports aggregate output divided by population in constant 2015 dollars.",
+          "Avoid equating production with household income and distinguish average from distribution."
         ]
       },
       "references": [
@@ -1952,19 +2341,46 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Geography, Development, and Inequality",
+        "focus": "Choose two countries and check whether both series are available for compatible years. Compare GDP per person with a distribution measure, noting income-versus-consumption coverage and one missing dimension.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Record indicator code, unit, underlying survey measure, year, and any rule used to handle missing data.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "GDP per capita, constant 2015 U.S. dollars",
+          "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.PCAP.KD"
+        }
+      },
+      "sourceFocus": {
+        "title": "GDP per capita, constant 2015 U.S. dollars",
+        "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/NY.GDP.PCAP.KD",
+        "provenance": "World Bank · World Development Indicators · Series metadata",
+        "locator": "Indicator definition and unit for NY.GDP.PCAP.KD",
+        "claim": "The indicator reports aggregate output divided by population in constant 2015 dollars.",
+        "task": "Choose two countries and check whether both series are available for compatible years. Compare GDP per person with a distribution measure, noting income-versus-consumption coverage and one missing dimension.",
+        "compareSources": [
+          {
+            "title": "Gini index, definition and comparability",
+            "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SI.POV.GINI"
+          },
+          {
+            "title": "World Urbanization Prospects methodology",
+            "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_methodological_report.pdf"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Compare average output with distribution and document why two countries may be difficult to compare.",
+        "evidence": "State a claim about one indicator that cannot be extended to the other and explain why.",
+        "criteria": "Avoid equating production with household income and distinguish average from distribution."
       }
     },
     "understanding-history-through-everyday-life": {
@@ -1976,7 +2392,7 @@
       "essential": "Use a dated household document and a regional price or population series to determine which broader claims can be supported and which remain local?",
       "paragraphs": [
         "A family's receipt or recipe can reveal a great deal about prices, food practices and household routines. It cannot represent the choices of every family in the region. The power of everyday historical evidence comes from how a situated case is contextualized.",
-        "Shopping lists, recipes, transit tickets, family photographs and household inventories can show changes in labor, consumption and technology. Such materials survive unevenly and household experiences differ by race, class, gender and location. A single family's record is a valuable case study, not a representative sample of everyone alive. Use a dated household document and a regional price or population series to determine which broader claims can be supported and which remain local. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. A shopping record is most valuable when paired with a household's circumstances and the prices available in nearby markets. Family structure, access to wages and informal exchange may change what the purchase means. Generalize only after comparing the case with independent demographic evidence.",
+        "Shopping lists, recipes, transit tickets, family photographs and household inventories can show changes in labor, consumption and technology. Such materials survive unevenly and household experiences differ by race, class, gender and location. A single family's record is a valuable case study, not a representative sample of everyone alive. Use a dated household document and a regional price or population series to determine which broader claims can be supported and which remain local.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. A shopping record is most valuable when paired with a household's circumstances and the prices available in nearby markets. Family structure, access to wages and informal exchange may change what the purchase means. Generalize only after comparing the case with independent demographic evidence.",
         "Combine the household item with a contemporaneous price series, map or oral account. Note who preserved the object and why. Then construct a narrative that distinguishes the individual's documented experience from a larger social pattern inferred from independent evidence."
       ],
       "activity": "Understanding History Through Everyday Life · Senior research inquiry",
@@ -2037,9 +2453,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "A family's receipt or recipe can reveal a great deal about prices, food practices and household routines. It cannot represent the choices of every family in the region. The power o",
-          "Shopping lists, recipes, transit tickets, family photographs and household inventories can show changes in labor, consumption and technology. Such materials survive unevenly and ho",
-          "Combine the household item with a contemporaneous price series, map or oral account. Note who preserved the object and why. Then construct a narrative that distinguishes the indivi"
+          "Analyze a material object and a later record to distinguish observed features from historical interpretation.",
+          "The surviving counter and its catalog connect a commercial space with the sit-in. The catalog supplies later historical interpretation.",
+          "Distinguish material evidence, catalog context and inference."
         ]
       },
       "references": [
@@ -2069,19 +2485,46 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Understanding History Through Everyday Life",
+        "focus": "Read the lunch counter as a designed public space and compare its catalog with an independently produced record about organizing. Identify a missing perspective and what additional artifact or account could help.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Describe an observable feature before interpreting it. Keep the object, label, and corroborating record separately attributed.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Greensboro Lunch Counter",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_1160694"
+        }
+      },
+      "sourceFocus": {
+        "title": "Greensboro Lunch Counter",
+        "url": "https://americanhistory.si.edu/collections/object/nmah_1160694",
+        "provenance": "Smithsonian National Museum of American History · Object associated with 1960 sit-ins · Material record with catalog context",
+        "locator": "Object image and description of the February 1 protest",
+        "claim": "The surviving counter and its catalog connect a commercial space with the sit-in. The catalog supplies later historical interpretation.",
+        "task": "Read the lunch counter as a designed public space and compare its catalog with an independently produced record about organizing. Identify a missing perspective and what additional artifact or account could help.",
+        "compareSources": [
+          {
+            "title": "Martha Prescod Norman Noonan oral history",
+            "url": "https://www.loc.gov/item/2015669179/"
+          },
+          {
+            "title": "Civil Rights Act of 1964, Title II",
+            "url": "https://www.archives.gov/milestone-documents/civil-rights-act"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Analyze a material object and a later record to distinguish observed features from historical interpretation.",
+        "evidence": "Explain one claim supported by the object or catalog and a claim requiring an additional source.",
+        "criteria": "Distinguish material evidence, catalog context and inference."
       }
     },
     "sports-entertainment-and-social-change": {
@@ -2093,7 +2536,7 @@
       "essential": "Compare a policy announcement with athlete or performer testimony and later participation data. Separate symbolic milestones from sustained institutional change?",
       "paragraphs": [
         "A sporting milestone may become a symbol of integration, representation or national identity. Whether institutional conditions changed afterward is a separate question involving contracts, opportunities, labor relations and the lives of participants.",
-        "Sports and entertainment institutions can reflect struggles over segregation, gender access, labor rights and representation. A major sporting event can become an emblem of change while leaving deeper inequalities unresolved. Publicity photographs reveal how institutions wished to be seen; labor contracts, attendance figures and participant testimony provide different evidence. Compare a policy announcement with athlete or performer testimony and later participation data. Separate symbolic milestones from sustained institutional change. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Institutional policy changes can be dated precisely, but a public announcement may precede changes in hiring, facilities or participation. Test the significance of a milestone with records from before and after, while recognizing that participants may disagree over what counted as progress.",
+        "Sports and entertainment institutions can reflect struggles over segregation, gender access, labor rights and representation. A major sporting event can become an emblem of change while leaving deeper inequalities unresolved. Publicity photographs reveal how institutions wished to be seen; labor contracts, attendance figures and participant testimony provide different evidence. Compare a policy announcement with athlete or performer testimony and later participation data. Separate symbolic milestones from sustained institutional change.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Institutional policy changes can be dated precisely, but a public announcement may precede changes in hiring, facilities or participation. Test the significance of a milestone with records from before and after, while recognizing that participants may disagree over what counted as progress.",
         "Read a league announcement or publicity image against participant testimony and dated employment records. Identify both symbolic significance and measurable consequences, and distinguish short-term celebration from persistent institutional barriers. A compelling event can matter even if it did not resolve every inequality."
       ],
       "activity": "Sports, Entertainment, and Social Change · Senior research inquiry",
@@ -2154,9 +2597,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "A sporting milestone may become a symbol of integration, representation or national identity. Whether institutional conditions changed afterward is a separate question involving co",
-          "Sports and entertainment institutions can reflect struggles over segregation, gender access, labor rights and representation. A major sporting event can become an emblem of change ",
-          "Read a league announcement or publicity image against participant testimony and dated employment records. Identify both symbolic significance and measurable consequences, and disti"
+          "Evaluate a public figure’s intervention without assuming fame alone produced a policy result.",
+          "Robinson challenged delay and urged presidential leadership. The letter records his argument and intended recipient.",
+          "Distinguish advocacy, reception and consequences."
         ]
       },
       "references": [
@@ -2194,19 +2637,46 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Sports, Entertainment, and Social Change",
+        "focus": "Compare Robinson’s appeal to Eisenhower with a dated action by a public institution or organizer. Explain what the letter demonstrates about advocacy and what would be needed to argue it influenced an outcome.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Trace possible influence through dated records. Identify at least one competing influence and a way to test it.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Jackie Robinson’s letter to President Eisenhower",
+          "url": "https://www.archives.gov/education/lessons/jackie-robinson/letter-1958.html"
+        }
+      },
+      "sourceFocus": {
+        "title": "Jackie Robinson’s letter to President Eisenhower",
+        "url": "https://www.archives.gov/education/lessons/jackie-robinson/letter-1958.html",
+        "provenance": "Jackie Robinson · May 13, 1958 · Primary correspondence",
+        "locator": "Letter about civil rights and the president’s appeal for patience",
+        "claim": "Robinson challenged delay and urged presidential leadership. The letter records his argument and intended recipient.",
+        "task": "Compare Robinson’s appeal to Eisenhower with a dated action by a public institution or organizer. Explain what the letter demonstrates about advocacy and what would be needed to argue it influenced an outcome.",
+        "compareSources": [
+          {
+            "title": "Civil Rights Act of 1964, Title II",
+            "url": "https://www.archives.gov/milestone-documents/civil-rights-act"
+          },
+          {
+            "title": "Greensboro Lunch Counter",
+            "url": "https://americanhistory.si.edu/collections/object/nmah_1160694"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Evaluate a public figure’s intervention without assuming fame alone produced a policy result.",
+        "evidence": "State what Robinson asked for and name evidence needed to link the letter to a later action.",
+        "criteria": "Distinguish advocacy, reception and consequences."
       }
     },
     "media-identity-and-historical-memory": {
@@ -2218,7 +2688,7 @@
       "essential": "Analyze a film or memorial against an archival record, marking omitted actors, altered chronology and the production era's political concerns?",
       "paragraphs": [
         "Films and memorials shape how audiences imagine the past by selecting scenes, silencing characters and choosing where a story begins and ends. Those decisions reveal the maker's historical moment as well as the event supposedly being represented.",
-        "Films, news coverage, advertisements and memorials do not merely depict the past; they select episodes, frame responsibility and shape public memory. Different versions of a story may reflect the needs of their audiences. Distinguish what an image literally shows, what its creator claims and how later viewers interpreted it. Analyze a film or memorial against an archival record, marking omitted actors, altered chronology and the production era's political concerns. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. A filmmaker may condense several people into one character or change chronology for narrative effect. Determine whether those choices alter the causal account rather than merely shortening it. Historical authenticity involves the interpretation of surviving evidence, not only accurate costumes and sets.",
+        "Films, news coverage, advertisements and memorials do not merely depict the past; they select episodes, frame responsibility and shape public memory. Different versions of a story may reflect the needs of their audiences. Distinguish what an image literally shows, what its creator claims and how later viewers interpreted it. Analyze a film or memorial against an archival record, marking omitted actors, altered chronology and the production era's political concerns.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. A filmmaker may condense several people into one character or change chronology for narrative effect. Determine whether those choices alter the causal account rather than merely shortening it. Historical authenticity involves the interpretation of surviving evidence, not only accurate costumes and sets.",
         "Select a historical depiction and compare its timeline and central claims with contemporaneous records. Record deliberate compression, disputed interpretations and omitted groups. Evaluate the work's public-memory function without confusing audience response with proof of documentary accuracy."
       ],
       "activity": "Media, Identity, and Historical Memory · Senior research inquiry",
@@ -2279,9 +2749,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "Films and memorials shape how audiences imagine the past by selecting scenes, silencing characters and choosing where a story begins and ends. Those decisions reveal the maker's hi",
-          "Films, news coverage, advertisements and memorials do not merely depict the past; they select episodes, frame responsibility and shape public memory. Different versions of a story ",
-          "Select a historical depiction and compare its timeline and central claims with contemporaneous records. Record deliberate compression, disputed interpretations and omitted groups. "
+          "Compare original audience and later circulation to explain how an image’s public meaning changed.",
+          "The poster originally circulated within Westinghouse. Its later association with Rosie the Riveter reflects a change in public meaning.",
+          "Use the display or distribution context rather than inferring reception from appearance alone."
         ]
       },
       "references": [
@@ -2311,19 +2781,42 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Media, Identity, and Historical Memory",
+        "focus": "Compare the poster’s original use with a later publication, exhibit or campaign that repurposed it. Identify changes in caption, audience or message and collect dated evidence for both contexts.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Create a two-date image-use log. Preserve source and caption information for both appearances.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "We Can Do It! poster",
+          "url": "https://www.archives.gov/research/still-pictures/highlights/we-can-do-it"
+        }
+      },
+      "sourceFocus": {
+        "title": "We Can Do It! poster",
+        "url": "https://www.archives.gov/research/still-pictures/highlights/we-can-do-it",
+        "provenance": "J. Howard Miller for Westinghouse · circa 1942 · Primary poster and archival context",
+        "locator": "Image and archival explanation of original and later circulation",
+        "claim": "The poster originally circulated within Westinghouse. Its later association with Rosie the Riveter reflects a change in public meaning.",
+        "task": "Compare the poster’s original use with a later publication, exhibit or campaign that repurposed it. Identify changes in caption, audience or message and collect dated evidence for both contexts.",
+        "compareSources": [
+          {
+            "title": "Greensboro Lunch Counter",
+            "url": "https://americanhistory.si.edu/collections/object/nmah_1160694"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Compare original audience and later circulation to explain how an image’s public meaning changed.",
+        "evidence": "Explain one difference between the poster’s initial audience and its later public meaning, and identify the evidence.",
+        "criteria": "Use the display or distribution context rather than inferring reception from appearance alone."
       }
     },
     "oral-history-and-community-storytelling": {
@@ -2335,7 +2828,7 @@
       "essential": "Design a consent-based oral history protocol, conduct or simulate only a hypothetical interview, and explain how corroborating archives support context without dismissing the narrator?",
       "paragraphs": [
         "Oral history can preserve experiences that institutions never recorded, including emotion, memory and local vocabulary. Its value does not require treating recollection as an infallible chronology, but responsible research does require respecting the person who shares it.",
-        "Oral histories preserve lived experience, vocabulary, emotion and interpretation, but recollections can change over time. Ethical interviewing requires informed consent and agreement about recording, storage, access and withdrawal. Personal testimony should be contextualized and corroborated where possible without dismissing the narrator's own understanding. Design a consent-based oral history protocol, conduct or simulate only a hypothetical interview, and explain how corroborating archives support context without dismissing the narrator. A strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Participants may restrict the public use of recordings or require conditions for access; those decisions are part of ethical scholarship, not administrative inconvenience. Record transcription decisions and note when translation or editing changes meaning. Preserve the distinction between the narrator's words and editorial summary.",
+        "Oral histories preserve lived experience, vocabulary, emotion and interpretation, but recollections can change over time. Ethical interviewing requires informed consent and agreement about recording, storage, access and withdrawal. Personal testimony should be contextualized and corroborated where possible without dismissing the narrator's own understanding. Design a consent-based oral history protocol, conduct or simulate only a hypothetical interview, and explain how corroborating archives support context without dismissing the narrator.\n\nA strong analysis explicitly identifies the observational limits of its sources: what the record measures, what it omits, and what independent evidence could challenge the preferred explanation. Participants may restrict the public use of recordings or require conditions for access; those decisions are part of ethical scholarship, not administrative inconvenience. Record transcription decisions and note when translation or editing changes meaning. Preserve the distinction between the narrator's words and editorial summary.",
         "Plan interviewing around informed consent, confidentiality, storage, access and the participant's right to understand intended use. Compare remembered details with independent records where appropriate, explain discrepancies carefully and keep the narrator's meaning distinguishable from the researcher's later interpretation."
       ],
       "activity": "Oral History and Community Storytelling · Senior research inquiry",
@@ -2396,9 +2889,9 @@
           "Extended claim and limitations"
         ],
         "descriptions": [
-          "Oral history can preserve experiences that institutions never recorded, including emotion, memory and local vocabulary. Its value does not require treating recollection as an infal",
-          "Oral histories preserve lived experience, vocabulary, emotion and interpretation, but recollections can change over time. Ethical interviewing requires informed consent and agreeme",
-          "Plan interviewing around informed consent, confidentiality, storage, access and the participant's right to understand intended use. Compare remembered details with independent reco"
+          "Compare retrospective testimony with an independent record and design an ethical plan for using it.",
+          "The interview records a participant’s later recollections and interpretation of organizing.",
+          "Treat testimony as evidence of lived experience and distinguish permission to record from permission to share."
         ]
       },
       "references": [
@@ -2428,20 +2921,231 @@
         }
       ],
       "researchWorkshop": {
-        "focus": "Independent Grade 12 inquiry — Oral History and Community Storytelling",
+        "focus": "Use two segments of Noonan’s published interview to identify how her memory frames a campaign. Compare one statement with a separate record. If proposing your own interview, explain consent, intended audience, access, and review before release.",
         "deliverables": [
-          "Focused, testable research question and methods note",
-          "Annotated dossier of at least three sources from at least two independently produced origins",
-          "Dated quantitative, geographic or original-document evidence with defined units",
-          "700–1,000-word sustained argument or equivalent product with rival explanation, citations and revision memo"
+          "Log exact timestamps or transcript pages. State who could access the recording, what permissions are needed, and which evidence you would use to corroborate it.",
+          "An annotated dossier of three or more dated records from at least two independent origins. Cite the page, section, row, image or timestamp supporting each claim.",
+          "A dated table, map, comparison or source log that lets another student check how you reached your result.",
+          "A 700–1,000-word argument or equivalent documented product, with a rival explanation and a revision note identifying what new evidence could change your claim."
         ],
         "rubric": [
           "Evidence precision, attribution and original records",
           "Research design, ethical methods and data definitions",
           "Synthesis, opposing interpretations and reasoned causation",
           "Extended historical/social-science argument, limitations and revision"
+        ],
+        "source": {
+          "title": "Martha Prescod Norman Noonan oral history",
+          "url": "https://www.loc.gov/item/2015669179/"
+        }
+      },
+      "sourceFocus": {
+        "title": "Martha Prescod Norman Noonan oral history",
+        "url": "https://www.loc.gov/item/2015669179/",
+        "provenance": "Noonan interviewed by John Dittmer · March 18, 2013 · Recorded retrospective testimony",
+        "locator": "Video and transcript, discussion of work with SNCC and organizing in the South",
+        "claim": "The interview records a participant’s later recollections and interpretation of organizing.",
+        "task": "Use two segments of Noonan’s published interview to identify how her memory frames a campaign. Compare one statement with a separate record. If proposing your own interview, explain consent, intended audience, access, and review before release.",
+        "compareSources": [
+          {
+            "title": "Oral history principles and best practices",
+            "url": "https://oralhistory.org/principles-and-best-practices-revised-2018/"
+          },
+          {
+            "title": "Civil Rights Act of 1964, Title II",
+            "url": "https://www.archives.gov/milestone-documents/civil-rights-act"
+          }
         ]
+      },
+      "historicalInquiry": {
+        "objective": "Compare retrospective testimony with an independent record and design an ethical plan for using it.",
+        "evidence": "Name a claim you could verify and an interpretation best understood through the narrator’s perspective. Explain one ethical obligation.",
+        "criteria": "Treat testimony as evidence of lived experience and distinguish permission to record from permission to share."
       }
+    }
+  },
+  "unitArguments": {
+    "12.1": {
+      "prompt": "How did the justification for wartime exclusion differ between 1942 and the later federal reassessment? Bound your investigation to an identified place, group, or decision. Use the order, one record of experience, and the later law to build and qualify your explanation. Submit a 700–1,000-word argument or equivalent documented product. Include a clearly labeled method, a competing explanation, and a revision note specifying what new evidence could change your conclusion.",
+      "sourceGuide": "Identify which sources state a policy, record an experience, or judge causes in retrospect. Add an independently created record that could challenge your interpretation. Explain why a modern page reproducing the same item is still one source.",
+      "review": "Look for a bounded claim, a clear distinction between authority and implementation, use of independently produced evidence, and a concrete finding that would prompt revision.",
+      "lessons": [
+        "historical-interpretation-and-competing-narratives",
+        "designing-an-independent-historical-investigation"
+      ],
+      "packet": [
+        {
+          "title": "Executive Order 9066",
+          "url": "https://www.archives.gov/milestone-documents/executive-order-9066",
+          "provenance": "President Franklin D. Roosevelt · February 19, 1942 · Primary executive order",
+          "locator": "Provision authorizing the designation of military areas and the exclusion of persons",
+          "claim": "The order delegated exclusion authority to military officials. Its text does not name a particular ancestry group."
+        },
+        {
+          "title": "Oakland storefront photograph",
+          "url": "https://www.archives.gov/education/lessons/japanese-relocation",
+          "provenance": "Dorothea Lange, War Relocation Authority photographer · March 1942 · Primary photograph with archival description",
+          "locator": "The “I am an American” storefront image and caption in the lesson’s document set",
+          "claim": "The photograph records an assertion of belonging at a specific storefront. The caption supplies identification and timing."
+        },
+        {
+          "title": "Civil Liberties Act of 1988",
+          "url": "https://www.govinfo.gov/content/pkg/STATUTE-102/pdf/STATUTE-102-Pg903.pdf",
+          "provenance": "U.S. Congress · August 10, 1988 · Primary legislation",
+          "locator": "Public Law 100-383, §§2–3 and Title I",
+          "claim": "Congress acknowledged and apologized for injustices and described racial prejudice, wartime hysteria, and a failure of political leadership as motivating factors."
+        },
+        {
+          "title": "Japanese American Incarceration during World War II",
+          "url": "https://www.nps.gov/subjects/worldwarii/confinement.htm",
+          "provenance": "National Park Service · Later historical synthesis",
+          "locator": "Discussion of exclusion, incarceration, and the federal response",
+          "claim": "The history places the order within subsequent exclusion and confinement actions and discusses Japanese American experiences."
+        }
+      ]
+    },
+    "12.2": {
+      "prompt": "Does a decline in gasoline prices establish that households became better off in December 2022? Calculate one price change, distinguish it from a broader price measure, and explain how the Fed statement bears on policy rather than proving an effect. Consider wages, location, or household spending as a rival explanation. Submit a 700–1,000-word argument or equivalent documented product. Include a clearly labeled method, a competing explanation, and a revision note specifying what new evidence could change your conclusion.",
+      "sourceGuide": "Record both EIA monthly values, their units, your formula, and which CPI change you are comparing. Add a dated wage, household-spending, or local-price record. Make any differences in geography, timing and coverage explicit.",
+      "review": "Check that the calculation is reproducible, the claims match the measures, a plausible rival explanation is tested, and the student distinguishes an announced rate decision from its effects.",
+      "lessons": [
+        "markets-and-economic-systems",
+        "government-and-the-economy"
+      ],
+      "packet": [
+        {
+          "title": "Monthly U.S. regular retail gasoline price",
+          "url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?f=M&n=PET&s=EMM_EPMR_PTE_NUS_DPG",
+          "provenance": "U.S. Energy Information Administration · Historical monthly series · Official survey data",
+          "locator": "2022 row, November and December, dollars per gallon",
+          "claim": "The series reports an average level for regular gasoline in dollars per gallon. It is distinct from the CPI gasoline index."
+        },
+        {
+          "title": "Consumer Price Index, December 2022",
+          "url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
+          "provenance": "U.S. Bureau of Labor Statistics · January 12, 2023 · Official statistical release",
+          "locator": "Opening paragraphs and Table 1, all items and gasoline",
+          "claim": "The December release shows both monthly changes and changes from 12 months earlier and distinguishes the all-items index from categories."
+        },
+        {
+          "title": "Federal Open Market Committee statement, December 2022",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+          "provenance": "Federal Open Market Committee · December 14, 2022 · Primary policy statement",
+          "locator": "Paragraph stating the federal funds target range and the committee’s goals",
+          "claim": "The committee raised its target range to 4.25–4.50 percent. The statement documents the decision and rationale."
+        }
+      ]
+    },
+    "12.3": {
+      "prompt": "How do different rules for executive selection and removal shape accountability in Germany and the United States? Compare the constitutional provisions and use dated evidence from at least one case in each system. Explain how the IDEA measurement choices affect your assessment. Submit a 700–1,000-word argument or equivalent documented product. Include a clearly labeled method, a competing explanation, and a revision note specifying what new evidence could change your conclusion.",
+      "sourceGuide": "Start with matched questions about who selects the executive and how a governing mandate can end. Add independently produced records of practice in both systems and use the same year and edition if comparing indicators.",
+      "review": "Look for accurate treatment of the two removal mechanisms, comparable cases, attention to evidence of practice, and an explanation of when a different measure could reverse the inference.",
+      "lessons": [
+        "democracy-and-authoritarianism",
+        "comparing-political-institutions"
+      ],
+      "packet": [
+        {
+          "title": "Basic Law for the Federal Republic of Germany",
+          "url": "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html",
+          "provenance": "German government legal portal · English translation of the Basic Law · Constitutional text",
+          "locator": "Articles 63 and 67, election of the Chancellor and vote of no confidence",
+          "claim": "The Bundestag elects the Chancellor and can express no confidence by electing a successor by the required majority."
+        },
+        {
+          "title": "U.S. Constitution, original text",
+          "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+          "provenance": "Constitutional Convention · 1787 · Primary constitutional text",
+          "locator": "Article II, §1 and §4, presidential term and removal",
+          "claim": "Article II establishes a presidential term and describes removal after impeachment and conviction. Later amendments and statutes changed details of election practice."
+        },
+        {
+          "title": "Global State of Democracy Indices methodology",
+          "url": "https://www.idea.int/publications/catalogue/gsod-indices-methodology-version-9-2025",
+          "provenance": "International IDEA · Version 9, 2025 · Published measurement methodology",
+          "locator": "Conceptual framework and the four categories used in the indices",
+          "claim": "The methodology measures representation, rights, rule of law, and participation as distinct dimensions."
+        }
+      ]
+    },
+    "12.4": {
+      "prompt": "Which components best explain differences in population change between two counties? Compare the same annual period and data vintage, then explain how a different urban boundary or classification would change a wider conclusion. Test one rival explanation for a measured difference. Submit a 700–1,000-word argument or equivalent documented product. Include a clearly labeled method, a competing explanation, and a revision note specifying what new evidence could change your conclusion.",
+      "sourceGuide": "Use Vintage 2024 for both counties. Compare the 2023 and 2024 annual estimates and consult the matching file layout. Record births, deaths, net migration and residual where available. Compare the national and harmonized urban approaches without combining incompatible totals.",
+      "review": "Look for a reproducible comparison with consistent dates, units and boundaries, a correctly interpreted residual or discrepancy, and a clear limit on inference from aggregate data.",
+      "lessons": [
+        "population-and-migration-patterns",
+        "urbanization-and-global-cities",
+        "geography-development-and-inequality"
+      ],
+      "packet": [
+        {
+          "title": "County population totals and components, 2020–2024 (CSV)",
+          "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/counties/totals/co-est2024-alldata.csv",
+          "provenance": "U.S. Census Bureau · Vintage 2024 population estimates · Official data",
+          "locator": "County rows, POPESTIMATE2023 and POPESTIMATE2024, BIRTHS2024, DEATHS2024, NETMIG2024, and RESIDUAL2024",
+          "claim": "The county tables report annual estimates and components including births, deaths, and domestic and international net migration."
+        },
+        {
+          "title": "County population estimates and components file layout",
+          "url": "https://www2.census.gov/programs-surveys/popest/technical-documentation/file-layouts/2020-2024/CO-EST2024-ALLDATA.pdf",
+          "provenance": "U.S. Census Bureau · Vintage 2024 · Official data dictionary",
+          "locator": "Definitions of NATURALCHG, NETMIG, and RESIDUAL",
+          "claim": "The file layout distinguishes natural change, migration, and residual components. Use the corresponding vintage when calculating totals."
+        },
+        {
+          "title": "U.S. Census urban and rural classification",
+          "url": "https://www.census.gov/programs-surveys/geography/guidance/geo-areas/urban-rural.html",
+          "provenance": "U.S. Census Bureau · 2020 Census criteria · Official geographic definition",
+          "locator": "2020 criteria for urban areas",
+          "claim": "The classification uses criteria for densely developed territory and minimum thresholds. An urban area need not share a city’s legal boundary."
+        },
+        {
+          "title": "World Urbanization Prospects methodology",
+          "url": "https://population.un.org/wup/assets/Publications/undesa_pd_2025_wup2025_methodological_report.pdf",
+          "provenance": "UN Department of Economic and Social Affairs · 2025 revision · Official methods report",
+          "locator": "Sections on national definitions and the harmonized Degree of Urbanization",
+          "claim": "The report distinguishes nationally defined urban categories from the harmonized approach. Estimates depend on the definition selected."
+        }
+      ]
+    },
+    "12.5": {
+      "prompt": "How do the Greensboro lunch counter, Noonan’s testimony, and the Civil Rights Act change what can be claimed about organizing and access to public accommodations? Build a comparison of lived experience, later memory and formal legal change. Identify one excluded perspective and a source that could test your account. Submit a 700–1,000-word argument or equivalent documented product. Include a clearly labeled method, a competing explanation, and a revision note specifying what new evidence could change your conclusion.",
+      "sourceGuide": "Log an object detail, a timestamp or transcript page, and a statutory provision. Add a separately created record from the period. Discuss whose perspective each source preserves and identify access and consent conditions for any new interview evidence.",
+      "review": "Look for specific material and testimony details, an accurate legal claim, a distinction between corroboration and different questions, and a revision plan that respects narrator permissions.",
+      "lessons": [
+        "understanding-history-through-everyday-life",
+        "oral-history-and-community-storytelling"
+      ],
+      "packet": [
+        {
+          "title": "Greensboro Lunch Counter",
+          "url": "https://americanhistory.si.edu/collections/object/nmah_1160694",
+          "provenance": "Smithsonian National Museum of American History · Object associated with 1960 sit-ins · Material record with catalog context",
+          "locator": "Object image and description of the February 1 protest",
+          "claim": "The surviving counter and its catalog connect a commercial space with the sit-in. The catalog supplies later historical interpretation."
+        },
+        {
+          "title": "Martha Prescod Norman Noonan oral history",
+          "url": "https://www.loc.gov/item/2015669179/",
+          "provenance": "Noonan interviewed by John Dittmer · March 18, 2013 · Recorded retrospective testimony",
+          "locator": "Video and transcript, discussion of work with SNCC and organizing in the South",
+          "claim": "The interview records a participant’s later recollections and interpretation of organizing."
+        },
+        {
+          "title": "Civil Rights Act of 1964, Title II",
+          "url": "https://www.archives.gov/milestone-documents/civil-rights-act",
+          "provenance": "U.S. Congress · July 2, 1964 · Primary legislation",
+          "locator": "Title II, public accommodations, especially §§201 and 204",
+          "claim": "The law addressed discrimination in covered public accommodations and provided for enforcement."
+        },
+        {
+          "title": "Oral history principles and best practices",
+          "url": "https://oralhistory.org/principles-and-best-practices-revised-2018/",
+          "provenance": "Oral History Association · 2018 principles and best practices · Professional guidance",
+          "locator": "Sections on informed consent, interview process, and access",
+          "claim": "The guidance emphasizes clear consent and discussion of preservation, access, and intended use."
+        }
+      ]
     }
   }
 }

@@ -124,10 +124,13 @@ function reframe(d){
      '<p>Keep a copy of your response before leaving this page.</p></article>';
  }).join("");
  const focus=d.sourceFocus;
+ const comparisonLinks=focus?.compareSources?.length
+   ? '<h4>Records to compare</h4><ul>'+focus.compareSources.map(source=>'<li>'+A(source.url,source.title)+'</li>').join("")+'</ul>'
+   : '';
  const sourceFocus=focus ? '<article class="g5-activity" id="history-source-focus" aria-labelledby="history-source-focus-title">'+
    '<h3 id="history-source-focus-title">Read the evidence</h3><p>'+A(focus.url,focus.title)+'</p>'+
    '<p>'+E(focus.provenance)+'</p><p><strong>Start here:</strong> '+E(focus.locator)+'</p>'+
-   '<p>'+E(focus.claim)+'</p><p><strong>Compare and verify:</strong> '+E(focus.task)+'</p></article>' : '';
+   '<p>'+E(focus.claim)+'</p><p><strong>Compare and verify:</strong> '+E(focus.task)+'</p>'+comparisonLinks+'</article>' : '';
  if(sourceFocus||casePanels)guided=guided.replace('</section>',sourceFocus+casePanels+'</section>');
 
  let independent=reshape("lab","apply","apply","Independent / Group Practice","04 · Collaborate · Investigate · Create");
@@ -235,5 +238,5 @@ function wire(d){
  QA("[data-source-good]").forEach(b=>b.onclick=()=>{const ok=b.dataset.sourceGood==="true";Q("#g5-source-result").textContent=ok?"Correct. Corroboration and missing perspectives matter.":"Review historical sourcing. Context matters more than confidence.";assess("reliability",ok,b)});
  Q("#g5-copy").onclick=()=>{const txt=Q("#g5-written").value,o=Q("#g5-copy-result");if(!txt.trim()){o.textContent="Write a response first.";return}if(navigator.clipboard&&isSecureContext)navigator.clipboard.writeText(txt).then(()=>o.textContent="Copied.").catch(()=>o.textContent="Select text manually.");else{Q("#g5-written").select();o.textContent="Selected. Copy using your device."}};
 }
-fetch(root+(grade===11?"assets/grade11-grade5-matched-data.json?v=20261130-modern-world":"assets/grade12-grade5-matched-data.json?v=20261124-source-evidence-v2")).then(r=>{if(!r.ok)throw Error("Data unavailable");return r.json()}).then(all=>{if(!all.lessons[slug])throw Error("Lesson missing");build(all.lessons[slug],all)}).catch(err=>{console.error(err);const target=page.querySelector(".etp-preview-label");if(target)target.textContent="Lesson content unavailable. Refresh or return to course.";});
+fetch(root+(grade===11?"assets/grade11-grade5-matched-data.json?v=20261130-modern-world":"assets/grade12-grade5-matched-data.json?v=20261130-senior-research")).then(r=>{if(!r.ok)throw Error("Data unavailable");return r.json()}).then(all=>{if(!all.lessons[slug])throw Error("Lesson missing");build(all.lessons[slug],all)}).catch(err=>{console.error(err);const target=page.querySelector(".etp-preview-label");if(target)target.textContent="Lesson content unavailable. Refresh or return to course.";});
 })();

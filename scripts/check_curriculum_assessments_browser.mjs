@@ -212,20 +212,27 @@ async function checkGrade10LessonEvidence(page, unit) {
   console.log(`PASS Grade 10 · Unit ${unit} · readings, exit tickets, and assessment navigation`);
 }
 
-const worldHistoryResponse = await fetch(new URL("assets/grade11-grade5-matched-data.json", root));
-assert.ok(worldHistoryResponse.ok, "Could not load Grade 11 lesson evidence");
-const worldHistory = await worldHistoryResponse.json();
-assert.deepEqual(Object.keys(worldHistory.unitArguments).sort((a, b) => Number(a.split(".")[1]) - Number(b.split(".")[1])),
-  Array.from({ length: 11 }, (_, index) => `11.${index + 1}`));
+const upperCourses = {};
+for (const [grade, filename, unitCount] of [
+  [11, "grade11-grade5-matched-data.json", 11],
+  [12, "grade12-grade5-matched-data.json", 5],
+]) {
+  const response = await fetch(new URL("assets/" + filename, root));
+  assert.ok(response.ok, `Could not load Grade ${grade} lesson evidence`);
+  const course = upperCourses[grade] = await response.json();
+  assert.deepEqual(Object.keys(course.unitArguments).sort((a, b) => Number(a.split(".")[1]) - Number(b.split(".")[1])),
+    Array.from({ length: unitCount }, (_, index) => `${grade}.${index + 1}`));
+}
 
-async function checkWorldHistoryLessons(page) {
-  const lessons = Object.entries(worldHistory.lessons);
-  assert.equal(lessons.length, 40);
+async function checkUpperLessons(page, grade, lessonCount, caseCount) {
+  const course = upperCourses[grade];
+  const lessons = Object.entries(course.lessons);
+  assert.equal(lessons.length, lessonCount);
   const cases = lessons.flatMap(([, lesson]) => lesson.caseStudies ?? []);
-  assert.equal(cases.length, 54);
-  assert.doesNotMatch(JSON.stringify(worldHistory), /msde\.maryland|marylandpublicschools|MWH\.\d|marylandAlignment|marylandUnitArguments/i);
+  assert.equal(cases.length, caseCount);
+  assert.doesNotMatch(JSON.stringify(course), /msde\.maryland|marylandpublicschools|MWH\.\d|marylandAlignment|marylandUnitArguments/i);
   for (const [slug, lesson] of lessons) {
-    const url = new URL(`lessons/curriculum/${courses[11]}/${slug}/`, root);
+    const url = new URL(`lessons/curriculum/${courses[grade]}/${slug}/`, root);
     assert.ok((await page.goto(url.href, { waitUntil: "domcontentloaded" }))?.ok(), slug);
     const { objective, evidence, criteria } = lesson.historicalInquiry;
     const standards = page.locator("#plan details").filter({ has: page.getByText("Standards", { exact: true }) });
@@ -240,7 +247,8 @@ async function checkWorldHistoryLessons(page) {
     const guide = page.locator("#history-source-focus");
     assert.ok(await guide.getByRole("heading", { name: "Read the evidence" }).isVisible(), slug);
     const focus = lesson.sourceFocus;
-    assert.equal(await guide.getByRole("link").getAttribute("href"), focus.url, slug);
+    assert.deepEqual(await guide.getByRole("link").evaluateAll(links => links.map(link => link.getAttribute("href"))),
+      [focus.url, ...(focus.compareSources ?? []).map(source => source.url)], slug);
     for (const text of [focus.provenance, focus.locator, focus.claim, focus.task]) {
       assert.ok((await guide.innerText()).includes(text), slug + " source guidance");
     }
@@ -254,6 +262,23 @@ async function checkWorldHistoryLessons(page) {
     const response = closure.getByLabel("My evidence-based reflection");
     assert.ok(await response.isEditable(), slug + " response field");
     assert.equal(await response.getAttribute("aria-describedby"), "history-exit-task history-exit-criteria");
+    if (grade === 12) {
+      const workshop = page.locator(".g5-research-workshop");
+      assert.ok(await workshop.getByRole("heading", { name: "Senior Research Workshop" }).isVisible());
+      assert.ok((await workshop.innerText()).includes(lesson.researchWorkshop.deliverables[0]));
+      assert.equal(await workshop.getByRole("link").getAttribute("href"), focus.url);
+      const plan = workshop.getByLabel("Research plan, source notes, and evidence");
+      await plan.fill("A dated, reproducible plan.");
+      assert.equal(await plan.inputValue(), "A dated, reproducible plan.");
+      const preview = page.locator(".civic-final-preview");
+      await preview.locator("summary").click();
+      await Promise.all([
+        page.waitForURL(`**/unit-assessments/?unit=${lesson.unit}`),
+        preview.getByRole("link", { name: "Open unit evidence assessment" }).click(),
+      ]);
+      await page.getByLabel("Choose unit").waitFor();
+      await page.locator("#ua-packet").waitFor();
+    }
     for (const study of lesson.caseStudies ?? []) {
       const id = "history-case-" + study.id;
       const jump = standards.getByRole("link", { name: study.title });
@@ -274,7 +299,7 @@ async function checkWorldHistoryLessons(page) {
     }
 
   }
-  console.log(`PASS source guides, objectives and exit tickets in all 40 Grade 11 lessons and ${cases.length} case studies`);
+  console.log(`PASS source guides, objectives and exit tickets in all ${lessons.length} Grade ${grade} lessons${cases.length ? " and " + cases.length + " case studies" : ""}`);
 }
 
 const answer = (page, index, value) => page.locator(`input[name="q${index}"][value="${value}"]`);
@@ -388,7 +413,9 @@ async function checkUpper(page, grade, unit, items, expectedUnits, mobile) {
   assert.deepEqual(await picker.locator("option").evaluateAll(options => options.map(option => option.value)), expectedUnits);
   assert.equal(await page.locator("#ua-form fieldset").count(), items.length);
 
-  const alignment = grade === 11 ? worldHistory.unitArguments[unit] : undefined;
+  const course = upperCourses[grade];
+  const alignment = course.unitArguments[unit];
+  assert.ok(alignment, unit + " evidence packet");
   if (alignment) {
     const packet = page.locator("#ua-packet");
     assert.ok(await packet.getByText(alignment.sourceGuide, { exact: true }).isVisible());
@@ -406,7 +433,7 @@ async function checkUpper(page, grade, unit, items, expectedUnits, mobile) {
     assert.equal(await page.locator("#ua-writing-prompt").innerText(), alignment.prompt);
     assert.equal(await page.getByLabel("Final written response").getAttribute("aria-describedby"), "ua-writing-prompt");
     for (const slug of alignment.lessons) {
-      const source = page.getByRole("link", { name: worldHistory.lessons[slug].title, exact: true });
+      const source = page.getByRole("link", { name: course.lessons[slug].title, exact: true });
       assert.equal(await source.getAttribute("href"), `../${slug}/#evidence`);
     }
     const rubric = page.locator("details").filter({ has: page.getByText("Teacher review rubric · 12 points", { exact: true }) });
@@ -493,8 +520,12 @@ try {
             assert.deepEqual(errors, [], "Grade 10 lesson browser errors");
           }
           if (grade === 11) {
-            await checkWorldHistoryLessons(page);
+            await checkUpperLessons(page, 11, 40, 54);
             assert.deepEqual(errors, [], "Grade 11 lesson browser errors");
+          }
+          if (grade === 12) {
+            await checkUpperLessons(page, 12, 20, 0);
+            assert.deepEqual(errors, [], "Grade 12 lesson browser errors");
           }
         } finally {
           await page.close();
