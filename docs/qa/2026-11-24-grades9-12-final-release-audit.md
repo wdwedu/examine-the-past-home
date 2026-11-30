@@ -117,15 +117,19 @@ Unit 9.11 adds source-linked exit tickets across the four existing lessons. The 
 
 ### Grade 10 Foundations of Democracy · November 28
 
-Unit 10.1 links three revised lessons and source-based exit tickets to selected cases for GOV.1.2.a–c and GOV.1.2.e. The 27-point assessment incorporates the 1777 Massachusetts petition for freedom and the Seventeenth Amendment as primary evidence. The Grade 10 crosswalk now has four documented lesson matches, including the earlier partial elections match. The source ledger records 75 open, four partly verified, and 57 supported claims. The next unit takes up the Articles of Confederation and the Constitution.
+Unit 10.1 adds three revised lessons and source-based exit tickets about founding arguments and political participation. The 27-point assessment incorporates the 1777 Massachusetts petition for freedom and the Seventeenth Amendment as primary evidence. The Grade 10 crosswalk now has four documented lesson matches, including the earlier partial elections match. The source ledger records 75 open, four partly verified, and 57 supported claims. The next unit takes up the Articles of Confederation and the Constitution.
 
 ### Grade 10 The Constitution · November 28
 
-Unit 10.2 adds four Maryland-mapped lessons with source-specific readings, exit tickets and teacher review criteria. It covers GOV.1.2.d and GOV.1.3.a–c through federal taxing power, apportionment, federalism, vetoes, judicial review and amendments. The 27-point assessment uses the Articles of Confederation, Constitution, Tenth Amendment and Marbury. The source ledger now records 71 open, four partly verified, and 61 supported claims. The next unit is 10.3 on the legislative branch.
+Unit 10.2 refines four lessons with source-specific readings, exit tickets and teacher review criteria. Cases cover federal taxing power, apportionment, federalism, vetoes, judicial review and amendments. The 27-point assessment uses the Articles of Confederation, Constitution, Tenth Amendment and Marbury. The source ledger now records 71 open, four partly verified, and 61 supported claims. The next unit is 10.3 on the legislative branch.
 
 ### Grade 10 The Legislative Branch · November 28
 
-Unit 10.3 connects three existing lessons and their exit tickets to GOV.2.1.a and b. It compares congressional, Maryland, and Charles County legislative responsibilities. The 27-point assessment uses H.R. 3076 committee and voting records, the enacted statute, and a postal inspector general audit. The Grade 10 tracker now records ten lesson tasks across Units 10.1–10.3 and the earlier partial elections match. The source ledger records 68 open, four partly verified, and 64 supported claims.
+Unit 10.3 connects three existing lessons and their exit tickets to legislative organization, procedure, and oversight. It compares congressional, Maryland, and Charles County legislative responsibilities. The 27-point assessment uses H.R. 3076 committee and voting records, the enacted statute, and a postal inspector general audit. The Grade 10 tracker now records ten lesson tasks across Units 10.1–10.3 and the earlier partial elections match. The source ledger records 68 open, four partly verified, and 64 supported claims.
+
+### Grade 10 U.S. Civics and Government · November 30
+
+The course now presents its own learning goals, evidence tasks, and teacher notes. All 31 lessons have an objective, a source-linked exit ticket, and success criteria. The six assessments in Units 10.4–10.9 use primary and institutional records tied to their civic tasks. The approved lesson sequence and the 27-point scoring model remain in place. The ledger documents one checked claim per Grade 10 lesson. Across Grades 9–12 it records 48 open, four partly verified, and 84 supported claims. Public deployment and classroom implementation are separate review steps.
 
 The scorecard and gates below record the original audit baseline.
 
@@ -183,7 +187,7 @@ Tracking document: `docs/qa/2026-11-24-grades9-12-maryland-standards-crosswalk-q
 
 Relevant official sources:
 - Maryland Social Studies standards page: `https://msde.maryland.gov/academics-0/curriculum-academic-standards/social-studies`.
-- Maryland Curriculum & Academic Standards includes the **2025 social studies frameworks**, with American Government and high-school Modern World History.
+- Maryland Curriculum & Academic Standards includes the **2025 social studies frameworks**, including high-school Modern World History.
 - Maryland grades 9–12 disciplinary literacy: `https://marylandpublicschools.org/programs/documents/ela/disciplinaryliteracystandards/grades9-12disciplinaryliteracyframeworkreadinghistorysocialstudies.pdf`.
 - Common Core RH.11–12 / WHST.11–12 define independent source reading, evaluation of conflicting claims and evidence-based writing.
 

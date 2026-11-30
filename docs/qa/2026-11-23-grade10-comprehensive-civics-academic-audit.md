@@ -1,6 +1,8 @@
 # Grade 10 Civics and Government — Full Editorial / Assessment Audit
 Date: November 23, 2026
 
+This is the November 23 baseline. See the November 30 release-audit entry for the current Grade 10 course and verification status.
+
 ## Decision
 **Complete: repository editorial / structural revision. Not approved for classroom deployment pending item-level provenance and browser QA.**
 
@@ -25,20 +27,19 @@ The user specifically requested that Unit 10.1 be rechecked as part of a full Gr
 - Source labels corrected: original primary legal text, judicial opinion, institutional context and records-collection gateways distinguished. Packets state explicitly that descriptions are **paraphrases, not direct quotations**.
 - Units 10.1–10.9 assessment page script versions refreshed in all nine entry pages.
 
-## Historical and standards checks
+## Historical and source checks
 - National Archives founding document transcript confirms Article V constitutional amendment rules, a procedure distinct from passage of an ordinary bill.
 - National Archives original constitutional text and Maryland General Assembly materials confirm checks/veto procedures and state legislative distinctions.
 - The federal U.S. Reports version of *Tinker v. Des Moines* documents the specific 1969 school-expression case; do not generalize it to every student-speech situation.
 - Locke's *Second Treatise* is linked from Project Gutenberg; bibliographic edition dating ranges between 1689 and 1690 across sources, so avoid falsely precise assertions without specifying edition.
 - Abigail Adams's March 31, 1776 letter is linked to Founders Online, with a corroborating historical document presentation.
-- Maryland High School American Government framework **revised June 2025** is a real official framework; *precise indicator-to-lesson mapping* has NOT been independently certified in this pass.
 - No claims were made that historical policy outcomes follow automatically from the passage of a law or that court opinions apply to every hypothetical scenario.
 
 ## Remaining academic / technical blockers
 1. **Source quality:** 108 reference entries reuse 35 URL strings; many broad government portals are valid contextual references but **not exact source pages for a lesson-specific claim**. Before teaching from the packet, choose dated source items and specific passages/sections. Do not describe 108 references as 108 independently reviewed primary documents.
 2. **Runtime:** No live Chrome/mobile manual pass has been performed. Assessment scoring, matching/order interactions, response copy, timer, media and accessibility require checks in a deployed browser.
-3. **Exact standards:** Map each of 31 lesson objectives to current Maryland framework indicators and confirm scope and grade placement; this audit establishes framework availability only.
-4. **Formal assessment sources:** Unit 10.1 uses a framework as contextual source C, not an additional original founding-era text. Unit 10.8 and 10.9 use records or data gateways. Upgrade to item-level examples for top rigor.
+3. **Learning goals:** Check scope, grade placement, and the evidence students produce for each of the 31 lesson objectives.
+4. **Formal assessment sources:** The original Unit 10.1 packet needs an additional founding-era record to support the inquiry. Unit 10.8 and 10.9 use records or data gateways. Upgrade to item-level examples for top rigor.
 5. **Source paraphrases:** Existing summaries and teacher explanations must not be presented as quotations or as substitutes for original legal clauses.
 6. **Accuracy/currency:** Constitutional law changes through case law; examples and administrative rules need dates and current verification before presentation as current practice. No independent constitutional-law specialist has signed off on all hypothetical scenarios.
 

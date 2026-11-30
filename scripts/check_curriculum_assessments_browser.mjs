@@ -161,22 +161,20 @@ async function checkGrade9Alignment(page) {
   console.log("PASS 44 Grade 9 alignments, July Crisis source links, and lesson-to-assessment navigation");
 }
 
-async function checkGrade10Alignment(page, unit, expectedCodes, finalDocument) {
+async function checkGrade10LessonEvidence(page, unit) {
   const response = await fetch(new URL("assets/grade10-grade5-matched-data.json", root));
   assert.ok(response.ok);
   const { lessons } = await response.json();
   const unitLessons = Object.entries(lessons).filter(([, lesson]) => lesson.unit === unit);
   assert.equal(unitLessons.length, civics[unit].lessons.length);
-  assert.deepEqual(unitLessons.flatMap(([, lesson]) => lesson.marylandAlignment.code.split(" and ")).sort(), expectedCodes);
   for (const [slug, lesson] of unitLessons) {
     const url = new URL(`lessons/curriculum/${courses[10]}/${slug}/`, root);
     assert.ok((await page.goto(url.href, { waitUntil: "domcontentloaded" }))?.ok(), slug);
-    const alignment = lesson.marylandAlignment;
+    const alignment = lesson.civicEvidence;
     const standards = page.locator("#plan details").filter({ hasText: "Standards" }).first();
     await standards.locator("summary").click();
-    assert.ok((await standards.innerText()).includes(alignment.code));
-    assert.equal(await standards.getByRole("link", { name: "Open Maryland framework" }).getAttribute("href"),
-      `https://msde.maryland.gov/media/17919#page=${alignment.page}`);
+    assert.ok(await standards.getByText("Civic inquiry:", { exact: true }).isVisible());
+    assert.equal(await page.locator('main a[href*="msde.maryland"], main a[href*="marylandpublicschools.org"]').count(), 0);
     const objectives = page.locator("#plan details").filter({ has: page.getByText("Objectives", { exact: true }) });
     await objectives.locator("summary").click();
     assert.ok((await objectives.innerText()).includes(alignment.objective));
@@ -209,9 +207,9 @@ async function checkGrade10Alignment(page, unit, expectedCodes, finalDocument) {
       page.waitForURL(`**/unit-${unit.replace(".", "-")}-assessment/`),
       preview.getByRole("link", { name: `Open the full Unit ${unit} Assessment` }).click(),
     ]);
-    await page.getByRole("heading", { name: finalDocument }).waitFor();
+    await page.getByRole("heading", { name: civics[unit].sources.at(-1).label }).waitFor();
   }
-  console.log(`PASS Grade 10 · Unit ${unit} · Maryland objectives, readings, exit tickets, and assessment navigation`);
+  console.log(`PASS Grade 10 · Unit ${unit} · readings, exit tickets, and assessment navigation`);
 }
 
 const worldHistoryResponse = await fetch(new URL("assets/grade11-grade5-matched-data.json", root));
@@ -289,7 +287,11 @@ async function checkMixedFormat(page, data) {
     assert.ok(await page.getByRole("heading", { name: "Document A · Treaty of Paris" }).isVisible());
   }
 
-  if (["10.1", "10.2", "10.3"].includes(data.id)) {
+  if (data.grade === 10) {
+    const notes = page.locator("details").filter({ has: page.getByText("Teacher Notes", { exact: true }) });
+    await notes.locator("summary").click();
+    assert.ok(await notes.getByText(data.learningFocus, { exact: false }).isVisible());
+    assert.equal(await page.locator('main a[href*="msde.maryland"], main a[href*="marylandpublicschools.org"]').count(), 0);
     assert.ok(await page.locator("#performance").getByText(data.writing, { exact: true }).isVisible());
     for (const source of data.sources) {
       assert.ok(await page.getByRole("heading", { name: source.label, exact: true }).isVisible());
@@ -470,12 +472,9 @@ try {
             assert.deepEqual(errors, [], "Grade 9 lesson browser errors");
           }
           if (grade === 10) {
-            await checkGrade10Alignment(page, "10.1", ["GOV.1.2.a", "GOV.1.2.b", "GOV.1.2.c", "GOV.1.2.e"],
-              "Document D · Seventeenth Amendment");
-            await checkGrade10Alignment(page, "10.2", ["GOV.1.2.d", "GOV.1.3.a", "GOV.1.3.b", "GOV.1.3.c"],
-              "Document D · Marbury v. Madison");
-            await checkGrade10Alignment(page, "10.3", ["GOV.2.1.a", "GOV.2.1.a", "GOV.2.1.b"],
-              "Document D · Postal oversight audit");
+            for (const unit of units) {
+              await checkGrade10LessonEvidence(page, unit);
+            }
             assert.deepEqual(errors, [], "Grade 10 lesson browser errors");
           }
           if (grade === 11) {

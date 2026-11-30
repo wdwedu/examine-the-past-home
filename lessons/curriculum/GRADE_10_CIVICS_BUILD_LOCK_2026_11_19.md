@@ -8,7 +8,7 @@
 - Four Presidents Challenge optional brain breaks with a new-tab link, return-and-verify-a-fact prompt, and no impact on unit scores.
 - Nine source-backed civic assessments, one linked per unit; six MC questions per unit (54 total), three source matches, three inquiry steps, three evidence judgments, 12-point written response rubric (27 total). Four-paragraph grade-appropriate sample responses gated behind completed self-review.
 - Navy/deep red/white Grade 10 visual theme, on Examine the Past black, retaining Georgia type, bold yellow headings and the established rubric placement.
-- Current Maryland 2025 American Government Framework cited: https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf . Additional original constitutional documents, law/court opinions, official agencies and Maryland/Charles County sources linked in each unit.
+- Primary U.S. constitutional documents, statutes, court opinions, and official legislative resources support the lessons.
 
 ## Repository QA passed
 - 9/9 units and 31/31 lessons and 9/9 assessments present and linked.
@@ -40,7 +40,7 @@
 
 ## Next stage
 1. Verify the live deployment of selected lesson and assessment routes; test desktop/mobile, keyboard, source links, scoring, reset, modal, copy and print.
-2. Review all nine unit questions against exact Maryland American Government indicators and limits and verify source provenance.
+2. Review all nine assessments against the course’s learning goals and verify source provenance.
 3. Mark Grade 10 as classroom-certified only after verified independent review; then begin Grade 11 Modern World History.
 
 

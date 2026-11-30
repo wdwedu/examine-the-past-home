@@ -31,14 +31,6 @@
           "type": "Primary",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
           "summary": "The Preamble and articles establish a proposed structure of government. Compare the document's promises with rules about representation and ratification."
-        },
-        {
-          "title": "Maryland Government Framework",
-          "creator": "Maryland State Department of Education",
-          "date": "2025",
-          "type": "Secondary",
-          "url": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-          "summary": "The state framework provides inquiry and assessment expectations, not an original founding-period document."
         }
       ]
     },
@@ -486,9 +478,8 @@
         "-uHBOSDsBew",
         0
       ],
-      "marylandAlignment": {
-        "code": "GOV.1.2.a",
-        "page": 11,
+      "conceptQuestion": "Which research method would best test how an Enlightenment idea appears in a founding document?",
+      "civicEvidence": {
         "objective": "Trace how selected English legal traditions and Locke’s arguments about consent and limits appear in American founding documents.",
         "prompt": "Compare one English legal limit, Locke’s account of consent, and a principle or rule in an American founding document. Explain how each source limits authority and identify one difference in what it does.",
         "criteria": "Identify who exercises authority in each example. Cite a clause or passage from each record and distinguish a similarity from proof of direct influence.",
@@ -514,8 +505,7 @@
             "url": "https://www.archives.gov/founding-docs/constitution-transcript"
           }
         ]
-      },
-      "conceptQuestion": "Which research method would best test how an Enlightenment idea appears in a founding document?"
+      }
     },
     "the-declaration-of-independence": {
       "title": "The Declaration of Independence",
@@ -623,9 +613,8 @@
         "lrk4oY7UxpQ",
         0
       ],
-      "marylandAlignment": {
-        "code": "GOV.1.2.c",
-        "page": 11,
+      "conceptQuestion": "Which method would best help a historian evaluate the gap between the Declaration’s ideals and life in 1776?",
+      "civicEvidence": {
         "objective": "Explain how the Declaration links equality, rights, consent, and the justification for independence. Compare those principles with a dated appeal for rights.",
         "prompt": "Explain how rights and consent support Congress’s case for independence. Cite one grievance and compare the Declaration’s argument with what Abigail Adams or the Massachusetts petitioners asked their audience to do.",
         "criteria": "Explain the link between the principle and grievance, identify both audiences and requests, and name evidence that could show whether the second request led to action.",
@@ -643,8 +632,7 @@
             "url": "https://csac.history.wisc.edu/wp-content/uploads/sites/1026/2025/06/8-PS-Prince-Hall-Petition-13-Jan-1777.pdf"
           }
         ]
-      },
-      "conceptQuestion": "Which method would best help a historian evaluate the gap between the Declaration’s ideals and life in 1776?"
+      }
     },
     "the-principles-of-democratic-government": {
       "title": "The Principles of Democratic Government",
@@ -752,9 +740,8 @@
         "lrk4oY7UxpQ",
         0
       ],
-      "marylandAlignment": {
-        "code": "GOV.1.2.b and GOV.1.2.e",
-        "page": 11,
+      "conceptQuestion": "Which change gave voters a more direct role in federal representation?",
+      "civicEvidence": {
         "objective": "Explain popular sovereignty, consent, and representative democracy through changes to elections and apply the principles to a Maryland hearing.",
         "prompt": "Use one constitutional change to explain how citizens gained a more direct role in elections. Then apply popular sovereignty and representative democracy to a Maryland bill hearing. Explain one way a witness can participate and who decides what happens to the bill.",
         "criteria": "Identify what changed and who gained a role. Distinguish public input at a hearing from formal lawmaking authority. Name one record that could show whether the input affected an outcome.",
@@ -772,8 +759,7 @@
             "url": "https://mgaleg.maryland.gov/mgawebsite/Information/Text/visit"
           }
         ]
-      },
-      "conceptQuestion": "Which change gave voters a more direct role in federal representation?"
+      }
     },
     "the-constitutional-convention": {
       "title": "The Constitutional Convention",
@@ -882,9 +868,7 @@
         0
       ],
       "conceptQuestion": "Which change reduced Congress’s reliance on state tax collection?",
-      "marylandAlignment": {
-        "code": "GOV.1.2.d",
-        "page": 11,
+      "civicEvidence": {
         "objective": "Compare taxation and representation under the Articles and Constitution. Explain which problem the delegates addressed and whose political power the settlement increased.",
         "prompt": "Use Article VIII of the Articles and Article I, Section 8 of the Constitution to explain how the financing of common expenses changed. Then use Article I, Section 2 to explain one consequence of the apportionment rule for people who could not vote.",
         "criteria": "Identify who levied taxes under each system and why that mattered. Explain who gained representation from the Three-Fifths Clause and identify who lacked voting power.",
@@ -1004,9 +988,7 @@
         0
       ],
       "conceptQuestion": "Which example shows a concurrent power?",
-      "marylandAlignment": {
-        "code": "GOV.1.3.b",
-        "page": 12,
+      "civicEvidence": {
         "objective": "Classify delegated, reserved, concurrent and denied powers, then distinguish the level of government from the branch acting.",
         "prompt": "Use the Constitution and Tenth Amendment to classify four actions: Congress regulates interstate shipments, a state runs public schools, both levels levy taxes, and a state attempts to make a treaty. Then explain which level and branch would act if a federal court heard a shipping dispute and when federal law would have priority.",
         "criteria": "Correctly classify all four examples. Identify the national judicial branch, cite Article VI, and explain why validity and actual conflict matter.",
@@ -1122,9 +1104,7 @@
         0
       ],
       "conceptQuestion": "What happens when the House reaches two-thirds on an override and the Senate falls short?",
-      "marylandAlignment": {
-        "code": "GOV.1.3.a",
-        "page": 12,
+      "civicEvidence": {
         "objective": "Explain how vetoes, overrides and judicial review check other branches and evaluate one effect on government action.",
         "prompt": "Use Article I, Section 7 to explain what happens when the House reaches the override threshold but the Senate falls short. Compare that check with the kind of limit the Court applied in Marbury. Explain one benefit or cost of requiring multiple institutions to act.",
         "criteria": "Explain why both chambers must reach the threshold and why Marbury rests on constitutional limits in a case. Tie the benefit or cost to a specific mechanism.",
@@ -1255,9 +1235,7 @@
         0
       ],
       "conceptQuestion": "After an Article V proposal, what is still required?",
-      "marylandAlignment": {
-        "code": "GOV.1.3.c",
-        "page": 12,
+      "civicEvidence": {
         "objective": "Describe both proposal routes under Article V, explain ratification, and distinguish a formal amendment from judicial interpretation.",
         "prompt": "Map both Article V proposal routes and identify the shared ratification threshold. Compare one Article V rule with Article XIII of the Articles. Explain why Marbury is an example of interpretation and give one reason the framers might have required broad support for formal change.",
         "criteria": "Identify both two-thirds proposal thresholds and the three-fourths state threshold. Explain that the Articles required every state legislature, and connect Marbury to an actual case and a constitutional limit.",
@@ -1388,9 +1366,7 @@
         0
       ],
       "conceptQuestion": "Which explanation best describes the role of a committee reviewing a transportation bill?",
-      "marylandAlignment": {
-        "code": "GOV.2.1.a",
-        "page": 14,
+      "civicEvidence": {
         "objective": "Compare how Congress and Maryland’s General Assembly organize representation and assign committee work.",
         "prompt": "Compare how members are distributed in the two chambers of Congress and in Maryland’s General Assembly. Name one power at each level and use the House committee report to explain what a committee can do before a floor vote.",
         "criteria": "Identify both chambers at each level. Explain how representation differs, cite one example of a power at each level, and distinguish a committee recommendation from full-chamber passage.",
@@ -1541,9 +1517,7 @@
         0
       ],
       "conceptQuestion": "What should you verify before calling a House-passed bill an enacted law?",
-      "marylandAlignment": {
-        "code": "GOV.2.1.a",
-        "page": 14,
+      "civicEvidence": {
         "objective": "Trace a federal bill through committee consideration, floor passage, bicameral agreement, and presidential action.",
         "prompt": "Build a four-step timeline for H.R. 3076 from committee recommendation to enactment. Label what each dated record establishes. Explain how the March 7 Senate vote differs from the March 8 vote.",
         "criteria": "Identify committee recommendation, House passage, Senate passage, and enactment. Cite the vote question when distinguishing cloture from passage, and cite the public law number and date.",
@@ -1706,9 +1680,7 @@
         0
       ],
       "conceptQuestion": "How should lawmakers evaluate a claim made by a hearing witness?",
-      "marylandAlignment": {
-        "code": "GOV.2.1.b",
-        "page": 14,
+      "civicEvidence": {
         "objective": "Compare legislative responsibilities at three levels and distinguish federal oversight evidence from proof of policy results.",
         "prompt": "Assign national postal policy, Maryland’s statewide budget, and the county operating budget to the bodies with authority over them. Then explain one difference between what the 2020 postal hearing and audit can establish, and name evidence you would use to evaluate the 2022 law.",
         "criteria": "Name the three institutions and their jurisdictions. Explain what testimony and audited data each contribute. Choose an outcome measure and explain when it would need to be collected.",
@@ -1750,7 +1722,7 @@
       "paragraphs": [
         "Article II vests federal executive power in the presidency, including executing laws, certain appointment and treaty roles, veto powers described in Article I, and commander-in-chief duties. Congress controls legislation and appropriations; courts hear legal challenges in appropriate cases. The president does not create ordinary federal statutes alone.",
         "Article II identifies executive authority and assigns responsibilities including enforcing laws and serving as commander in chief. Statutes, court rulings and congressional control over funding affect what a president can accomplish. Compare a presidential proposal, a lawful executive action and a statute; determine which requires additional institutional approval. Presidents have used formal and informal tools differently across history. A speech may announce an intention without establishing legal authority or immediate effects. The key skill is distinguishing the Constitution's allocation of powers from political influence and historical practice.",
-        "The president is commander in chief, but that is not a blank check to write tax laws or erase Congress's powers. Compare Article II with the legislative powers in Article I. Work through one hypothetical presidential announcement and ask which actions require a statute, a lawful delegation, or review by the courts."
+        "When looking at a presidential action, start with its source of authority. Article II assigns the president a role in carrying out laws and directing the armed forces. Congress writes laws and controls appropriations. In 1952 the Court reviewed Truman’s seizure of steel mills during the Korean War. It concluded the seizure lacked authority. Use the case to test whether a crisis itself creates the claimed power."
       ],
       "activity": "The Powers of the President · Civic Evidence and Decision Lab",
       "task": "Contrast a president's commander-in-chief responsibilities with Congress's lawmaking and war powers. Use Articles I and II to analyze a hypothetical military decision without assuming the powers are unlimited.",
@@ -1816,12 +1788,20 @@
       "investigationKind": "flow",
       "references": [
         {
-          "title": "Constitution Article II",
+          "title": "U.S. Constitution, Articles I and II",
           "creator": "Constitutional Convention",
           "date": "1787",
-          "type": "Primary",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "summary": "The Constitution specifies the presidency's executive role and powers including veto and commander-in-chief duties; statutory and judicial constraints also apply."
+          "summary": "Article II assigns executive power and duties to the president. Article I gives Congress lawmaking and appropriations powers.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Youngstown Co. v. Sawyer, 343 U.S. 579, majority opinion",
+          "creator": "U.S. Supreme Court",
+          "date": "1952",
+          "url": "https://www.govinfo.gov/app/details/USREPORTS-343/USREPORTS-343-579/context",
+          "summary": "The Court held that the president lacked authority to seize steel mills under the order at issue.",
+          "type": "Primary government record"
         },
         {
           "title": "Federal Register: Executive Orders",
@@ -1845,7 +1825,23 @@
         "Presidential Power · Crash Course #11",
         "5l02sK5LovI",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Explain the source of a presidential power and identify a check on its use.",
+        "prompt": "Identify one power in Article II. Use Youngstown to explain a limit on presidential action and which branch enforced it.",
+        "criteria": "Name the power and the actor. Cite a constitutional provision and distinguish the Court’s ruling about the steel seizure from a general claim about emergencies.",
+        "sources": [
+          {
+            "title": "U.S. Constitution, Articles I and II",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          {
+            "title": "Youngstown Co. v. Sawyer, 343 U.S. 579, majority opinion",
+            "url": "https://www.govinfo.gov/app/details/USREPORTS-343/USREPORTS-343-579/context"
+          }
+        ]
+      },
+      "conceptQuestion": "A president announces a permanent new federal tax in a speech. What must be evaluated?"
     },
     "executive-departments-and-federal-agencies": {
       "title": "Executive Departments and Federal Agencies",
@@ -1857,7 +1853,7 @@
       "paragraphs": [
         "Cabinet departments and agencies implement programs established by law, carry out enforcement and provide public services. Congress authorizes agency responsibilities and funds operations. Agencies may issue rules under delegated authority through procedures established by law; they do not possess unlimited power simply because they belong to the executive branch.",
         "Federal departments and agencies administer laws through staff, budgets, regulations and services. The President oversees executive administration within legal constraints, but Congress creates agencies and sets statutory duties. A rulemaking notice, a final regulation and an agency guidance document do not carry identical legal force. Examine a public rulemaking docket and the stated statutory authority. For a policy question, students should identify the enabling statute, agency action, affected people and available oversight or review. A press release, proposed rule and final regulation differ in legal effect. The Federal Register provides important dated evidence.",
-        "An agency notice can sound final even when it merely proposes a regulation. Find a dated Federal Register notice and look for its statutory authority, comment instructions, and eventual final-rule status. The lesson's essential distinction is between the power Congress delegates, an agency's proposal, and a binding rule actually adopted."
+        "The Justice Department published a proposed web accessibility rule in August 2023 and a final rule in April 2024. Both addressed state and local government websites and mobile apps under Title II of the Americans with Disabilities Act. The proposal invited public comment. The final notice adopted requirements and explained the agency’s decisions. Read the dated notices to see what each one did."
       ],
       "activity": "Executive Departments and Federal Agencies · Civic Evidence and Decision Lab",
       "task": "Choose a real Federal Register proposed rule and find its statutory authority, comment deadline, and later status. Distinguish the agency's proposal from any final rule.",
@@ -1923,6 +1919,22 @@
       "investigationKind": "map",
       "references": [
         {
+          "title": "DOJ web accessibility proposal, 88 FR 51948",
+          "creator": "U.S. Department of Justice",
+          "date": "August 4, 2023",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2023-08-04/html/2023-15823.htm",
+          "summary": "The department proposed accessibility requirements for state and local government websites and apps under Title II of the ADA and invited comments.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "DOJ web accessibility final rule, 89 FR 31320",
+          "creator": "U.S. Department of Justice",
+          "date": "April 24, 2024",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-24/html/2024-07758.htm",
+          "summary": "DOJ published a final rule setting a technical accessibility standard for covered state and local government web content and apps.",
+          "type": "Primary government record"
+        },
+        {
           "title": "Constitution Article II",
           "creator": "Constitutional Convention",
           "date": "1787",
@@ -1960,7 +1972,23 @@
         "Types of Bureaucracies · Crash Course Government #16",
         "tIvUo3bP4Eo",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Distinguish an agency’s proposed rule from a final rule and connect both to statutory authority.",
+        "prompt": "Compare the 2023 proposal with the 2024 final rule. Identify the agency and law behind the rule, and explain which record establishes the adopted requirements.",
+        "criteria": "Cite both publication dates and distinguish proposed requirements, adopted requirements, and evidence of implementation.",
+        "sources": [
+          {
+            "title": "DOJ web accessibility proposal, 88 FR 51948",
+            "url": "https://www.govinfo.gov/content/pkg/FR-2023-08-04/html/2023-15823.htm"
+          },
+          {
+            "title": "DOJ web accessibility final rule, 89 FR 31320",
+            "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-24/html/2024-07758.htm"
+          }
+        ]
+      },
+      "conceptQuestion": "An agency posts a proposed regulation. Which conclusion follows?"
     },
     "executive-orders-and-constitutional-limits": {
       "title": "Executive Orders and Constitutional Limits",
@@ -1972,7 +2000,7 @@
       "paragraphs": [
         "An executive order directs federal executive operations under an asserted source of constitutional or statutory authority. Orders are recorded in the Federal Register; their legal reach depends on underlying powers and may be challenged in court. Orders cannot override the Constitution or repeal statutes passed by Congress.",
         "Executive orders direct operations within the executive branch; they do not amend the Constitution or automatically create new congressional appropriations. Their lawfulness may depend on statutory delegations and constitutional authority. Use an order's actual text to distinguish its goals from binding instructions, then analyze a plausible judicial or legislative challenge. Students should examine an order's date, operative language, legal authority and affected agencies. A subsequent administration may revise some orders, but particular obligations can also depend on statutes and court judgments. Executive power is best understood through concrete cases, not slogans about strength.",
-        "A president can direct executive officials through an order, but that instruction remains subject to constitutional and statutory limits. Examine an order in the Federal Register and locate the authority it cites. Then compare it with a relevant law and ask what the order changes—and what it cannot lawfully change."
+        "Executive Order 9981 set an equal treatment and opportunity policy for the armed services and created an advisory committee. Four years later, Youngstown tested a different directive, the seizure of steel mills. The Court found that the seizure lacked authorization. The two records let you separate the aim of an order from the authority and implementation needed to carry it out."
       ],
       "activity": "Executive Orders and Constitutional Limits · Civic Evidence and Decision Lab",
       "task": "Locate an executive order and identify its stated legal authority, implementing agency and possible limits. Contrast its text with any applicable statute rather than treating all presidential directions as unrestricted law.",
@@ -2038,12 +2066,28 @@
       "investigationKind": "debate",
       "references": [
         {
-          "title": "Constitution Article II",
+          "title": "Executive Order 9981, paragraphs 1–2",
+          "creator": "President Harry S. Truman",
+          "date": "July 26, 1948",
+          "url": "https://www.archives.gov/milestone-documents/executive-order-9981",
+          "summary": "The order set a policy of equal treatment and opportunity in the armed services and created an advisory committee.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Youngstown Co. v. Sawyer, 343 U.S. 579, majority opinion",
+          "creator": "U.S. Supreme Court",
+          "date": "1952",
+          "url": "https://www.govinfo.gov/app/details/USREPORTS-343/USREPORTS-343-579/context",
+          "summary": "The Court held that the president lacked authority to seize steel mills under the order at issue.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "U.S. Constitution, Articles I and II",
           "creator": "Constitutional Convention",
           "date": "1787",
-          "type": "Primary",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "summary": "The Constitution specifies the presidency's executive role and powers including veto and commander-in-chief duties; statutory and judicial constraints also apply."
+          "summary": "Article II assigns executive power and duties to the president. Article I gives Congress lawmaking and appropriations powers.",
+          "type": "Primary government record"
         },
         {
           "title": "Federal Register: Executive Orders",
@@ -2067,7 +2111,27 @@
         "How Presidents Govern · Crash Course #14",
         "5vnuFJSMYkY",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Compare a documented use of an executive order with a court ruling that limited another executive action.",
+        "prompt": "Explain one action required by Executive Order 9981 and one limit established by Youngstown. Identify what evidence could show how the order was implemented.",
+        "criteria": "Distinguish the two actions and identify the source and date of each. Name a record that could show what changed within the armed services.",
+        "sources": [
+          {
+            "title": "Executive Order 9981, paragraphs 1–2",
+            "url": "https://www.archives.gov/milestone-documents/executive-order-9981"
+          },
+          {
+            "title": "Youngstown Co. v. Sawyer, 343 U.S. 579, majority opinion",
+            "url": "https://www.govinfo.gov/app/details/USREPORTS-343/USREPORTS-343-579/context"
+          },
+          {
+            "title": "U.S. Constitution, Articles I and II",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          }
+        ]
+      },
+      "conceptQuestion": "An executive order conflicts with a valid federal statute. Which assessment is strongest?"
     },
     "understanding-the-federal-court-system": {
       "title": "Understanding the Federal Court System",
@@ -2079,7 +2143,7 @@
       "paragraphs": [
         "The Constitution creates a Supreme Court and authorizes Congress to establish lower federal courts. Federal district courts typically conduct trials and develop case records; courts of appeals review legal issues and lower-court decisions; the Supreme Court has appellate and limited original jurisdiction.",
         "Federal district courts conduct trials within their jurisdiction; courts of appeals review many lower-court decisions; the Supreme Court has limited original jurisdiction and substantial discretion over its docket. State courts are separate institutions with their own jurisdiction. Trace the route of a hypothetical federal constitutional dispute and explain why not every case reaches the Supreme Court. Not every dispute belongs in federal court. Jurisdiction, standing, a live controversy and procedural rules matter. A student should examine which court heard a case, the legal question, and the type of evidence in the record rather than assuming every disagreement reaches the Supreme Court.",
-        "A federal district court hears evidence and develops a trial record; an appeals court generally reviews legal or procedural errors rather than starting the trial over. Follow a case through both levels, identifying what changes when it reaches an appellate panel. The Supreme Court sits within a structured judiciary, not as the trial court for every dispute."
+        "A federal trial court develops the record through filings, evidence, and rulings. If a party appeals a final judgment, an appeals court generally reviews the existing record and the legal arguments under the applicable standard. The Supreme Court hears a limited set of cases, chiefly on appeal. Its original jurisdiction covers particular categories rather than every federal controversy."
       ],
       "activity": "Understanding the Federal Court System · Civic Evidence and Decision Lab",
       "task": "Follow a hypothetical federal civil case from district court through an appeal. Explain what is in the trial record and what an appellate panel generally reviews.",
@@ -2145,12 +2209,28 @@
       "investigationKind": "gallery",
       "references": [
         {
-          "title": "Constitution Article III",
+          "title": "U.S. Constitution, Article III",
           "creator": "Constitutional Convention",
           "date": "1787",
-          "type": "Primary",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "summary": "Article III creates the Supreme Court and authorizes a federal judiciary; Congress establishes and structures lower federal courts."
+          "summary": "Article III creates the Supreme Court and permits Congress to establish lower federal courts. It defines the scope of federal judicial power.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Court Role and Structure, trial and appellate courts",
+          "creator": "Administrative Office of the U.S. Courts",
+          "date": "Institutional overview",
+          "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure",
+          "summary": "District courts develop trial records. Appeals courts review lower-court proceedings for errors.",
+          "type": "Official institutional explanation"
+        },
+        {
+          "title": "Marbury v. Madison, 5 U.S. 137, 173–180",
+          "creator": "U.S. Supreme Court",
+          "date": "1803",
+          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-5/pdf/USREPORTS-5-137.pdf",
+          "summary": "The Court found that Congress could not expand the Court’s original jurisdiction beyond Article III.",
+          "type": "Primary government record"
         },
         {
           "title": "Marbury v. Madison",
@@ -2182,7 +2262,27 @@
         "Structure of the Court System · Crash Course Government #19",
         "IGyx5UEwgtA",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Trace a trial and appeal through federal courts and distinguish original from appellate jurisdiction.",
+        "prompt": "Map a hypothetical federal civil case from trial through a possible appeal. Explain what an appeals panel would need from the trial record to address an alleged legal error.",
+        "criteria": "Identify the court and function at each step. Explain why an appeal normally uses the existing record and why Supreme Court review is not automatic.",
+        "sources": [
+          {
+            "title": "U.S. Constitution, Article III",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          {
+            "title": "Court Role and Structure, trial and appellate courts",
+            "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure"
+          },
+          {
+            "title": "Marbury v. Madison, 5 U.S. 137, 173–180",
+            "url": "https://www.govinfo.gov/content/pkg/USREPORTS-5/pdf/USREPORTS-5-137.pdf"
+          }
+        ]
+      },
+      "conceptQuestion": "A witness disputes facts in a federal case. Which court ordinarily hears testimony and develops a trial record?"
     },
     "judicial-review": {
       "title": "Judicial Review",
@@ -2194,7 +2294,7 @@
       "paragraphs": [
         "Judicial review is the power of courts, in cases properly before them, to evaluate whether governmental actions conflict with the Constitution. Marbury v. Madison (1803) famously articulated the Supreme Court's role in refusing to enforce unconstitutional federal law in the case before it.",
         "Judicial review allows courts deciding a case to assess whether governmental action conflicts with governing law. Marbury v. Madison (1803) is central to the development of federal judicial review, although its historical context and limits matter. Distinguish the facts, legal question, holding and later influence of a decision instead of treating a case name as a complete explanation. The judiciary does not issue advisory opinions simply whenever a political disagreement exists. Case facts, jurisdiction and the requested relief matter. A decision may invalidate a law's application or interpretation, but it does not grant judges authority to legislate freely.",
-        "Marbury v. Madison did not give judges unlimited power to create policy. It helped establish a framework for courts to refuse to apply a statute they find inconsistent with the Constitution in a case they may lawfully decide. Study the opinion's reasoning, including its jurisdictional result, before making claims about judicial authority."
+        "William Marbury asked the Supreme Court to issue an order directing a federal official to deliver his commission. The Court considered whether it could hear the case first. It ruled that a statute could not expand its original jurisdiction beyond Article III. The case shows judicial review working through a specific dispute and a question about what relief the Court could provide."
       ],
       "activity": "Judicial Review · Civic Evidence and Decision Lab",
       "task": "Read the key reasoning in Marbury v. Madison. Identify the legal question, what the Court held, and why judicial review does not mean judges may issue unlimited advisory commands.",
@@ -2260,12 +2360,20 @@
       "investigationKind": "council",
       "references": [
         {
-          "title": "Constitution Article III",
+          "title": "U.S. Constitution, Articles I and II",
           "creator": "Constitutional Convention",
           "date": "1787",
-          "type": "Primary",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "summary": "Article III creates the Supreme Court and authorizes a federal judiciary; Congress establishes and structures lower federal courts."
+          "summary": "Article II assigns executive power and duties to the president. Article I gives Congress lawmaking and appropriations powers.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Marbury v. Madison, 5 U.S. 137, 173–180",
+          "creator": "U.S. Supreme Court",
+          "date": "1803",
+          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-5/pdf/USREPORTS-5-137.pdf",
+          "summary": "The Court found that Congress could not expand the Court’s original jurisdiction beyond Article III.",
+          "type": "Primary government record"
         },
         {
           "title": "Marbury v. Madison",
@@ -2289,7 +2397,23 @@
         "Judicial Review · Crash Course #21",
         "mWYFwl93uCM",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Explain how comparing a federal statute with the Constitution resolved a dispute over a court’s authority.",
+        "prompt": "Explain why the Court did not issue the requested order in Marbury. Identify the conflict and explain how it illustrates judicial review.",
+        "criteria": "Name the requested action, constitutional issue, and result. Avoid treating the case as a general power to issue advisory rulings.",
+        "sources": [
+          {
+            "title": "U.S. Constitution, Articles I and II",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          {
+            "title": "Marbury v. Madison, 5 U.S. 137, 173–180",
+            "url": "https://www.govinfo.gov/content/pkg/USREPORTS-5/pdf/USREPORTS-5-137.pdf"
+          }
+        ]
+      },
+      "conceptQuestion": "A court rules a statute unconstitutional in a properly presented case. What principle does this illustrate?"
     },
     "landmark-supreme-court-decisions": {
       "title": "Landmark Supreme Court Decisions",
@@ -2301,7 +2425,7 @@
       "paragraphs": [
         "Landmark cases are best studied through facts, constitutional question, holding and consequences. Brown v. Board of Education (1954) rejected state-mandated racial segregation in public schools, while Tinker v. Des Moines (1969) addressed student political expression at school. These cases concern different rights and different contexts.",
         "Legal precedent develops through particular facts, issues, holdings and subsequent decisions. Brown v. Board of Education (1954) held that racial segregation in public schools violated equal protection; implementing desegregation required further action. Compare the rule announced by a decision with later evidence about enforcement and lived experience. A judicial holding should be distinguished from a broad slogan, dissent, later enforcement and subsequent court interpretations. Students can prepare a short case brief naming the parties' positions and the specific legal reasoning at issue.",
-        "Supreme Court precedents answer legal questions arising from particular facts. Brown addressed state-mandated school segregation; Tinker addressed public-school students' symbolic expression. Read their facts and holdings side by side and explain why a rule from one case cannot be applied to every school controversy without attention to context."
+        "In Brown, the Court examined state-mandated racial segregation in public education under the Fourteenth Amendment. In Tinker, it examined public-school discipline for students wearing protest armbands under the First Amendment. Both cases involved schools. The rights at issue and facts supporting each holding were different. A later case requires checking those facts and the governing rule."
       ],
       "activity": "Landmark Supreme Court Decisions · Civic Evidence and Decision Lab",
       "task": "Compare Brown and Tinker by right at issue, material facts, and the Court's holding. Explain why precedent must be matched to its factual and legal context.",
@@ -2367,6 +2491,22 @@
       "investigationKind": "flow",
       "references": [
         {
+          "title": "Brown v. Board of Education, 347 U.S. 483, 493–495",
+          "creator": "U.S. Supreme Court",
+          "date": "1954",
+          "url": "https://www.govinfo.gov/app/details/USREPORTS-347/USREPORTS-347-483",
+          "summary": "The Court held that state-imposed racial segregation in public education violates the Equal Protection Clause.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Tinker v. Des Moines, 393 U.S. 503, 505–514",
+          "creator": "U.S. Supreme Court",
+          "date": "1969",
+          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-393/pdf/USREPORTS-393-503.pdf",
+          "summary": "The Court protected students’ wearing of protest armbands in the circumstances of the case.",
+          "type": "Primary government record"
+        },
+        {
           "title": "Constitution Article III",
           "creator": "Constitutional Convention",
           "date": "1787",
@@ -2389,14 +2529,6 @@
           "type": "Secondary",
           "url": "https://www.uscourts.gov/about-federal-courts/educational-resources/supreme-court-landmarks",
           "summary": "Case examples illustrate how facts, questions, holdings and later interpretations differ."
-        },
-        {
-          "title": "Tinker v. Des Moines, 393 U.S. 503",
-          "creator": "Supreme Court of the United States",
-          "date": "February 24, 1969",
-          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-393/pdf/USREPORTS-393-503.pdf",
-          "type": "Primary judicial opinion",
-          "summary": "Students wearing black armbands was expression protected on the facts of that case; the decision did not forbid all school speech restrictions."
         }
       ],
       "isPresidentsGame": false,
@@ -2404,7 +2536,23 @@
         "Judicial Decisions · Crash Course Government #22",
         "QjLcLguoKC4",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Compare the facts and legal holdings of two landmark decisions and identify the evidence needed to apply each.",
+        "prompt": "Compare the facts, rights, and holdings in Brown and Tinker. Name one fact you would check before using either decision in a new case.",
+        "criteria": "Accurately attribute a holding to each case and explain why the relevant facts differ.",
+        "sources": [
+          {
+            "title": "Brown v. Board of Education, 347 U.S. 483, 493–495",
+            "url": "https://www.govinfo.gov/app/details/USREPORTS-347/USREPORTS-347-483"
+          },
+          {
+            "title": "Tinker v. Des Moines, 393 U.S. 503, 505–514",
+            "url": "https://www.govinfo.gov/content/pkg/USREPORTS-393/pdf/USREPORTS-393-503.pdf"
+          }
+        ]
+      },
+      "conceptQuestion": "A student claims Tinker means schools may never regulate student expression. What should the student do?"
     },
     "the-bill-of-rights": {
       "title": "The Bill of Rights",
@@ -2416,7 +2564,7 @@
       "paragraphs": [
         "The first ten amendments, ratified in 1791, protect important liberties and set limits on federal governmental power. They address religious practice, expression, criminal procedure, privacy-related protections, jury rights and other issues. Most of these protections later became applicable to states through interpretation of the Fourteenth Amendment.",
         "Ratified in 1791, the first ten amendments address protections such as expression, religious exercise, criminal process and limits on government power. Application of many protections to states developed through later Fourteenth Amendment doctrine. A rights claim requires naming the relevant amendment, government action and legal context, not assuming every private disagreement raises a constitutional issue. Different constitutional rights have different legal standards. A student should identify the amendment, the governmental action and relevant facts before deciding a case. The First Amendment does not create identical rules for all types of expression in every setting.",
-        "The first ten amendments were ratified in 1791 and set major limits on federal power. Their later application to the states developed through Fourteenth Amendment jurisprudence, often called incorporation. Choose one protection and trace its original text and an actual later court application; avoid claiming all ten amendments applied identically to states on ratification day."
+        "The First Amendment’s text begins by addressing Congress. Later decisions applying protections through the Fourteenth Amendment also placed limits on state and local government. Tinker concerns discipline by a public school. The decision helps explain why a constitutional protection can matter even when the actor is a school district."
       ],
       "activity": "The Bill of Rights · Civic Evidence and Decision Lab",
       "task": "Read a Bill of Rights protection and a related Fourteenth Amendment decision. Explain why the original federal text and its later application against state action have different historical timelines.",
@@ -2482,12 +2630,28 @@
       "investigationKind": "map",
       "references": [
         {
-          "title": "Bill of Rights",
-          "creator": "U.S. Congress / ratifying states",
+          "title": "Bill of Rights, First and Fifth Amendments",
+          "creator": "U.S. Congress and ratifying states",
           "date": "1791",
-          "type": "Primary",
           "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
-          "summary": "The First Amendment protects speech, religion, press, petition and peaceful assembly; most Bill of Rights protections also apply to states through later doctrine."
+          "summary": "The First Amendment protects freedoms including speech, religion and petition. The Fifth Amendment protects due process against federal action.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Constitutional amendments, Amendments XII–XV",
+          "creator": "U.S. Congress and ratifying states",
+          "date": "1804 and 1865–1870",
+          "url": "https://www.archives.gov/founding-docs/amendments-11-27",
+          "summary": "The Twelfth Amendment provides separate electoral ballots for president and vice president. Amendments XIII–XV address slavery, citizenship and legal protections, and race-based voting discrimination.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Tinker v. Des Moines, 393 U.S. 503, 505–514",
+          "creator": "U.S. Supreme Court",
+          "date": "1969",
+          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-393/pdf/USREPORTS-393-503.pdf",
+          "summary": "The Court protected students’ wearing of protest armbands in the circumstances of the case.",
+          "type": "Primary government record"
         },
         {
           "title": "Fourteenth Amendment",
@@ -2511,7 +2675,27 @@
         "Civil Rights & Liberties · Crash Course Government #23",
         "kbwsF-A2sTg",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Identify a Bill of Rights protection and explain how it can limit a public school.",
+        "prompt": "Choose a First Amendment protection and use Tinker to explain one way courts apply it when a local public school acts.",
+        "criteria": "Identify the state or local actor, right, and case facts. Distinguish the original federal text from later application.",
+        "sources": [
+          {
+            "title": "Bill of Rights, First and Fifth Amendments",
+            "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+          },
+          {
+            "title": "Constitutional amendments, Amendments XII–XV",
+            "url": "https://www.archives.gov/founding-docs/amendments-11-27"
+          },
+          {
+            "title": "Tinker v. Des Moines, 393 U.S. 503, 505–514",
+            "url": "https://www.govinfo.gov/content/pkg/USREPORTS-393/pdf/USREPORTS-393-503.pdf"
+          }
+        ]
+      },
+      "conceptQuestion": "A government action raises a possible First Amendment issue. Which starting evidence is most useful?"
     },
     "freedom-of-speech-and-religion": {
       "title": "Freedom of Speech and Religion",
@@ -2523,7 +2707,7 @@
       "paragraphs": [
         "The First Amendment protects free speech and religious exercise while prohibiting governmental establishment of religion. These protections apply to governmental conduct, not every action by a private individual. Specific contexts, such as public schools or public employment, can involve legal standards shaped by court decisions.",
         "The First Amendment protects expression and religious exercise against covered government actions, subject to constitutional doctrine developed through cases. Protection varies with the setting and nature of the conduct; government and private platform policies are not interchangeable. Analyze a school or public-forum scenario by distinguishing public authority, protected activity and applicable limitations. A useful classroom scenario separates a student's personal speech from a school's official endorsement of religion and asks whether government has acted. Students should compare arguments fairly, identify relevant law, and avoid assuming one absolute rule resolves every case.",
-        "The First Amendment includes distinct protections for speech, free exercise of religion and against religious establishment. In school disputes these claims are not interchangeable. Compare a student-protest hypothetical with a school-sponsored-religion hypothetical, and ask which legal test and facts matter to each."
+        "A student’s quiet protest and a school-official-led prayer raise different First Amendment questions. Tinker examined students’ protest armbands and the school’s justification for restricting them. Engel examined a prayer written by state officials for use in a school-sponsored program. Ask who spoke, who directed the activity, and what reasons the school offered."
       ],
       "activity": "Freedom of Speech and Religion · Civic Evidence and Decision Lab",
       "task": "Analyze two distinct hypotheticals—student political expression and school sponsorship of religious activity. Identify the specific First Amendment issue and avoid treating speech and establishment as the same rule.",
@@ -2589,12 +2773,28 @@
       "investigationKind": "debate",
       "references": [
         {
-          "title": "Bill of Rights",
-          "creator": "U.S. Congress / ratifying states",
+          "title": "Bill of Rights, First and Fifth Amendments",
+          "creator": "U.S. Congress and ratifying states",
           "date": "1791",
-          "type": "Primary",
           "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
-          "summary": "The First Amendment protects speech, religion, press, petition and peaceful assembly; most Bill of Rights protections also apply to states through later doctrine."
+          "summary": "The First Amendment protects freedoms including speech, religion and petition. The Fifth Amendment protects due process against federal action.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Tinker v. Des Moines, 393 U.S. 503, 505–514",
+          "creator": "U.S. Supreme Court",
+          "date": "1969",
+          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-393/pdf/USREPORTS-393-503.pdf",
+          "summary": "The Court protected students’ wearing of protest armbands in the circumstances of the case.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Engel v. Vitale, 370 U.S. 421, 424–430",
+          "creator": "U.S. Supreme Court",
+          "date": "1962",
+          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-370/pdf/USREPORTS-370-421.pdf",
+          "summary": "The Court held that state officials could not compose a prayer for use in public schools as part of a school-sponsored program.",
+          "type": "Primary government record"
         },
         {
           "title": "Fourteenth Amendment",
@@ -2618,7 +2818,27 @@
         "Freedom of Speech · Crash Course #25",
         "Zeeq0qaEaLw",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Distinguish student political expression from government-sponsored religious activity in a public school.",
+        "prompt": "Compare a student wearing a protest armband with an administrator directing a school prayer. Use Tinker and Engel to explain the two constitutional issues.",
+        "criteria": "Identify who acts in both scenarios, the relevant part of the First Amendment, and one fact that might affect the analysis.",
+        "sources": [
+          {
+            "title": "Bill of Rights, First and Fifth Amendments",
+            "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+          },
+          {
+            "title": "Tinker v. Des Moines, 393 U.S. 503, 505–514",
+            "url": "https://www.govinfo.gov/content/pkg/USREPORTS-393/pdf/USREPORTS-393-503.pdf"
+          },
+          {
+            "title": "Engel v. Vitale, 370 U.S. 421, 424–430",
+            "url": "https://www.govinfo.gov/content/pkg/USREPORTS-370/pdf/USREPORTS-370-421.pdf"
+          }
+        ]
+      },
+      "conceptQuestion": "A student expresses a political view peacefully at a public school. Which analysis is most appropriate?"
     },
     "due-process-and-equal-protection": {
       "title": "Due Process and Equal Protection",
@@ -2630,7 +2850,7 @@
       "paragraphs": [
         "The Fifth and Fourteenth Amendments contain due-process guarantees, while the Fourteenth Amendment also prohibits states from denying equal protection of the laws. Due process concerns fair legal procedures and, in particular contexts, substantive limits; equal protection concerns government's unequal treatment under constitutional standards.",
         "Procedural due process concerns the fairness of governmental decision-making; equal protection concerns unjustified differential treatment under law. They may arise from the same event but ask different legal questions. Compare a decision made without an adequate hearing with a rule treating two similarly situated groups differently, then identify what additional facts matter. A case about suspension, search, criminal charges or discriminatory policy needs careful analysis of who acted, what right is implicated and what process was afforded. Not every unfair outcome is automatically a proven constitutional violation.",
-        "A person denied a fair hearing may raise a due-process issue, while a government policy that classifies people differently may raise an equal-protection question. Both can invoke the Fourteenth Amendment, but they require different legal analyses. Compare two short scenarios and identify the government action, applicable clause and missing facts."
+        "Imagine a city suspends a vendor’s permit without notice, and a state requires public-school segregation by race. The first example raises questions about what process the city owes under the circumstances. Brown addresses the separate problem of unequal treatment required by state law. Both inquiries start by identifying the government actor and the relevant clause."
       ],
       "activity": "Due Process and Equal Protection · Civic Evidence and Decision Lab",
       "task": "Compare the Fourteenth Amendment's due-process and equal-protection clauses using two contrasting hypothetical government actions. Identify the different legal questions each raises.",
@@ -2696,12 +2916,28 @@
       "investigationKind": "gallery",
       "references": [
         {
-          "title": "Bill of Rights",
-          "creator": "U.S. Congress / ratifying states",
+          "title": "Bill of Rights, First and Fifth Amendments",
+          "creator": "U.S. Congress and ratifying states",
           "date": "1791",
-          "type": "Primary",
           "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
-          "summary": "The First Amendment protects speech, religion, press, petition and peaceful assembly; most Bill of Rights protections also apply to states through later doctrine."
+          "summary": "The First Amendment protects freedoms including speech, religion and petition. The Fifth Amendment protects due process against federal action.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Constitutional amendments, Amendments XII–XV",
+          "creator": "U.S. Congress and ratifying states",
+          "date": "1804 and 1865–1870",
+          "url": "https://www.archives.gov/founding-docs/amendments-11-27",
+          "summary": "The Twelfth Amendment provides separate electoral ballots for president and vice president. Amendments XIII–XV address slavery, citizenship and legal protections, and race-based voting discrimination.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Brown v. Board of Education, 347 U.S. 483, 493–495",
+          "creator": "U.S. Supreme Court",
+          "date": "1954",
+          "url": "https://www.govinfo.gov/app/details/USREPORTS-347/USREPORTS-347-483",
+          "summary": "The Court held that state-imposed racial segregation in public education violates the Equal Protection Clause.",
+          "type": "Primary government record"
         },
         {
           "title": "Fourteenth Amendment",
@@ -2725,7 +2961,27 @@
         "Due Process of Law · Crash Course #28",
         "UyHWRXAAgmQ",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Distinguish fair procedure from unequal treatment when evaluating state or local government conduct.",
+        "prompt": "Explain which clause you would examine for the permit suspension and which governed Brown. State one fact about the permit decision you would need.",
+        "criteria": "Use the correct clause for each example and distinguish a question about fair procedure from a question about unequal treatment.",
+        "sources": [
+          {
+            "title": "Bill of Rights, First and Fifth Amendments",
+            "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+          },
+          {
+            "title": "Constitutional amendments, Amendments XII–XV",
+            "url": "https://www.archives.gov/founding-docs/amendments-11-27"
+          },
+          {
+            "title": "Brown v. Board of Education, 347 U.S. 483, 493–495",
+            "url": "https://www.govinfo.gov/app/details/USREPORTS-347/USREPORTS-347-483"
+          }
+        ]
+      },
+      "conceptQuestion": "A public agency removes a benefit without notice or a meaningful opportunity to respond. Which legal concern is most directly raised?"
     },
     "civil-rights-through-constitutional-change": {
       "title": "Civil Rights Through Constitutional Change",
@@ -2737,7 +2993,7 @@
       "paragraphs": [
         "The Thirteenth Amendment abolished slavery except as punishment for crime after conviction; the Fourteenth addressed citizenship, due process and equal protection; the Fifteenth prohibited certain race-based voting discrimination. Later changes, including the Nineteenth and Twenty-Sixth Amendments, further extended voting protections.",
         "The Thirteenth, Fourteenth, Fifteenth, Nineteenth and Twenty-Fourth Amendments address different aspects of freedom, citizenship and voting. Formal guarantees have been contested through laws, litigation, violence and civic mobilization. Build a chronology linking one amendment to a later enforcement statute or court decision and a documented obstacle to implementation. Constitutional text, legislation, court decisions and activism interacted over time. Enactment is not identical to enforcement. Students can compare a rights guarantee with evidence of registration, school access or legal resistance to evaluate a specific historical impact.",
-        "The Thirteenth, Fourteenth and Fifteenth Amendments transformed constitutional protections after the Civil War. They addressed slavery, citizenship and equal protection, and racial discrimination in voting—but did not remove every barrier to exercising those rights. Use the original amendments to make three precise statements rather than treating them as one indistinguishable promise."
+        "The Reconstruction Amendments addressed distinct problems. The Thirteenth abolished slavery and involuntary servitude except as punishment for crime after conviction. The Fourteenth defined citizenship and limited state action. The Fifteenth barred denial or abridgment of voting rights on account of race, color, or previous condition of servitude. The 1965 Voting Rights Act added statutory enforcement tools against practices that continued to obstruct access."
       ],
       "activity": "Civil Rights Through Constitutional Change · Civic Evidence and Decision Lab",
       "task": "Create an evidence sequence for the Thirteenth, Fourteenth and Fifteenth Amendments. For each distinguish its legal rule from later obstacles to enforcement.",
@@ -2803,6 +3059,22 @@
       "investigationKind": "council",
       "references": [
         {
+          "title": "Constitutional amendments, Amendments XII–XV",
+          "creator": "U.S. Congress and ratifying states",
+          "date": "1804 and 1865–1870",
+          "url": "https://www.archives.gov/founding-docs/amendments-11-27",
+          "summary": "The Twelfth Amendment provides separate electoral ballots for president and vice president. Amendments XIII–XV address slavery, citizenship and legal protections, and race-based voting discrimination.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Voting Rights Act of 1965, §§2 and 4 as enacted",
+          "creator": "U.S. Congress",
+          "date": "1965",
+          "url": "https://www.archives.gov/milestone-documents/voting-rights-act",
+          "summary": "The statute provided mechanisms to enforce voting rights and address discriminatory practices.",
+          "type": "Primary government record"
+        },
+        {
           "title": "Bill of Rights",
           "creator": "U.S. Congress / ratifying states",
           "date": "1791",
@@ -2848,7 +3120,23 @@
         "Equal Protection · Crash Course #29",
         "qKK5KVI9_Q8",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Connect constitutional changes after the Civil War to later voting-rights enforcement.",
+        "prompt": "Summarize one change made by each Reconstruction Amendment. Use the Voting Rights Act to explain why a constitutional protection still needed enforcement.",
+        "criteria": "Distinguish amendment text from enforcement legislation and identify one record that could show access changing over time.",
+        "sources": [
+          {
+            "title": "Constitutional amendments, Amendments XII–XV",
+            "url": "https://www.archives.gov/founding-docs/amendments-11-27"
+          },
+          {
+            "title": "Voting Rights Act of 1965, §§2 and 4 as enacted",
+            "url": "https://www.archives.gov/milestone-documents/voting-rights-act"
+          }
+        ]
+      },
+      "conceptQuestion": "A rights amendment is ratified but discrimination continues. Which conclusion is historically sound?"
     },
     "how-american-elections-work": {
       "title": "How American Elections Work",
@@ -2860,7 +3148,7 @@
       "paragraphs": [
         "U.S. elections take place under overlapping federal, state and local rules. Voters choose members of Congress directly; presidential selection uses state-administered elections for electors under constitutional and legal rules. Eligibility, voter registration, polling and ballot procedures vary by jurisdiction and can change with law or court decisions.",
         "U.S. elections involve rules about registration, districts, primaries, general elections and electoral administration, with significant state variation. Congressional and presidential elections use different procedures; the Electoral College concerns the presidential election. Distinguish a state's election administration choices from federal constitutional and statutory requirements using an official election guide. Students should distinguish election procedures, campaign claims and election outcomes. An official election authority is the appropriate source for current deadlines and voting rules. Historical inquiry asks how protections and participation changed over time, not which party a learner should support.",
-        "The federal Constitution establishes major rules for presidential selection, but states and local officials administer most election processes. That difference matters when a voter sees conflicting registration dates or ballot instructions. Use the appropriate election authority for the specific jurisdiction and election; a social-media reminder or old information page is not enough."
+        "Open and closed primaries differ in who can participate under the applicable rules. Presidential general elections produce electoral results through a different process. In 1800 Jefferson and Burr tied under the original system and the House resolved the result. The Twelfth Amendment introduced separate ballots for president and vice president. In 2000 the elected candidate won an electoral majority while another candidate had more votes nationally."
       ],
       "activity": "How American Elections Work · Civic Evidence and Decision Lab",
       "task": "Use an official state election page to locate a dated election rule and compare it with the constitutional Electoral College text. Explain why federal constitutional structures and state administration should not be confused.",
@@ -2926,6 +3214,46 @@
       "investigationKind": "flow",
       "references": [
         {
+          "title": "Presidential primaries and caucuses",
+          "creator": "USAGov",
+          "date": "Institutional overview",
+          "url": "https://www.usa.gov/primaries-caucuses",
+          "summary": "Open and closed primaries have different participation rules.",
+          "type": "Official institutional explanation"
+        },
+        {
+          "title": "Electoral College returns for 1800",
+          "creator": "National Archives",
+          "date": "1800 election",
+          "url": "https://www.archives.gov/electoral-college/1800",
+          "summary": "Jefferson and Burr tied at 73 electoral votes under the original system. The House selected Jefferson.",
+          "type": "Official historical tally"
+        },
+        {
+          "title": "Constitutional amendments, Amendments XII–XV",
+          "creator": "U.S. Congress and ratifying states",
+          "date": "1804 and 1865–1870",
+          "url": "https://www.archives.gov/founding-docs/amendments-11-27",
+          "summary": "The Twelfth Amendment provides separate electoral ballots for president and vice president. Amendments XIII–XV address slavery, citizenship and legal protections, and race-based voting discrimination.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Electoral College returns for 2000",
+          "creator": "National Archives",
+          "date": "2000 election",
+          "url": "https://www.archives.gov/electoral-college/2000",
+          "summary": "Bush received a majority of electoral votes while Gore received more popular votes nationally.",
+          "type": "Official historical tally"
+        },
+        {
+          "title": "Federal Elections 2000, presidential returns",
+          "creator": "Federal Election Commission",
+          "date": "2000 election",
+          "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/federal-elections-2000/president2000/",
+          "summary": "The FEC compiles popular-vote returns by state.",
+          "type": "Official statistical compilation"
+        },
+        {
           "title": "Constitution Article II / Twelfth Amendment",
           "creator": "Constitutional Convention / ratifying states",
           "date": "1787 / 1804",
@@ -2948,14 +3276,6 @@
           "type": "Secondary",
           "url": "https://www.fec.gov/introduction-campaign-finance/",
           "summary": "Campaign finance disclosures explain some funding; they do not reveal every form of influence or guarantee impartial information."
-        },
-        {
-          "title": "Twelfth Amendment to the U.S. Constitution",
-          "creator": "United States Congress and ratifying states",
-          "date": "Ratified 1804",
-          "type": "Primary constitutional amendment",
-          "url": "https://www.archives.gov/founding-docs/amendments-11-27",
-          "summary": "The Twelfth Amendment revised the voting process for presidential electors. Read it separately from the original Article II text."
         }
       ],
       "isPresidentsGame": true,
@@ -2963,7 +3283,35 @@
         "Election Basics · Crash Course #36",
         "48EZKXweGDo",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Compare primary participation rules and evaluate how presidential selection worked in two election years.",
+        "prompt": "Explain one difference between open and closed primaries. Compare the problem in 1800 with the outcome in 2000, then evaluate the electoral system using a criterion such as a clear winner or alignment with the national vote.",
+        "criteria": "Cite a record from both years, explain the Twelfth Amendment’s role, and separate your chosen judgment criterion from the vote totals.",
+        "sources": [
+          {
+            "title": "Presidential primaries and caucuses",
+            "url": "https://www.usa.gov/primaries-caucuses"
+          },
+          {
+            "title": "Electoral College returns for 1800",
+            "url": "https://www.archives.gov/electoral-college/1800"
+          },
+          {
+            "title": "Constitutional amendments, Amendments XII–XV",
+            "url": "https://www.archives.gov/founding-docs/amendments-11-27"
+          },
+          {
+            "title": "Electoral College returns for 2000",
+            "url": "https://www.archives.gov/electoral-college/2000"
+          },
+          {
+            "title": "Federal Elections 2000, presidential returns",
+            "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/federal-elections-2000/president2000/"
+          }
+        ]
+      },
+      "conceptQuestion": "A website gives conflicting registration deadlines. Which action is most responsible?"
     },
     "political-parties-and-interest-groups": {
       "title": "Political Parties and Interest Groups",
@@ -2975,7 +3323,7 @@
       "paragraphs": [
         "Political parties organize candidates, campaign messages and legislative coalitions. Interest groups seek to influence policy through advocacy, education, lobbying and sometimes election-related activities. Parties and groups are not branches of government, and their internal priorities may change over time.",
         "Parties recruit candidates, form coalitions and organize electoral choices; interest groups try to influence policies through advocacy and participation. A party platform, an interest-group advertisement and a legislative voting record are different evidence types. Compare their claims and incentives without assuming that group spending proves a legislator's motive. Campaign finance records, lobbying disclosures and policy texts allow students to investigate influence more carefully. Funding or advocacy does not on its own demonstrate that a specific government decision was bought or that all supporters agree. The goal is evidence-based evaluation.",
-        "Political parties seek office through candidates, while interest groups generally attempt to influence policy and public decisions. A finance disclosure can show a payment or reported expenditure, but cannot tell us how every voter responded. Examine a filing alongside the group's stated aims and identify precisely what remains unknown."
+        "Parties can organize nominations and coordinate campaigns. Outside groups may advocate on issues and report independent expenditures. A federal disclosure record can identify the spender, amount, date, and candidate supported or opposed. The record can document spending while leaving questions about the audience and any effect on voters open."
       ],
       "activity": "Political Parties and Interest Groups · Civic Evidence and Decision Lab",
       "task": "Examine a dated Federal Election Commission disclosure and an advocacy group's stated goals. Explain what the spending record proves and what additional evidence would be required to measure electoral effects.",
@@ -3041,6 +3389,22 @@
       "investigationKind": "map",
       "references": [
         {
+          "title": "Browse Independent Expenditures, transaction records",
+          "creator": "Federal Election Commission",
+          "date": "Search by election cycle",
+          "url": "https://www.fec.gov/data/independent-expenditures/",
+          "summary": "Individual records identify reported independent spending.",
+          "type": "Official disclosure data"
+        },
+        {
+          "title": "Presidential primaries and caucuses",
+          "creator": "USAGov",
+          "date": "Institutional overview",
+          "url": "https://www.usa.gov/primaries-caucuses",
+          "summary": "Open and closed primaries have different participation rules.",
+          "type": "Official institutional explanation"
+        },
+        {
           "title": "Constitution Article II / Twelfth Amendment",
           "creator": "Constitutional Convention / ratifying states",
           "date": "1787 / 1804",
@@ -3070,7 +3434,23 @@
         "Interest Groups · Crash Course Government #42",
         "bOvBA7oIIgc",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Distinguish nomination and party organizing from independent election spending.",
+        "prompt": "Compare a party nomination activity with one disclosure record linked here. Explain what the reported expenditure can establish and how you would test whether it influenced voters.",
+        "criteria": "Identify the record’s date, spender, amount and purpose. Name a separate piece of evidence needed to assess influence.",
+        "sources": [
+          {
+            "title": "Browse Independent Expenditures, transaction records",
+            "url": "https://www.fec.gov/data/independent-expenditures/"
+          },
+          {
+            "title": "Presidential primaries and caucuses",
+            "url": "https://www.usa.gov/primaries-caucuses"
+          }
+        ]
+      },
+      "conceptQuestion": "A group funds advertisements for a proposal. What can this establish without further evidence?"
     },
     "media-literacy-and-political-information": {
       "title": "Media Literacy and Political Information",
@@ -3082,7 +3462,7 @@
       "paragraphs": [
         "Political information appears in reporting, official records, advocacy, advertisements, satire and personal posts. Different genres have different purposes. A headline can summarize facts accurately or omit essential context; a viral image may be authentic yet miscaptioned.",
         "A claim appearing repeatedly online may still trace back to one unsupported original post. Source verification distinguishes primary documents, secondary reporting, opinion and manipulated material. Check date, geographic context, omitted data and whether independent sources corroborate a claim. Students should record why evidence changes a tentative conclusion rather than score information by political agreement. Digital civic literacy requires tracing the original claim, checking date and location, comparing independent reporting and inspecting the evidence behind data visualizations. Students should distinguish misinformation from a good-faith disagreement about public priorities, and assess without promoting any partisan position.",
-        "A polished graphic can still mislead by changing definitions, omitting a baseline or hiding when a policy took effect. Take a hypothetical viral claim about crime or an election and trace it to the original official data. Students should notice the denominator and time span before debating whether a law caused the reported change."
+        "Suppose a graphic calls the 2000 electoral vote a measure of how many people voted for each candidate. Check the two official records. The electoral tally counts electors, while the popular-vote returns count ballots cast for candidates. Identify the unit and geographic coverage before using either number to support a claim."
       ],
       "activity": "Media Literacy and Political Information · Civic Evidence and Decision Lab",
       "task": "Audit a hypothetical graphic against a real official data series. Identify the original publication date, denominator and relevant policy implementation date before drawing any conclusion.",
@@ -3148,6 +3528,22 @@
       "investigationKind": "debate",
       "references": [
         {
+          "title": "Electoral College returns for 2000",
+          "creator": "National Archives",
+          "date": "2000 election",
+          "url": "https://www.archives.gov/electoral-college/2000",
+          "summary": "Bush received a majority of electoral votes while Gore received more popular votes nationally.",
+          "type": "Official historical tally"
+        },
+        {
+          "title": "Federal Elections 2000, presidential returns",
+          "creator": "Federal Election Commission",
+          "date": "2000 election",
+          "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/federal-elections-2000/president2000/",
+          "summary": "The FEC compiles popular-vote returns by state.",
+          "type": "Official statistical compilation"
+        },
+        {
           "title": "Constitution Article II / Twelfth Amendment",
           "creator": "Constitutional Convention / ratifying states",
           "date": "1787 / 1804",
@@ -3177,7 +3573,23 @@
         "Media Institution · Crash Course #44",
         "6F0g4N415uw",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Check a claim about a national election by tracing its source, measure, and coverage.",
+        "prompt": "Explain what is misleading about the hypothetical graphic. Correct it with a date and a statement that accurately describes both measures.",
+        "criteria": "Identify the publisher, year, and unit counted. Keep the national popular vote separate from the electoral result.",
+        "sources": [
+          {
+            "title": "Electoral College returns for 2000",
+            "url": "https://www.archives.gov/electoral-college/2000"
+          },
+          {
+            "title": "Federal Elections 2000, presidential returns",
+            "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/federal-elections-2000/president2000/"
+          }
+        ]
+      },
+      "conceptQuestion": "A viral chart claims a new law doubled crime overnight. What should the learner check?"
     },
     "citizen-participation-beyond-voting": {
       "title": "Citizen Participation Beyond Voting",
@@ -3189,7 +3601,7 @@
       "paragraphs": [
         "Civic participation also includes attending public meetings, contacting representatives, joining community organizations, petitioning, volunteering and collaborating on local problems. Constitutional protections for speech and peaceful assembly interact with lawful time, place and manner rules in relevant settings.",
         "Civic participation includes contacting officials, attending hearings, working with associations, petitioning and volunteering. Effectiveness depends on jurisdiction, coalition building, information and access. Distinguish legally protected expression from the separate question of whether officials adopt a proposal. Design a practical participation plan with a specific decision-maker and measurable result. Students can plan an evidence-based civic action without supporting a particular party or candidate. Effective participation begins with a clear issue, identified decision-makers, credible data, respectful consideration of affected perspectives and a practical way to evaluate results.",
-        "A neighborhood that wants safer crosswalks does not need to wait for a presidential election. It can gather location-specific observations, identify the responsible road agency, and present evidence at a local meeting. Design a civic request with a clear action and a measure of progress, not just an appeal to officials to 'do better.'"
+        "Residents can submit testimony, petition officials, or ask a public body to review a service. Portland’s council testimony guidance shows how one city accepts public input and why the agenda matters. A crosswalk request also needs local evidence. National fatal-crash records are useful for some safety questions, while student walking counts or school-zone observations answer others."
       ],
       "activity": "Citizen Participation Beyond Voting · Civic Evidence and Decision Lab",
       "task": "Design a realistic safer-crosswalk request using county meeting rules, crash/location data and an agency contact. State an achievable outcome and how residents would measure follow-up.",
@@ -3255,6 +3667,30 @@
       "investigationKind": "gallery",
       "references": [
         {
+          "title": "Bill of Rights, First and Fifth Amendments",
+          "creator": "U.S. Congress and ratifying states",
+          "date": "1791",
+          "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+          "summary": "The First Amendment protects freedoms including speech, religion and petition. The Fifth Amendment protects due process against federal action.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Council testimony registration",
+          "creator": "Portland City Council Clerk",
+          "date": "Council procedure guide",
+          "url": "https://www.portland.gov/council-clerk/testimony-registration",
+          "summary": "Portland provides procedures for oral and written input on eligible council matters.",
+          "type": "Official institutional explanation"
+        },
+        {
+          "title": "Fatality Analysis Reporting System, scope",
+          "creator": "National Highway Traffic Safety Administration",
+          "date": "Data program overview",
+          "url": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars",
+          "summary": "FARS records qualifying fatal traffic crashes.",
+          "type": "Official data documentation"
+        },
+        {
           "title": "Constitution Article II / Twelfth Amendment",
           "creator": "Constitutional Convention / ratifying states",
           "date": "1787 / 1804",
@@ -3284,7 +3720,27 @@
         "Election Basics: Crash Course Government #36",
         "48EZKXweGDo",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Choose a lawful way to bring evidence about a local service problem to officials.",
+        "prompt": "Draft two sentences of testimony requesting review of a crosswalk. Identify the relevant local authority, one useful data source, and one fact you still need.",
+        "criteria": "Connect the request to an authorized decision-maker and the correct hearing procedure. Identify one measure that fits the problem.",
+        "sources": [
+          {
+            "title": "Bill of Rights, First and Fifth Amendments",
+            "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+          },
+          {
+            "title": "Council testimony registration",
+            "url": "https://www.portland.gov/council-clerk/testimony-registration"
+          },
+          {
+            "title": "Fatality Analysis Reporting System, scope",
+            "url": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars"
+          }
+        ]
+      },
+      "conceptQuestion": "A neighborhood group wants safer crosswalks. Which is the most effective initial civic plan?"
     },
     "state-government-and-federalism": {
       "title": "State Government and Federalism",
@@ -3296,7 +3752,7 @@
       "paragraphs": [
         "Maryland operates under its state constitution, which creates executive, legislative and judicial institutions. State laws cover many matters such as education and transportation, subject to federal constitutional constraints. A state bill is not the same as an enacted law; legislative records allow students to follow each stage.",
         "State constitutions organize governors, legislatures, courts and local authority within state and federal law. State powers and administrative arrangements vary, so a diagram of the federal government cannot substitute for a state's constitutional structure. Compare Maryland's branches with the national system and identify one policy responsibility shared or contested across levels. Federalism can involve overlapping functions and preemption questions. Ask what rule applies, which institution has authority and how residents can participate. Students should use current Maryland government sources when investigating contemporary issues.",
-        "Maryland's General Assembly makes state law through procedures different from those used for amendments to the Maryland Constitution. Research an actual bill's progress, then contrast it with the process requiring voter ratification for a state constitutional amendment. This is a practical lesson in identifying the correct institution and legal process."
+        "States organize their governments through their own constitutions. California’s constitution gives the legislature authority to make ordinary laws and sets out a separate route for constitutional changes. A bill may become a statute through the legislative process. A constitutional amendment submitted to California voters needs their approval. Other states’ procedures can differ."
       ],
       "activity": "State Government and Federalism · Civic Evidence and Decision Lab",
       "task": "Trace a Maryland bill using the General Assembly's history tools and compare it with a Maryland constitutional amendment procedure. Identify where voters, legislators and the governor have distinct roles.",
@@ -3362,6 +3818,22 @@
       "investigationKind": "council",
       "references": [
         {
+          "title": "U.S. Constitution, Articles I and II",
+          "creator": "Constitutional Convention",
+          "date": "1787",
+          "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+          "summary": "Article II assigns executive power and duties to the president. Article I gives Congress lawmaking and appropriations powers.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "California Constitution, Articles IV and XVIII",
+          "creator": "State of California",
+          "date": "Constitution and amendments",
+          "url": "https://www.senate.ca.gov/sites/senate.ca.gov/files/2021-22_constitution_ada.pdf",
+          "summary": "Article IV sets out legislative rules. Article XVIII describes constitutional changes, including approval by voters.",
+          "type": "Primary government record"
+        },
+        {
           "title": "Maryland Constitution",
           "creator": "State of Maryland",
           "date": "1867; amended",
@@ -3399,7 +3871,23 @@
         "Federalism · Crash Course Government #4",
         "J0gosGXSgsI",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Compare federal and state authority and distinguish ordinary state legislation from a state constitutional change.",
+        "prompt": "Use California’s constitution to distinguish a statute from an amendment and identify where voters participate. Compare one state responsibility with one federal responsibility.",
+        "criteria": "Name the government level and source of authority for each action. Cite the relevant state constitutional article.",
+        "sources": [
+          {
+            "title": "U.S. Constitution, Articles I and II",
+            "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+          },
+          {
+            "title": "California Constitution, Articles IV and XVIII",
+            "url": "https://www.senate.ca.gov/sites/senate.ca.gov/files/2021-22_constitution_ada.pdf"
+          }
+        ]
+      },
+      "conceptQuestion": "A Maryland policy proposal concerns a state-regulated issue. Which source best establishes its legislative status?"
     },
     "local-government-and-public-services": {
       "title": "Local Government and Public Services",
@@ -3411,7 +3899,7 @@
       "paragraphs": [
         "Local governments carry out responsibilities permitted by state law. In Maryland, counties and municipalities have different structures and powers. Charles County manages various local services and public processes; municipalities within the county may have additional authority in their boundaries.",
         "Counties and municipalities manage or coordinate services such as roads, land-use decisions, recreation and emergency response, subject to state law and funding. A service may involve several jurisdictions or contractors. Follow a published local budget item to the responsible agency and identify which decisions residents can influence. A budget hearing can show priorities, but a proposed budget differs from an adopted one, and an appropriation does not by itself prove a service improved. Students should compare budgets with performance data and voices from different neighborhoods.",
-        "County decisions about libraries, roads or recreation must contend with real budgets and uneven community needs. For a proposal to expand library hours, gather service use, staffing costs and transportation access. Compare the needs of residents who already live near a branch with those who face barriers reaching it."
+        "The Charles County budget message lays out adopted spending plans for local services. The commissioners’ responsibilities page identifies the governing body. Portland, a city, has its own council testimony process. Compare a county funding decision with a city channel for public input and verify each jurisdiction separately."
       ],
       "activity": "Local Government and Public Services · Civic Evidence and Decision Lab",
       "task": "Consult a county budget and public meeting agenda about one local service. Identify who authorizes funds, who administers the service, and whose needs appear absent.",
@@ -3477,6 +3965,30 @@
       "investigationKind": "flow",
       "references": [
         {
+          "title": "County commissioners, responsibilities",
+          "creator": "Charles County Government",
+          "date": "Institutional overview",
+          "url": "https://www.charlescountymd.gov/government/charles-county-commissioners",
+          "summary": "Commissioners are responsible for raising county revenue and funding county departments and agencies.",
+          "type": "Official institutional explanation"
+        },
+        {
+          "title": "Adopted Fiscal 2025 budget message",
+          "creator": "Charles County Government",
+          "date": "Fiscal year 2025",
+          "url": "https://www.charlescountymd.gov/home/showpublisheddocument/26479/638756500648670000",
+          "summary": "The county describes its adopted fiscal 2025 spending plan and selected priorities.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Council testimony registration",
+          "creator": "Portland City Council Clerk",
+          "date": "Council procedure guide",
+          "url": "https://www.portland.gov/council-clerk/testimony-registration",
+          "summary": "Portland provides procedures for oral and written input on eligible council matters.",
+          "type": "Official institutional explanation"
+        },
+        {
           "title": "Maryland Constitution",
           "creator": "State of Maryland",
           "date": "1867; amended",
@@ -3506,7 +4018,27 @@
         "Counties Work · iCivics County Government",
         "4TFxSyn7Rrk",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Use primary records to explain how local officials fund services and how residents can comment.",
+        "prompt": "Choose a local service listed in the county’s adopted budget. Identify who authorizes funds, who administers the service, and where a resident could verify how to comment.",
+        "criteria": "Use the dated budget and an authority source. Distinguish budgeted funds from evidence of service performance.",
+        "sources": [
+          {
+            "title": "County commissioners, responsibilities",
+            "url": "https://www.charlescountymd.gov/government/charles-county-commissioners"
+          },
+          {
+            "title": "Adopted Fiscal 2025 budget message",
+            "url": "https://www.charlescountymd.gov/home/showpublisheddocument/26479/638756500648670000"
+          },
+          {
+            "title": "Council testimony registration",
+            "url": "https://www.portland.gov/council-clerk/testimony-registration"
+          }
+        ]
+      },
+      "conceptQuestion": "A county proposes expanding library hours. Which evidence best evaluates the proposal?"
     },
     "how-local-policies-affect-communities": {
       "title": "How Local Policies Affect Communities",
@@ -3518,7 +4050,7 @@
       "paragraphs": [
         "Local policies concerning zoning, roads, water, parks and public safety can affect communities differently. A planning decision may benefit one neighborhood while shifting costs or traffic elsewhere. Residents can participate through hearings, written comments and local boards according to applicable rules.",
         "Land use, transit and school-related decisions can produce uneven geographic effects. A proposed road project might reduce some travel times while displacing households or increasing noise elsewhere. Compare a map, cost estimate and testimony from two affected groups. Separate projected effects from measured outcomes after implementation. An investigation should compare a proposed plan, maps, costs, demographic and environmental data, and public testimony. Students should identify uncertainties and avoid presenting a personal preference as a verified fact.",
-        "Suppose a new road reduces traffic downtown but moves congestion toward a school. The success of the project depends on which outcomes and people we include. Compare travel-time forecasts, pedestrian safety, costs and public comment from both areas before stating that the policy is a success."
+        "In a hypothetical school-zone redesign, a raised crossing could slow traffic but affect bus travel. A different route could shift traffic to adjoining streets. Use national fatal-crash data only for questions they can answer. Gather local traffic speeds, accessibility observations, and travel times to compare likely effects on different groups."
       ],
       "activity": "How Local Policies Affect Communities · Civic Evidence and Decision Lab",
       "task": "Use a hypothetical school-zone redesign plus real county transportation-data categories. Compare students' walking safety, bus travel times, costs and neighboring streets before recommending a change.",
@@ -3584,6 +4116,30 @@
       "investigationKind": "map",
       "references": [
         {
+          "title": "County commissioners, responsibilities",
+          "creator": "Charles County Government",
+          "date": "Institutional overview",
+          "url": "https://www.charlescountymd.gov/government/charles-county-commissioners",
+          "summary": "Commissioners are responsible for raising county revenue and funding county departments and agencies.",
+          "type": "Official institutional explanation"
+        },
+        {
+          "title": "Fatality Analysis Reporting System, scope",
+          "creator": "National Highway Traffic Safety Administration",
+          "date": "Data program overview",
+          "url": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars",
+          "summary": "FARS records qualifying fatal traffic crashes.",
+          "type": "Official data documentation"
+        },
+        {
+          "title": "Council testimony registration",
+          "creator": "Portland City Council Clerk",
+          "date": "Council procedure guide",
+          "url": "https://www.portland.gov/council-clerk/testimony-registration",
+          "summary": "Portland provides procedures for oral and written input on eligible council matters.",
+          "type": "Official institutional explanation"
+        },
+        {
           "title": "Maryland Constitution",
           "creator": "State of Maryland",
           "date": "1867; amended",
@@ -3613,7 +4169,27 @@
         "Federalism: Crash Course Government #4",
         "J0gosGXSgsI",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Compare the likely effects of local transportation choices and identify evidence missing from each option.",
+        "prompt": "Recommend one of the two hypothetical approaches. Explain one tradeoff for two affected groups and specify which local records could test your reasoning.",
+        "criteria": "Identify who decides, two affected groups, a measurable tradeoff, and one limitation of the national crash data.",
+        "sources": [
+          {
+            "title": "County commissioners, responsibilities",
+            "url": "https://www.charlescountymd.gov/government/charles-county-commissioners"
+          },
+          {
+            "title": "Fatality Analysis Reporting System, scope",
+            "url": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars"
+          },
+          {
+            "title": "Council testimony registration",
+            "url": "https://www.portland.gov/council-clerk/testimony-registration"
+          }
+        ]
+      },
+      "conceptQuestion": "A new road may reduce traffic downtown but increase it near a school. What is the strongest evaluation?"
     },
     "how-public-policy-is-developed": {
       "title": "How Public Policy Is Developed",
@@ -3625,7 +4201,7 @@
       "paragraphs": [
         "Public policy starts with a defined problem and competing ideas about goals, costs, authority and fairness. Proposals can be developed through legislation, regulations, executive decisions or local government processes depending on jurisdiction. Interested groups can disagree reasonably over values while relying on different evidence.",
         "Policy making typically includes agenda setting, proposal design, debate, adoption, implementation and evaluation, though these stages can overlap or reverse. Advocates may agree on a goal and dispute the best instrument. Build a theory of change with a problem indicator, responsible institution, alternatives, costs and a criterion for judging results. Students can construct an issue brief naming stakeholders, credible data, possible solutions and criteria for success. A proposal must distinguish what government may legally do from what it should do, and identify who will measure results.",
-        "Public policy usually begins with a defined problem, not a preferred slogan. For stormwater flooding, officials need to know which public body has jurisdiction, how severe the problem is, which interventions are feasible and how residents will be affected. The policy plan should include evaluation after adoption, not just an announcement that something will change."
+        "EPA’s stormwater overview shows that covered municipal systems operate under discharge permits. A local agency would still need to choose how to reduce runoff, seek public input where required, and decide how to monitor results. The Justice Department rulemaking materials show a separate federal example of a proposal followed by a final decision."
       ],
       "activity": "How Public Policy Is Developed · Civic Evidence and Decision Lab",
       "task": "Outline a stormwater policy process: local legal authority, affected drainage area, alternative designs, costs, public comment and post-adoption flood measures.",
@@ -3691,6 +4267,30 @@
       "investigationKind": "debate",
       "references": [
         {
+          "title": "Stormwater discharges from municipal sources",
+          "creator": "U.S. Environmental Protection Agency",
+          "date": "Program overview",
+          "url": "https://www.epa.gov/npdes/stormwater-discharges-municipal-sources",
+          "summary": "Covered municipal storm sewer systems operate under discharge permits and stormwater management programs.",
+          "type": "Official institutional explanation"
+        },
+        {
+          "title": "DOJ web accessibility proposal, 88 FR 51948",
+          "creator": "U.S. Department of Justice",
+          "date": "August 4, 2023",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2023-08-04/html/2023-15823.htm",
+          "summary": "The department proposed accessibility requirements for state and local government websites and apps under Title II of the ADA and invited comments.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "DOJ web accessibility final rule, 89 FR 31320",
+          "creator": "U.S. Department of Justice",
+          "date": "April 24, 2024",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-24/html/2024-07758.htm",
+          "summary": "DOJ published a final rule setting a technical accessibility standard for covered state and local government web content and apps.",
+          "type": "Primary government record"
+        },
+        {
           "title": "Maryland General Assembly Bill Search",
           "creator": "State of Maryland",
           "date": "Public records",
@@ -3728,7 +4328,27 @@
         "Government Regulation · Crash Course Government #47",
         "sDqGzMdhL1M",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Trace how a public problem moves through policy design, public input, adoption, and implementation.",
+        "prompt": "Outline a stormwater policy from problem definition through evaluation. Identify the role of the federal permit and where the local decision-maker and public enter.",
+        "criteria": "Separate the permit requirements from the local choice of response. Name a dated decision record and an outcome measure.",
+        "sources": [
+          {
+            "title": "Stormwater discharges from municipal sources",
+            "url": "https://www.epa.gov/npdes/stormwater-discharges-municipal-sources"
+          },
+          {
+            "title": "DOJ web accessibility proposal, 88 FR 51948",
+            "url": "https://www.govinfo.gov/content/pkg/FR-2023-08-04/html/2023-15823.htm"
+          },
+          {
+            "title": "DOJ web accessibility final rule, 89 FR 31320",
+            "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-24/html/2024-07758.htm"
+          }
+        ]
+      },
+      "conceptQuestion": "A city considers regulating stormwater runoff. Which policy-analysis question is strongest?"
     },
     "taxes-budgets-and-public-priorities": {
       "title": "Taxes, Budgets, and Public Priorities",
@@ -3740,7 +4360,7 @@
       "paragraphs": [
         "Government budgets allocate limited revenues among competing public needs. Taxes are one revenue source, while expenditures fund programs, operations and capital projects. Students should distinguish an annual budget from long-term debt, and a proposal from an adopted appropriation. Different communities can experience costs and services unevenly.",
         "Governments collect different forms of revenue and commit spending through budgets and appropriations. A tax's statutory payer may differ from who ultimately bears its economic cost. A balanced spreadsheet does not demonstrate equitable service delivery. Analyze a simplified budget to distinguish recurring costs, one-time spending, affected populations and foregone alternatives. To evaluate a budget, compare reliable revenue forecasts, stated priorities, service outcomes and distributional effects. Budget figures need consistent units and time periods. A choice to fund one project creates opportunity costs for alternatives.",
-        "When a county can fund either a library extension or a playground upgrade, both options may have genuine benefits. Compare projected costs, population served, accessibility, legal requirements and what residents lose by postponing the alternative. This is how opportunity cost becomes a practical question rather than a vocabulary definition."
+        "A county adopts a budget to fund its activities. Congress can consider a CBO estimate of the effects of a proposed federal law. Fiscal policy involves government taxing and spending choices. By contrast, the Federal Reserve’s December 2022 target-rate decision illustrates monetary policy. Each record documents a different actor, decision, and expected effect."
       ],
       "activity": "Taxes, Budgets, and Public Priorities · Civic Evidence and Decision Lab",
       "task": "Compare two fictional county capital projects using a clearly labeled sample budget, then identify the real budget documents needed before making an authentic local recommendation.",
@@ -3806,6 +4426,30 @@
       "investigationKind": "gallery",
       "references": [
         {
+          "title": "Adopted Fiscal 2025 budget message",
+          "creator": "Charles County Government",
+          "date": "Fiscal year 2025",
+          "url": "https://www.charlescountymd.gov/home/showpublisheddocument/26479/638756500648670000",
+          "summary": "The county describes its adopted fiscal 2025 spending plan and selected priorities.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Estimated Budgetary Effects of H.R. 3076, Rules Committee Print 117-32",
+          "creator": "Congressional Budget Office",
+          "date": "February 4, 2022",
+          "url": "https://www.cbo.gov/publication/57821",
+          "summary": "CBO estimated budget effects for a specified proposed version of the postal reform bill.",
+          "type": "Official budget estimate"
+        },
+        {
+          "title": "Federal Open Market Committee policy statement",
+          "creator": "Federal Reserve",
+          "date": "December 14, 2022",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+          "summary": "The committee raised the target range for the federal funds rate to 4.25–4.50 percent.",
+          "type": "Primary policy statement"
+        },
+        {
           "title": "Maryland General Assembly Bill Search",
           "creator": "State of Maryland",
           "date": "Public records",
@@ -3835,7 +4479,27 @@
         "Social Policy · Crash Course Government #49",
         "mlxLX8Fto_A",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Tell the difference between a budget decision, an estimate, and a monetary policy action.",
+        "prompt": "Compare the county budget, CBO estimate and Federal Reserve statement. Identify which actor made each record and which document would help answer a question about planned spending.",
+        "criteria": "Distinguish fiscal from monetary policy and a projection from actual spending. Name a record you would use to check the final expenditure.",
+        "sources": [
+          {
+            "title": "Adopted Fiscal 2025 budget message",
+            "url": "https://www.charlescountymd.gov/home/showpublisheddocument/26479/638756500648670000"
+          },
+          {
+            "title": "Estimated Budgetary Effects of H.R. 3076, Rules Committee Print 117-32",
+            "url": "https://www.cbo.gov/publication/57821"
+          },
+          {
+            "title": "Federal Open Market Committee policy statement",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm"
+          }
+        ]
+      },
+      "conceptQuestion": "A county has funds for only one of two projects. Which analysis best supports a defensible budget recommendation?"
     },
     "evaluating-a-public-policy-debate": {
       "title": "Evaluating a Public Policy Debate",
@@ -3847,7 +4511,7 @@
       "paragraphs": [
         "Policy disputes often mix empirical claims with competing public values. One speaker may prioritize cost, another equity or liberty, while a third emphasizes effectiveness. Students should identify each argument's claim, supporting data, assumptions and possible unintended consequences.",
         "A policy claim can be factual, predictive, legal, ethical or a mixture. Two advocates may use different baselines or different measures of success; claims cannot be tested until terms are defined. Write a comparison that separates the predicted effect, available evidence, implementation uncertainty and reasonable value disagreements. A strong evaluation separates a source's credibility from agreement with its conclusion. Comparable statistics, baseline measures and affected community perspectives help test predictions. Students should explain a limitation rather than pretending uncertain evidence can guarantee a result.",
-        "Two groups can disagree about school transportation without one being uninformed. Their estimates may use different route assumptions, safety measures or cost periods. Compare those choices fairly, then state which criteria justify a decision. Do not confuse equal consideration of legitimate concerns with equal credibility for unsupported figures."
+        "Imagine two speakers disagree about a school transportation proposal. One cites the adopted cost. The other cites national fatal-crash counts. Neither number by itself shows how the proposal would affect students on this route. Identify what each number measures, who might gain or bear costs, and what local data would help decide."
       ],
       "activity": "Evaluating a Public Policy Debate · Civic Evidence and Decision Lab",
       "task": "Compare two position statements about school transportation using a shared table of route times, cost assumptions, accessibility and safety. Flag which figures are hypothetical.",
@@ -3913,6 +4577,30 @@
       "investigationKind": "council",
       "references": [
         {
+          "title": "Fatality Analysis Reporting System, scope",
+          "creator": "National Highway Traffic Safety Administration",
+          "date": "Data program overview",
+          "url": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars",
+          "summary": "FARS records qualifying fatal traffic crashes.",
+          "type": "Official data documentation"
+        },
+        {
+          "title": "Adopted Fiscal 2025 budget message",
+          "creator": "Charles County Government",
+          "date": "Fiscal year 2025",
+          "url": "https://www.charlescountymd.gov/home/showpublisheddocument/26479/638756500648670000",
+          "summary": "The county describes its adopted fiscal 2025 spending plan and selected priorities.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Estimated Budgetary Effects of H.R. 3076, Rules Committee Print 117-32",
+          "creator": "Congressional Budget Office",
+          "date": "February 4, 2022",
+          "url": "https://www.cbo.gov/publication/57821",
+          "summary": "CBO estimated budget effects for a specified proposed version of the postal reform bill.",
+          "type": "Official budget estimate"
+        },
+        {
           "title": "Maryland General Assembly Bill Search",
           "creator": "State of Maryland",
           "date": "Public records",
@@ -3942,7 +4630,27 @@
         "Government Regulation · Crash Course Government #47",
         "sDqGzMdhL1M",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Evaluate a policy claim by separating measured evidence, assumptions, and tradeoffs.",
+        "prompt": "Compare a cost claim with a safety claim about the hypothetical route. Identify one well-matched source and one missing measure for each.",
+        "criteria": "Name the cost and safety measures, explain the scope of the data, and identify a group whose experience should be investigated.",
+        "sources": [
+          {
+            "title": "Fatality Analysis Reporting System, scope",
+            "url": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars"
+          },
+          {
+            "title": "Adopted Fiscal 2025 budget message",
+            "url": "https://www.charlescountymd.gov/home/showpublisheddocument/26479/638756500648670000"
+          },
+          {
+            "title": "Estimated Budgetary Effects of H.R. 3076, Rules Committee Print 117-32",
+            "url": "https://www.cbo.gov/publication/57821"
+          }
+        ]
+      },
+      "conceptQuestion": "Two groups disagree about a school transportation proposal. Which response is strongest?"
     },
     "designing-a-community-civic-action-project": {
       "title": "Designing a Community Civic Action Project",
@@ -3954,7 +4662,7 @@
       "paragraphs": [
         "A civic action project begins with a manageable public issue, an inquiry question and ethical evidence gathering. Students identify the decision-maker, affected groups, existing rules and credible baseline data. Possible actions include preparing nonpartisan testimony, a service proposal, a public-information guide or a research presentation.",
         "A civic project should identify a specific issue, an authorized decision-maker and a feasible method of participation. Planning includes informed consent when gathering community testimony, accessibility, documented sources and evaluation. Produce a one-page proposal with stakeholder map, timeline, evidence standard, budget assumptions and a public accountability measure. The project should have a goal that can be measured after action, such as improved accessibility or participation. Students should describe what they personally contributed and evaluate potential harms and tradeoffs. Civic education assesses investigation and communication, not agreement with a party or candidate.",
-        "A student civic project should end with more than a poster. For a proposal to add shade near bus stops, the group can record conditions, identify the responsible agency, estimate costs and request a public response. Its success measure should be specific enough for another class to evaluate later."
+        "A request for shade at a bus stop starts with who controls the stop and sidewalk. Review the authority’s budget and public input process. Record baseline conditions such as time of day, existing shade, accessibility or the number of people waiting. Compare locations or design options before asking for a specific, measurable change."
       ],
       "activity": "Designing a Community Civic Action Project · Civic Evidence and Decision Lab",
       "task": "Draft a one-page project for shade at local bus stops: name sites, identify the transit authority, gather heat/accessibility observations, estimate costs and select a follow-up metric.",
@@ -4020,6 +4728,30 @@
       "investigationKind": "flow",
       "references": [
         {
+          "title": "Council testimony registration",
+          "creator": "Portland City Council Clerk",
+          "date": "Council procedure guide",
+          "url": "https://www.portland.gov/council-clerk/testimony-registration",
+          "summary": "Portland provides procedures for oral and written input on eligible council matters.",
+          "type": "Official institutional explanation"
+        },
+        {
+          "title": "Adopted Fiscal 2025 budget message",
+          "creator": "Charles County Government",
+          "date": "Fiscal year 2025",
+          "url": "https://www.charlescountymd.gov/home/showpublisheddocument/26479/638756500648670000",
+          "summary": "The county describes its adopted fiscal 2025 spending plan and selected priorities.",
+          "type": "Primary government record"
+        },
+        {
+          "title": "Fatality Analysis Reporting System, scope",
+          "creator": "National Highway Traffic Safety Administration",
+          "date": "Data program overview",
+          "url": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars",
+          "summary": "FARS records qualifying fatal traffic crashes.",
+          "type": "Official data documentation"
+        },
+        {
           "title": "Maryland General Assembly Bill Search",
           "creator": "State of Maryland",
           "date": "Public records",
@@ -4049,7 +4781,27 @@
         "Social Policy · Crash Course Government #49",
         "mlxLX8Fto_A",
         0
-      ]
+      ],
+      "civicEvidence": {
+        "objective": "Design a civic proposal that identifies an authorized decision-maker, costs, and a way to measure results.",
+        "prompt": "Propose a small action to improve a transit stop. Identify who could approve it, an alternative, a baseline measure, and how you would compare outcomes afterward.",
+        "criteria": "Use an official authority or budget source, identify who is affected, and include a measure that can be checked before and after action.",
+        "sources": [
+          {
+            "title": "Council testimony registration",
+            "url": "https://www.portland.gov/council-clerk/testimony-registration"
+          },
+          {
+            "title": "Adopted Fiscal 2025 budget message",
+            "url": "https://www.charlescountymd.gov/home/showpublisheddocument/26479/638756500648670000"
+          },
+          {
+            "title": "Fatality Analysis Reporting System, scope",
+            "url": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars"
+          }
+        ]
+      },
+      "conceptQuestion": "A student group proposes adding shade at bus stops. What makes the project assessable?"
     }
   }
 }
