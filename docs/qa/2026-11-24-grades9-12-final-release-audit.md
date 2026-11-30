@@ -19,59 +19,9 @@ The word "final" means this is the final consolidated audit after the Grade 12 e
 - In public desktop Chromium, Grade 9 Unit 9.9 and Grade 10 Unit 10.7 rendered their forms and reported incomplete submissions with a pending total. The Grade 11 picker moved from 11.10 to 11.11 and updated the address. These checks used the current deployment.
 - Added a Playwright check for the review branch covering assessment scoring and reset across 36 units at desktop and mobile widths, plus saved responses, unit isolation and desktop clipboard for Grades 11–12. All 36 unit assessments passed at both viewport settings in [GitHub Actions run 45517830828](https://github.com/wdwedu/examine-the-past-home/actions/runs/45517830828) on the review build. It does not cover iOS Safari, screen readers, or lesson reading accessibility.
 
-### Maryland alignment follow-up · November 24, 2026
+### Grade 11 early editorial work · November 25
 
-Grade 11 Units 11.8–11.10 (World War I through the Cold War) now connect 12 lessons to 11 specific objectives in the Maryland Modern World History Framework. The Standards and Objectives panels name what students are expected to learn. Closure asks them to demonstrate it. The three unit assessments add a written argument and guidance for teachers on what to look for. The [standards crosswalk](2026-11-24-grades9-12-maryland-standards-crosswalk-queue.md) identifies the cases assessed and the ones still needed.
-
-The [browser check](https://github.com/wdwedu/examine-the-past-home/actions/runs/45519906121) passed at desktop and phone widths on the review build. It verified that the 12 lesson pages display the Maryland objectives and exit tickets and that the three unit assessments display the new writing prompts, source links and teacher guidance. The 36 assessment behavior checks also passed.
-
-This update does not close the Maryland release gate. The 28 other Grade 11 lessons and the remaining Grades 9, 10 and 12 objectives still need lesson-level review. That includes district or local elective expectations where appropriate.
-
-### Maryland alignment follow-up · November 25, 2026
-
-Units 11.5–11.7 and 11.11 add 15 Grade 11 lesson maps, each with a Maryland objective and a matching student task. Four unit assessments add focused written arguments. The running total is 27 of 40 Grade 11 lessons and seven of 11 Grade 11 unit assessments. The [standards crosswalk](2026-11-24-grades9-12-maryland-standards-crosswalk-queue.md#progress-and-remaining-work--november-25-2026) lists the 13 remaining Grade 11 lessons by unit, exact work by grade, and the course-level coverage gaps to check after lesson mapping.
-
-The [desktop and phone-width browser checks](https://github.com/wdwedu/examine-the-past-home/actions/runs/45613777281) passed for all 36 unit assessments and the objectives and closing tasks in all 27 mapped Grade 11 lessons. The written arguments and teacher guidance were also checked in all seven mapped units.
-
-The source ledger currently has 123 open claims, five partly verified claims, and eight supported claims. This mapping batch supplements the lesson readings. Full source verification remains open.
-
-### Grade 11 lesson mapping completed · November 25, 2026
-
-The final Grade 11 batch covers 13 lessons in Units 11.1–11.4, with four topic-specific unit writing tasks and teacher guidance. Across Grade 11, 36 lessons use specific Maryland history objectives and four use Standard 6.0 inquiry skills. All 40 have closing tasks and success criteria. The [tracker](2026-11-24-grades9-12-maryland-standards-crosswalk-queue.md#progress-and-remaining-work--november-25-2026) identifies the outstanding course-level coverage review, including omitted content objectives and named cases.
-
-The [browser checks](https://github.com/wdwedu/examine-the-past-home/actions/runs/45619611080) passed for all 36 unit assessments and the objectives and closing tasks on all 40 Grade 11 lesson pages at desktop and phone widths. They also checked the writing tasks and teacher guidance for all 11 Grade 11 units. The course coverage inventory links 30 of the 83 state content objectives to a designated task and identifies 53 for follow-up. Some linked objectives still require additional named cases.
-
-### Grade 11 coverage expansion · November 25, 2026
-
-Eight case studies expand the course on six lesson pages. Seven previously unlinked objectives now have a student task and review criteria. A five-power Atlantic comparison adds depth to MWH.1.2.a. The tracker now shows 37 of 83 numbered objectives with a designated task, including all nine in Section 1. Course-level coverage for all named regions and cases remains open.
-
-The source ledger adds two supported claims and one partly verified claim. It now records 120 open claims, six partly verified claims, and ten supported claims.
-
-The [browser checks](https://github.com/wdwedu/examine-the-past-home/actions/runs/45708010891) passed at desktop and phone widths. They covered the 40 Grade 11 lesson pages, all 36 high-school unit assessments, and navigation, reading content, source links, and editable response fields for all eight new case studies. The link checks confirmed the destinations listed on the pages. They do not establish external source availability on school networks or assistive-technology conformance.
-
-### Grade 11 industrialization, imperialism, and nationalism · November 25, 2026
-
-Twelve new case studies give the previously unlinked Section 2 objectives a designated student task. Grade 11 now links 49 of 83 content objectives to a task, including all 34 numbered objectives in Sections 1 and 2. The [Maryland tracker](2026-11-24-grades9-12-maryland-standards-crosswalk-queue.md#grade-11-course-coverage-by-maryland-objective) lists 21 objectives still open in Section 3 and 13 in Section 4. A designated task can cover only part of an objective.
-
-The source ledger now records 118 open claims, six partly verified claims, and 12 supported claims.
-
-The [browser run](https://github.com/wdwedu/examine-the-past-home/actions/runs/45728795760) passed at desktop and phone widths for all 40 Grade 11 lessons, all 20 case studies, and all 36 high-school unit assessments. For the case studies, it checked in-page navigation, visible reading and prompt text, the displayed source destinations, and editable response fields.
-
-### Grade 11 world wars, independence, and the Cold War · November 25
-
-The draft adds 21 Grade 11 Guided Practice case studies across 11 lessons. All 32 Maryland Section 3 objectives now have a designated student task, bringing the course total to 70 of 83. A designated task can cover only part of the objective. The [Maryland tracker](2026-11-24-grades9-12-maryland-standards-crosswalk-queue.md#grade-11-course-coverage-by-maryland-objective) lists all 13 unlinked Section 4 objectives and records the location of each new case study.
-
-The [browser run](https://github.com/wdwedu/examine-the-past-home/actions/runs/45732611621) passed for 40 Grade 11 lessons, 41 case studies, and 36 unit assessments at desktop and phone widths in Chromium. Case-study checks covered navigation, displayed readings and prompts, source destinations, and editable response fields.
-
-Three Grade 11 claims gained supporting passages in the source ledger. The ledger now records 115 open claims, six partly verified claims, and 15 supported claims.
-
-### Grade 11 globalization and human rights · November 25
-
-This build adds 13 case studies to six Grade 11 lessons. All 17 Maryland Section 4 objectives have a designated student task, and the course links all 83 numbered content objectives to tasks. The [Maryland tracker](2026-11-24-grades9-12-maryland-standards-crosswalk-queue.md#grade-11-course-coverage-by-maryland-objective) lists where students respond and identifies named cases and skills that require a fuller review.
-
-The source ledger adds supporting passages for the United Nations and the Universal Declaration of Human Rights. It now records 115 open claims, four partly verified claims, and 17 supported claims.
-
-The [desktop and phone-width Chromium run](https://github.com/wdwedu/examine-the-past-home/actions/runs/45738369604) passed for all 40 Grade 11 lesson pages, 54 case studies, and 36 high-school unit assessments. It checked in-page navigation, displayed readings and source destinations, and editable response fields. Safari, assistive technology, and public deployment acceptance remain open.
+Earlier builds completed all 40 lesson objectives and exit tickets, added 54 case studies and introduced unit-specific arguments in all 11 assessments. These readings and tasks are the basis of the November 30 source review.
 
 ### Grade 9 Reconstruction review, Gilded Age, and Progressivism · November 26
 
@@ -131,6 +81,10 @@ Unit 10.3 connects three existing lessons and their exit tickets to legislative 
 
 The course now presents its own learning goals, evidence tasks, and teacher notes. All 31 lessons have an objective, a source-linked exit ticket, and success criteria. The six assessments in Units 10.4–10.9 use primary and institutional records tied to their civic tasks. The approved lesson sequence and the 27-point scoring model remain in place. The ledger documents one checked claim per Grade 10 lesson. Across Grades 9–12 it records 48 open, four partly verified, and 84 supported claims. Public deployment and classroom implementation are separate review steps.
 
+### Grade 11 Modern World History · November 30
+
+All 40 lessons now identify a specific source and passage or object, with questions about perspective, corroboration, and the limits of the evidence. The longer reading in each lesson uses shorter paragraphs. The 54 case studies and 11 unit writing tasks remain in the course. All 11 assessments now include a linked evidence packet. The Grade 11 ledger records at least one supported claim per lesson. Across the four grades there are 20 open claims and 114 supported claims. Public deployment, assistive-technology testing, and review of student writing are release checks.
+
 The scorecard and gates below record the original audit baseline.
 
 ## Executive scorecard
@@ -187,7 +141,6 @@ Tracking document: `docs/qa/2026-11-24-grades9-12-maryland-standards-crosswalk-q
 
 Relevant official sources:
 - Maryland Social Studies standards page: `https://msde.maryland.gov/academics-0/curriculum-academic-standards/social-studies`.
-- Maryland Curriculum & Academic Standards includes the **2025 social studies frameworks**, including high-school Modern World History.
 - Maryland grades 9–12 disciplinary literacy: `https://marylandpublicschools.org/programs/documents/ela/disciplinaryliteracystandards/grades9-12disciplinaryliteracyframeworkreadinghistorysocialstudies.pdf`.
 - Common Core RH.11–12 / WHST.11–12 define independent source reading, evaluation of conflicting claims and evidence-based writing.
 

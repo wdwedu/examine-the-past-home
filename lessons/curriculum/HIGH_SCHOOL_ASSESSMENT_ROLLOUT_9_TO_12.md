@@ -72,7 +72,7 @@ High-school assessments are not required to keep the middle-school 27-point allo
 2. Verify Grade 9.1 in a real browser at actual deployed URL; confirm authored sources and correct answer keys; pilot with student/teacher feedback.
 3. Develop Grade 9.2–9.11 using substantive existing Grade 9 lessons. Give every item a source register, grade-level readability/rhetorical-complexity review, answer rationale and state-objective mapping. Do not simply paste old lesson knowledge checks unchanged.
 4. For Grade 10 (9 units / 31 lessons), write full source-supported lessons before summative tests; evaluate legal and civic reasoning with primary records and course-written objectives.
-5. For Grade 11 (11 units / 40 lessons), develop and verify substantive modern-world lessons before writing document-based assessments; crosswalk to the 2025 Modern World History Framework; diversify regions and perspectives.
+5. For Grade 11 (11 units / 40 lessons), develop and verify substantive modern-world lessons before writing document-based assessments; use course-written learning goals and compare original sources and historical perspectives across regions.
 6. For Grade 12 (5 units / 20 lessons), develop research/historiography/economics/government/geography elective tasks, student portfolios and teacher-reviewed authentic products; avoid a single uniform multiple-choice final.
 7. For every unit: confirm that all lessons exist and teach the assessed skills, factual details are independently supported, source creators/dates/licenses are known, scoring max/min and partial/missing handling work, rubric placement is preserved, and deployed desktop/mobile tests pass.
 
@@ -89,7 +89,6 @@ High-school assessments are not required to keep the middle-school 27-point allo
 - 2025 High School U.S. History Framework (bridge and Unit 1): https://msde.maryland.gov/media/17926
 - 2025 Grades 6–7 Framework: https://msde.maryland.gov/media/17925
 - 2025 Middle School U.S. History Framework: https://msde.maryland.gov/media/17918
-- Maryland Social Studies Standards Index (Modern World History link): https://msde.maryland.gov/academics-0/curriculum-academic-standards/social-studies
 
 
 ## Pilot expansion addendum — 2026-11-18

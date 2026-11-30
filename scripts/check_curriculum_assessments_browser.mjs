@@ -213,37 +213,37 @@ async function checkGrade10LessonEvidence(page, unit) {
 }
 
 const worldHistoryResponse = await fetch(new URL("assets/grade11-grade5-matched-data.json", root));
-assert.ok(worldHistoryResponse.ok, "Could not load Grade 11 lesson alignment");
+assert.ok(worldHistoryResponse.ok, "Could not load Grade 11 lesson evidence");
 const worldHistory = await worldHistoryResponse.json();
-assert.deepEqual(Object.keys(worldHistory.marylandUnitArguments).sort((a, b) => Number(a.split(".")[1]) - Number(b.split(".")[1])),
+assert.deepEqual(Object.keys(worldHistory.unitArguments).sort((a, b) => Number(a.split(".")[1]) - Number(b.split(".")[1])),
   Array.from({ length: 11 }, (_, index) => `11.${index + 1}`));
 
-async function checkMarylandLessons(page) {
-  const lessons = Object.entries(worldHistory.lessons).filter(([, lesson]) => lesson.marylandAlignment);
+async function checkWorldHistoryLessons(page) {
+  const lessons = Object.entries(worldHistory.lessons);
   assert.equal(lessons.length, 40);
-  assert.equal(lessons.filter(([, lesson]) => lesson.marylandAlignment.inquiry).length, 4);
   const cases = lessons.flatMap(([, lesson]) => lesson.caseStudies ?? []);
   assert.equal(cases.length, 54);
-  const coveredContent = new Set([
-    ...lessons.filter(([, lesson]) => !lesson.marylandAlignment.inquiry).map(([, lesson]) => lesson.marylandAlignment.code),
-    ...cases.map(study => study.code),
-  ]);
-  assert.equal(coveredContent.size, 83);
-  assert.equal([...coveredContent].filter(code => code.startsWith("MWH.2.")).length, 25);
-  assert.equal([...coveredContent].filter(code => code.startsWith("MWH.3.")).length, 32);
-  assert.equal([...coveredContent].filter(code => code.startsWith("MWH.4.")).length, 17);
+  assert.doesNotMatch(JSON.stringify(worldHistory), /msde\.maryland|marylandpublicschools|MWH\.\d|marylandAlignment|marylandUnitArguments/i);
   for (const [slug, lesson] of lessons) {
     const url = new URL(`lessons/curriculum/${courses[11]}/${slug}/`, root);
     assert.ok((await page.goto(url.href, { waitUntil: "domcontentloaded" }))?.ok(), slug);
-    const { code, page: frameworkPage, objective, evidence, criteria, inquiry } = lesson.marylandAlignment;
+    const { objective, evidence, criteria } = lesson.historicalInquiry;
     const standards = page.locator("#plan details").filter({ has: page.getByText("Standards", { exact: true }) });
     await standards.locator("summary").click();
-    const standardsText = await standards.innerText();
-    assert.ok(standardsText.includes(code), slug + " Maryland code");
-    assert.equal(standardsText.includes("Maryland inquiry skills"), Boolean(inquiry), slug + " alignment type");
-    assert.ok((await standards.innerText()).includes(objective), slug + " objective");
-    assert.equal(await standards.getByRole("link", { name: /Maryland Modern World History/ }).getAttribute("href"),
-      `https://msde.maryland.gov/media/17929#page=${frameworkPage}`, slug + " framework page");
+    assert.equal(await page.locator('main a[href*="msde.maryland"], main a[href*="marylandpublicschools.org"]').count(), 0);
+    const guided = page.locator("#discover");
+    await guided.locator('[data-part="1"]').click();
+    const reading = guided.locator('[data-reading="1"]');
+    assert.ok(await reading.isVisible(), slug + " middle reading");
+    const readingParts = await reading.locator("p").allTextContents();
+    assert.deepEqual(readingParts.slice(0, -1), lesson.paragraphs[1].split("\n\n"), slug + " paragraph breaks");
+    const guide = page.locator("#history-source-focus");
+    assert.ok(await guide.getByRole("heading", { name: "Read the evidence" }).isVisible(), slug);
+    const focus = lesson.sourceFocus;
+    assert.equal(await guide.getByRole("link").getAttribute("href"), focus.url, slug);
+    for (const text of [focus.provenance, focus.locator, focus.claim, focus.task]) {
+      assert.ok((await guide.innerText()).includes(text), slug + " source guidance");
+    }
     const objectives = page.locator("#plan details").filter({ has: page.getByText("Objectives", { exact: true }) });
     await objectives.locator("summary").click();
     assert.ok((await objectives.innerText()).includes(objective), slug + " lesson objective");
@@ -251,9 +251,11 @@ async function checkMarylandLessons(page) {
     const closureText = await closure.innerText();
     assert.ok(closureText.includes(evidence), slug + " exit ticket");
     assert.ok(closureText.includes(criteria), slug + " success criteria");
-    assert.ok(await closure.getByLabel("My evidence-based reflection").isEditable(), slug + " response field");
+    const response = closure.getByLabel("My evidence-based reflection");
+    assert.ok(await response.isEditable(), slug + " response field");
+    assert.equal(await response.getAttribute("aria-describedby"), "history-exit-task history-exit-criteria");
     for (const study of lesson.caseStudies ?? []) {
-      const id = "history-case-" + study.code.toLowerCase().replaceAll(".", "-");
+      const id = "history-case-" + study.id;
       const jump = standards.getByRole("link", { name: study.title });
       assert.equal(await jump.getAttribute("href"), "#" + id);
       await jump.click();
@@ -272,7 +274,7 @@ async function checkMarylandLessons(page) {
     }
 
   }
-  console.log(`PASS Maryland objectives and exit tickets in all 40 Grade 11 lessons and ${cases.length} case studies`);
+  console.log(`PASS source guides, objectives and exit tickets in all 40 Grade 11 lessons and ${cases.length} case studies`);
 }
 
 const answer = (page, index, value) => page.locator(`input[name="q${index}"][value="${value}"]`);
@@ -386,8 +388,21 @@ async function checkUpper(page, grade, unit, items, expectedUnits, mobile) {
   assert.deepEqual(await picker.locator("option").evaluateAll(options => options.map(option => option.value)), expectedUnits);
   assert.equal(await page.locator("#ua-form fieldset").count(), items.length);
 
-  const alignment = grade === 11 ? worldHistory.marylandUnitArguments[unit] : undefined;
+  const alignment = grade === 11 ? worldHistory.unitArguments[unit] : undefined;
   if (alignment) {
+    const packet = page.locator("#ua-packet");
+    assert.ok(await packet.getByText(alignment.sourceGuide, { exact: true }).isVisible());
+    const sources = packet.getByRole("link");
+    assert.deepEqual(await sources.evaluateAll(links => links.map(link => link.getAttribute("href"))),
+      alignment.packet.map(source => source.url));
+    const entries = packet.getByRole("listitem");
+    assert.equal(await entries.count(), alignment.packet.length);
+    for (const [index, source] of alignment.packet.entries()) {
+      const entry = entries.nth(index);
+      assert.ok(await entry.getByRole("link", { name: source.title, exact: true }).isVisible());
+      assert.ok((await entry.innerText()).includes(source.locator));
+      assert.ok((await entry.innerText()).includes(source.provenance));
+    }
     assert.equal(await page.locator("#ua-writing-prompt").innerText(), alignment.prompt);
     assert.equal(await page.getByLabel("Final written response").getAttribute("aria-describedby"), "ua-writing-prompt");
     for (const slug of alignment.lessons) {
@@ -478,7 +493,7 @@ try {
             assert.deepEqual(errors, [], "Grade 10 lesson browser errors");
           }
           if (grade === 11) {
-            await checkMarylandLessons(page);
+            await checkWorldHistoryLessons(page);
             assert.deepEqual(errors, [], "Grade 11 lesson browser errors");
           }
         } finally {
