@@ -5972,7 +5972,7 @@
       "grade": null,
       "title": "Black History",
       "subtitle": "Africa, African America, and Historical Legacy",
-      "description": "Two one-semester courses and the 141-figure Heroes lesson library.",
+      "description": "A full-year sequence of two semester courses, plus illustrated Black History Heroes lessons.",
       "essentialQuestion": "How can historical inquiry help us evaluate evidence, context, change, and diverse perspectives?",
       "section": "EXTENDED",
       "image": "assets/halls/hall-chapter-10-black-women-leaders.webp",
@@ -5985,14 +5985,14 @@
       "units": [],
       "pathways": [
         {
-          "id": "african-history",
-          "title": "African History",
-          "subtitle": "One-semester introductory course"
-        },
-        {
           "id": "african-american-history",
           "title": "African American History",
-          "subtitle": "One-semester introductory course"
+          "subtitle": "Semester 1 · African American History"
+        },
+        {
+          "id": "african-history",
+          "title": "African History",
+          "subtitle": "Semester 2 · African History"
         },
         {
           "id": "black-history-heroes",
@@ -7215,8 +7215,8 @@
     {
       "id": "african-history",
       "title": "African History",
-      "subtitle": "One-semester introductory course",
-      "description": "A semester-long Examine the Past inquiry pathway within Black History.",
+      "subtitle": "Semester 2 of the Black History sequence",
+      "description": "Four units with a suggested 18-week schedule, including time for a longer inquiry.",
       "grade": null,
       "section": "BLACK HISTORY PATHWAY",
       "essentialQuestion": "How can evidence reveal historical change, continuity and the diversity of Black historical experiences?",
@@ -7242,17 +7242,17 @@
               "id": "african-history-AF1-1",
               "title": "The Kingdom of Kush and the Nile Valley",
               "slug": "the-kingdom-of-kush-and-the-nile-valley",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af1",
               "unitNumber": "AF1",
-              "overview": "Planned inquiry into The Kingdom of Kush and the Nile Valley within Ancient African Civilizations.",
+              "overview": "Investigate how the Nile shaped Kush using a location guide, a Kushite burial object, and archaeological evidence from Meroe.",
               "objectives": [
-                "Identify a historically supportable claim about The Kingdom of Kush and the Nile Valley.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Explain one way the Nile supported settlement or travel in Kush.",
+                "Compare what a royal object and a city site can reveal.",
+                "Support a claim with two source details and identify a limitation."
               ],
-              "inquiryQuestion": "How can sources help us investigate the kingdom of kush and the nile valley?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
+              "inquiryQuestion": "How did the Nile help shape Kush, and what evidence shows that Kush had political and cultural centers of its own?",
+              "assessmentPlan": "Three-question self-check and an individual evidence-based exit ticket.",
               "sourceReferences": [],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/the-kingdom-of-kush-and-the-nile-valley/"
@@ -7618,8 +7618,8 @@
     {
       "id": "african-american-history",
       "title": "African American History",
-      "subtitle": "One-semester introductory course",
-      "description": "A semester-long Examine the Past inquiry pathway within Black History.",
+      "subtitle": "Semester 1 of the Black History sequence",
+      "description": "Four units with a suggested 18-week schedule, including time for a longer inquiry.",
       "grade": null,
       "section": "BLACK HISTORY PATHWAY",
       "essentialQuestion": "How can evidence reveal historical change, continuity and the diversity of Black historical experiences?",
