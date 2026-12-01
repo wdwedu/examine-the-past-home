@@ -188,7 +188,8 @@
           "Regional economies developed differently under geography and labor systems",
           "Indigenous communities made political choices rather than merely reacting"
         ]
-      }
+      },
+      "exitPrompt": "Compare the charter's claim with evidence of Indigenous territorial authority. Explain how each source's purpose shapes what it shows and which claim to control remains contested."
     },
     "colonial-society-and-political-institutions": {
       "title": "Colonial Society and Political Institutions",
@@ -262,7 +263,8 @@
           "Voting rules differed across colonies and time",
           "Enslaved and Indigenous people were excluded from most colonial legislative power"
         ]
-      }
+      },
+      "exitPrompt": "Use the assembly model and a historical reading to distinguish residents from voters and representatives. Explain a limit of the model when judging political participation."
     },
     "slavery-and-the-atlantic-economy": {
       "title": "Slavery and the Atlantic Economy",
@@ -336,7 +338,8 @@
           "Plantation profits relied on coercion and unequal distribution",
           "Enslaved people preserved communities and resisted domination"
         ]
-      }
+      },
+      "exitPrompt": "Explain what a ledger can show about the Atlantic economy. Identify an experience it hides and explain how testimony could qualify your conclusion."
     },
     "the-road-to-revolution": {
       "title": "The Road to Revolution",
@@ -410,7 +413,8 @@
           "Protests used political and economic tactics",
           "Many colonists remained Loyalists or undecided"
         ]
-      }
+      },
+      "exitPrompt": "Connect two events on the imperial crisis timeline. Explain how policy and response changed the conflict, and note one viewpoint the timeline leaves out."
     },
     "the-declaration-of-independence": {
       "title": "The Declaration of Independence",
@@ -484,7 +488,8 @@
           "Its grievances justified separation from Britain",
           "Its ideals did not immediately end slavery or guarantee universal rights"
         ]
-      }
+      },
+      "exitPrompt": "Identify one principle and one grievance in the Declaration. Use its text to explain the link, then test its reach against a specific exclusion discussed in the lesson."
     },
     "revolutionary-war-turning-points": {
       "title": "Revolutionary War Turning Points",
@@ -558,7 +563,8 @@
           "France formally allied with the United States in 1778",
           "The peace settlement followed Yorktown rather than preceding it"
         ]
-      }
+      },
+      "exitPrompt": "Rank two Revolutionary War developments by a stated criterion. Support your ranking with evidence and explain why a different criterion might reverse it."
     },
     "unfinished-promises-of-the-revolution": {
       "title": "Unfinished Promises of the Revolution",
@@ -632,7 +638,8 @@
           "Some northern states adopted gradual emancipation",
           "Indigenous sovereignty remained contested after independence"
         ]
-      }
+      },
+      "exitPrompt": "Test a claim about revolutionary liberty with evidence about two groups. Explain one change, one continuity, and why a single verdict would hide the difference."
     },
     "the-articles-of-confederation": {
       "title": "The Articles of Confederation",
@@ -706,7 +713,8 @@
           "Congress lacked independent federal taxing power",
           "The Northwest Ordinance was enacted under the Confederation"
         ]
-      }
+      },
+      "exitPrompt": "Use your finance simulation and a detail from the Articles to explain one national constraint. Weigh that problem against one benefit of state autonomy."
     },
     "the-constitutional-convention": {
       "title": "The Constitutional Convention",
@@ -780,7 +788,8 @@
           "The House and Senate used different representation rules",
           "Compromises protected slaveholding power"
         ]
-      }
+      },
+      "exitPrompt": "Compare the representation proposals and explain how the settlement treated enslaved people. Use a detail from the lesson to distinguish representation from political rights."
     },
     "federalists-and-anti-federalists": {
       "title": "Federalists and Anti-Federalists",
@@ -854,7 +863,8 @@
           "Anti-Federalists worried about centralized power",
           "The Bill of Rights was ratified after the Constitution"
         ]
-      }
+      },
+      "exitPrompt": "Compare one Federalist argument with one Anti-Federalist concern. Cite or paraphrase each fairly and explain a question the promised amendments left open."
     },
     "rights-representation-and-federalism": {
       "title": "Rights, Representation, and Federalism",
@@ -928,7 +938,8 @@
           "Separation of powers concerns branches of government",
           "The Bill of Rights was ratified in 1791"
         ]
-      }
+      },
+      "exitPrompt": "Choose one federal-state dispute. Use a constitutional provision or lesson example to explain the likely division of power and identify a fact that could change the conclusion."
     },
     "washington-s-presidency": {
       "title": "Washington's Presidency",
@@ -1002,7 +1013,8 @@
           "The neutrality proclamation was issued in 1793",
           "The Whiskey Rebellion occurred during his administration"
         ]
-      }
+      },
+      "exitPrompt": "Classify one action by Washington using the precedent categories. Cite a detail that supports your classification and explain how you would tell a custom from a legal requirement."
     },
     "jefferson-and-the-louisiana-purchase": {
       "title": "Jefferson and the Louisiana Purchase",
@@ -1076,7 +1088,8 @@
           "The Lewis and Clark expedition began in 1804",
           "Indigenous nations already inhabited the purchased territory"
         ]
-      }
+      },
+      "exitPrompt": "Compare an 1803 territorial claim with Indigenous homeland evidence. Explain what the purchase transferred between governments and what it could not establish about Indigenous sovereignty."
     },
     "the-war-of-1812": {
       "title": "The War of 1812",
@@ -1155,7 +1168,8 @@
         "Crash Course US History #11 — War of 1812",
         "qMXqg2PKJZU",
         0
-      ]
+      ],
+      "exitPrompt": "Use two events to explain how the War of 1812 affected different political aims. Support your comparison with a detail that would be missing from a U.S.-only account."
     },
     "the-development-of-american-political-parties": {
       "title": "The Development of American Political Parties",
@@ -1229,7 +1243,8 @@
           "Federalists and Democratic-Republicans were early party coalitions",
           "The election of 1800 shifted power"
         ]
-      }
+      },
+      "exitPrompt": "Compare one claim from each sample editorial. Identify a persuasive choice, then use a factual source to explain what each editor omitted or emphasized."
     },
     "manifest-destiny-and-territorial-expansion": {
       "title": "Manifest Destiny and Territorial Expansion",
@@ -1303,7 +1318,8 @@
           "The U.S.–Mexican War occurred from 1846 to 1848",
           "Territorial expansion intensified slavery debates"
         ]
-      }
+      },
+      "exitPrompt": "Use the map and two perspectives to evaluate a claim made in support of expansion. Explain one consequence the map cannot show by itself."
     },
     "indian-removal-and-indigenous-resistance": {
       "title": "Indian Removal and Indigenous Resistance",
@@ -1382,6 +1398,19 @@
         "Crash Course US History #14 — Age of Jackson",
         "beN4qE-e5O8",
         0
+      ],
+      "exitPrompt": "Compare a Native petition or position with a legal or federal action. Identify a contradiction over authority and explain how a Native nation resisted removal.",
+      "evidenceLinks": [
+        [
+          "Library of Congress — Cherokee representatives’ protest, 1836",
+          "https://www.loc.gov/item/2024788796/",
+          "Use the opening of the memorial to identify which treaty was disputed and what the representatives asked Congress to do."
+        ],
+        [
+          "National Archives — Andrew Jackson’s message to Congress, 1830",
+          "https://www.archives.gov/milestone-documents/jacksons-message-to-congress-on-indian-removal",
+          "Read the first paragraph of the transcript and identify how Jackson framed removal for Congress."
+        ]
       ]
     },
     "industrialization-and-social-reform": {
@@ -1461,7 +1490,8 @@
         "Crash Course US History #12 — Market Revolution",
         "RNftCCwAol0",
         0
-      ]
+      ],
+      "exitPrompt": "Interpret a detail in the mill schedule and compare two groups' interpretations of working conditions. Explain what the schedule cannot establish without another kind of evidence."
     },
     "women-s-rights-and-antebellum-reform": {
       "title": "Women's Rights and Antebellum Reform",
@@ -1535,7 +1565,8 @@
           "Women's rights organizers made claims about voting and legal equality",
           "Reform coalitions did not represent all women equally"
         ]
-      }
+      },
+      "exitPrompt": "Compare a claim in the Declaration of Sentiments with a related claim in the Declaration of Independence. Cite both and explain how the later document repurposed the earlier argument."
     },
     "the-expansion-of-slavery": {
       "title": "The Expansion of Slavery",
@@ -1609,7 +1640,8 @@
           "The domestic slave trade separated families",
           "Economic output alone does not reveal human conditions"
         ]
-      }
+      },
+      "exitPrompt": "Compare one piece of cotton-production evidence with a source about forced movement or labor. Explain what the two kinds of evidence establish together and a limit of the production data."
     },
     "abolitionism-and-resistance": {
       "title": "Abolitionism and Resistance",
@@ -1683,7 +1715,8 @@
           "The Underground Railroad was a network, not tracks",
           "Enslaved people pursued multiple forms of resistance"
         ]
-      }
+      },
+      "exitPrompt": "Compare two forms of resistance or abolitionist action. Use testimony or other evidence to explain the different risks and identify a perspective one source cannot represent."
     },
     "the-compromise-of-1850-and-kansas-nebraska-act": {
       "title": "The Compromise of 1850 and Kansas-Nebraska Act",
@@ -1757,7 +1790,8 @@
           "Kansas–Nebraska passed in 1854",
           "Violence followed competing claims in Kansas"
         ]
-      }
+      },
+      "exitPrompt": "Trace one consequence each of two compromises over slavery. Explain how enforcement or popular sovereignty changed the conflict and why the agreements did not settle it."
     },
     "why-did-the-united-states-divide": {
       "title": "Why Did the United States Divide?",
@@ -1831,7 +1865,8 @@
           "Lincoln won the 1860 election",
           "Secession documents explicitly centered slavery"
         ]
-      }
+      },
+      "exitPrompt": "Compare motives in two dated secession-era records. State what the evidence supports and explain a limit of extending those findings to every individual."
     },
     "secession-and-the-outbreak-of-war": {
       "title": "Secession and the Outbreak of War",
@@ -1905,7 +1940,8 @@
           "Fort Sumter was attacked April 12, 1861",
           "Upper South secession followed the outbreak of fighting"
         ]
-      }
+      },
+      "exitPrompt": "Link two events between December 1860 and April 1861. Distinguish a documented motive for secession from a decision that helped turn the crisis into war."
     },
     "turning-points-of-the-civil-war": {
       "title": "Turning Points of the Civil War",
@@ -1979,7 +2015,8 @@
           "Gettysburg and Vicksburg were major 1863 events",
           "Control of the Mississippi mattered for Union strategy"
         ]
-      }
+      },
+      "exitPrompt": "Compare two Civil War turning points using a stated strategic or political criterion. Cite timeline or map evidence and explain how another criterion could change your ranking."
     },
     "emancipation-and-black-military-service": {
       "title": "Emancipation and Black Military Service",
@@ -2058,7 +2095,8 @@
         "Crash Course US History #20 — Civil War, Part I",
         "rY9zHNOjGrs",
         0
-      ]
+      ],
+      "exitPrompt": "Use the proclamation's terms and evidence of Black military service to explain two changes. Identify what the proclamation did not do in every part of the country."
     },
     "the-civil-war-through-civilian-experiences": {
       "title": "The Civil War Through Civilian Experiences",
@@ -2132,7 +2170,8 @@
           "Shortages and displacement affected households",
           "Freedpeople pursued family, education, and autonomy"
         ]
-      }
+      },
+      "exitPrompt": "Compare two civilians' experiences using named evidence. Explain how the creators' circumstances shape what the accounts can tell us."
     },
     "rebuilding-the-nation": {
       "title": "Rebuilding the Nation",
@@ -2206,7 +2245,8 @@
           "Reconstruction involved rights, labor, and political power",
           "Freedpeople formed independent institutions"
         ]
-      }
+      },
+      "exitPrompt": "Compare one Freedmen's Bureau program with one priority expressed by freedpeople. Explain a point of overlap and a limit on what the program could achieve."
     },
     "reconstruction-amendments-and-citizenship": {
       "title": "Reconstruction Amendments and Citizenship",
@@ -2280,7 +2320,8 @@
           "Fourteenth Amendment ratified in 1868",
           "Fifteenth Amendment ratified in 1870"
         ]
-      }
+      },
+      "exitPrompt": "Use the text of two Reconstruction Amendments to distinguish the rights or protections they addressed. Explain why a constitutional change did not settle how officials would enforce it."
     },
     "black-political-participation-and-resistance": {
       "title": "Black Political Participation and Resistance",
@@ -2354,7 +2395,8 @@
           "White supremacist violence attempted to suppress participation",
           "Federal enforcement measures had variable effects"
         ]
-      }
+      },
+      "exitPrompt": "Use one example of Black political participation and one example of organized opposition. Explain the limits of a conclusion supported only by an election total."
     },
     "the-end-of-reconstruction-and-its-legacy": {
       "title": "The End of Reconstruction and Its Legacy",
@@ -2428,7 +2470,8 @@
           "Black communities continued organizing after federal withdrawal",
           "The Reconstruction Amendments remained constitutional law"
         ]
-      }
+      },
+      "exitPrompt": "Use two details to explain why federal protection weakened. Identify one legal or civic legacy that continued and explain why continuity matters."
     }
   }
 }

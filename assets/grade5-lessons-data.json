@@ -47,7 +47,8 @@
       "isbns": [
         "9781609806637",
         "9781416949008"
-      ]
+      ],
+      "writingPrompt": "Explain how one motive for Atlantic exploration helps explain an early encounter or a consequence of the Columbian Exchange."
     },
     "5.3": {
       "source": [
@@ -71,7 +72,8 @@
       "isbns": [
         "9781583228692",
         "9780679843368"
-      ]
+      ],
+      "writingPrompt": "Compare two colonial regions and explain how land, labor, or laws helped create both opportunity and inequality."
     },
     "5.4": {
       "source": [
@@ -95,7 +97,8 @@
       "isbns": [
         "9780823945115",
         "9780688134501"
-      ]
+      ],
+      "writingPrompt": "Explain how imperial competition and the French and Indian War helped lead to a dispute over British taxation or authority."
     },
     "5.5": {
       "source": [
@@ -119,7 +122,8 @@
       "isbns": [
         "9781408826478",
         "9781465446077"
-      ]
+      ],
+      "writingPrompt": "Explain one way independence advanced a revolutionary promise and one reason a specific group did not share equally in that change."
     },
     "5.6": {
       "source": [
@@ -143,7 +147,8 @@
       "isbns": [
         "9780385235891",
         "9780688101923"
-      ]
+      ],
+      "writingPrompt": "Explain how one problem under the Articles of Confederation shaped a constitutional compromise or debate over rights."
     },
     "5.7": {
       "source": [
@@ -167,7 +172,8 @@
       "isbns": [
         "9780964380349",
         "9781426300417"
-      ]
+      ],
+      "writingPrompt": "Explain how an early decision about presidential power, federal authority, or foreign policy helped expose a disagreement between political factions."
     }
   },
   "lessons": {
@@ -202,6 +208,19 @@
         "Identify the Haudenosaunee and one Pueblo community by name and homeland.",
         "Compare how councils, kinship, agriculture or architecture shaped their communities.",
         "Explain why this comparison cannot describe every Indigenous nation."
+      ],
+      "exitPrompt": "Name the two nations or communities you compared. Cite one detail about each and explain why the comparison cannot represent every Indigenous nation.",
+      "evidenceLinks": [
+        [
+          "Smithsonian National Museum of the American Indian — Haudenosaunee Guide",
+          "https://americanindian.si.edu/nk360/resources/Haudenosaunee-Guide-for-Educators.cshtml",
+          "Use the Longhouses and Village Life section to identify a detail about a Haudenosaunee community."
+        ],
+        [
+          "National Park Service — Acoma Pueblo: Ancient City in the Sky",
+          "https://home.nps.gov/articles/000/acoma-pueblo-ancient-city-in-the-sky.htm",
+          "Use the photographs and description of the mesa to identify a detail about Acoma."
+        ]
       ]
     },
     "land-resources-and-systems-of-governance": {
@@ -218,6 +237,7 @@
       ],
       "activity": "Resource council",
       "task": "Decide how a fictional community might share a limited resource, then compare your reasoning with nation-specific evidence.",
+      "exitPrompt": "Name one decision a real Indigenous community made about a shared resource. Cite the source you used. Explain one way the decision was similar to or different from your fictional council’s decision.",
       "options": [
         "Political decisions and environmental knowledge interacted in diverse ways.",
         "No community had rules for shared resources.",
@@ -268,7 +288,8 @@
         "Sort trade, state rivalry and religious ambitions into separate motive categories.",
         "Connect one motive to a voyage or surviving royal commission.",
         "Identify which Indigenous perspectives a European charter omits."
-      ]
+      ],
+      "exitPrompt": "Pick one motive for Atlantic exploration. Cite one detail that supports it and explain how a sailor or an Indigenous community might have viewed the voyage differently."
     },
     "first-encounters-and-competing-perspectives": {
       "title": "First Encounters and Competing Perspectives",
@@ -301,7 +322,8 @@
         "Identify the audience and purpose of a European encounter narrative.",
         "List two possible omissions; do not invent a first-person Indigenous quotation.",
         "Compare with archaeological or Native-community evidence and revise the claim."
-      ]
+      ],
+      "exitPrompt": "Pick one detail that different people might emphasize about the same encounter. Explain how each person's position could shape their account. Identify the evidence you would look for."
     },
     "the-columbian-exchange-and-its-consequences": {
       "title": "The Columbian Exchange and Its Consequences",
@@ -334,7 +356,8 @@
         "Classify maize, horses, diseases and enslaved people by the direction and circumstances of movement.",
         "Build a consequence chain for one example and identify unequal impacts.",
         "Explain why the word exchange does not mean all movements were voluntary."
-      ]
+      ],
+      "exitPrompt": "Trace one change across the Atlantic. Say what moved, who experienced the change, and how a detail from the reading supports your explanation."
     },
     "life-in-the-thirteen-colonies": {
       "title": "Life in the Thirteen Colonies",
@@ -367,7 +390,8 @@
         "Compare one New England town, a Chesapeake tobacco economy and a colonial port.",
         "Identify the work of free, indentured and enslaved people without treating conditions as equivalent.",
         "Decide which two sources would best test a claim about daily life."
-      ]
+      ],
+      "exitPrompt": "Compare two colonial regions. Use a detail from each to explain how geography and labor shaped what people produced."
     },
     "colonial-economies-labor-and-enslavement": {
       "title": "Colonial Economies, Labor, and Enslavement",
@@ -400,7 +424,8 @@
         "Study what a plantation inventory records and whose humanity it obscures.",
         "Separate economic profits from coercive labor and restrictions on freedom.",
         "Write an ethical source critique without assigning monetary value to a person."
-      ]
+      ],
+      "exitPrompt": "Explain what a labor ledger can show about colonial wealth. Identify a voice the ledger leaves out and name a source that could help recover it."
     },
     "religion-identity-and-colonial-society": {
       "title": "Religion, Identity, and Colonial Society",
@@ -433,7 +458,8 @@
         "Examine who was protected by Maryland's 1649 act and who was not.",
         "Compare an official promise of toleration with a documented restriction.",
         "Explain how colonial identity and law affected different communities."
-      ]
+      ],
+      "exitPrompt": "Identify one group a colonial religious policy protected and one it excluded. Explain what a detail in the policy or reading helps you understand."
     },
     "colonial-maryland-and-the-chesapeake": {
       "title": "Colonial Maryland and the Chesapeake",
@@ -466,7 +492,8 @@
         "Locate Indigenous homelands and major Chesapeake waterways.",
         "Connect tobacco growth to Atlantic commerce, land claims and coerced labor.",
         "Compare colonial records with Piscataway perspectives to identify gaps."
-      ]
+      ],
+      "exitPrompt": "Trace one step in the Chesapeake tobacco trade. Explain whose labor made that step possible and cite a detail that links it to Atlantic trade."
     },
     "competing-empires-in-north-america": {
       "title": "Competing Empires in North America",
@@ -499,7 +526,8 @@
         "Mark British and French claims and major trading waterways on a map.",
         "Identify the independent aims of an Indigenous nation involved in diplomacy.",
         "Explain why an imperial map is not proof of direct political control."
-      ]
+      ],
+      "exitPrompt": "Contrast an imperial claim on a map with one example of an Indigenous nation's political power. Explain why a map of claims cannot settle who controlled the land."
     },
     "the-french-and-indian-war": {
       "title": "The French and Indian War",
@@ -532,7 +560,8 @@
         "Sequence conflict in the Ohio Valley, British victory and the 1763 settlement.",
         "Connect the war's costs to later imperial policy and colonial protests.",
         "Describe one way Indigenous sovereignty remained contested after the peace."
-      ]
+      ],
+      "exitPrompt": "Choose a French and Indian War turning point. Use a detail from the timeline to explain what changed and name one conflict the 1763 settlement left unresolved."
     },
     "taxes-representation-and-colonial-protest": {
       "title": "Taxes, Representation, and Colonial Protest",
@@ -565,7 +594,8 @@
         "Sort Stamp Act, Townshend duties and a colonial petition by date and purpose.",
         "Distinguish parliamentary arguments from colonial complaints about consent.",
         "Explain whose political voices were still excluded by colonial protests."
-      ]
+      ],
+      "exitPrompt": "Choose one British tax or trade measure. Use a detail from the lesson to explain one argument for it and one reason colonists resisted."
     },
     "why-did-the-colonies-declare-independence": {
       "title": "Why Did the Colonies Declare Independence?",
@@ -598,7 +628,8 @@
         "Separate policy grievances from rights claims in the 1776 Declaration.",
         "Identify its audience and why its authors published the argument.",
         "Test its equality language against the experiences of people excluded from political power."
-      ]
+      ],
+      "exitPrompt": "Connect one grievance in the Declaration of Independence to a political principle. Use a detail from the reading and identify a group whose rights were left unresolved."
     },
     "turning-points-of-the-revolutionary-war": {
       "title": "Turning Points of the Revolutionary War",
@@ -631,7 +662,8 @@
         "Place Saratoga (1777), the French alliance (1778) and Yorktown (1781) in order.",
         "Rank the events using a declared criterion: diplomacy, military effect or public morale.",
         "Defend your ranking using evidence and explain why another ranking could be reasonable."
-      ]
+      ],
+      "exitPrompt": "Choose one Revolutionary War turning point. Use the evidence to explain how it changed either military prospects or foreign support."
     },
     "patriots-loyalists-women-and-black-americans": {
       "title": "Patriots, Loyalists, Women, and Black Americans",
@@ -664,7 +696,8 @@
         "Gather documented arguments representing Patriots and Loyalists.",
         "Investigate contributions and constraints affecting women and Black Americans.",
         "Build a perspective chart without inventing testimony or reenacting enslavement."
-      ]
+      ],
+      "exitPrompt": "Compare the choices available to two people in the Revolution. Cite one detail for each and explain why their choices differed."
     },
     "did-the-revolution-deliver-liberty-for-everyone": {
       "title": "Did the Revolution Deliver Liberty for Everyone?",
@@ -697,7 +730,8 @@
         "Choose a specific right and compare who had access before and after independence.",
         "Identify both an expansion of rights and a continuing exclusion.",
         "Present a qualified conclusion supported by two historical examples."
-      ]
+      ],
+      "exitPrompt": "Compare one revolutionary promise with two documented outcomes. Explain whom the change reached and whom it left out."
     },
     "america-s-first-national-government": {
       "title": "America's First National Government",
@@ -730,7 +764,8 @@
         "Identify what the Articles of Confederation permitted Congress to do.",
         "Test a fictional funding crisis against Congress's limited power to tax.",
         "Explain both a weakness and a successful policy of the confederation era."
-      ]
+      ],
+      "exitPrompt": "Use the Confederation challenge to identify one national problem. Explain why the Articles made that problem hard to solve and give one benefit of keeping power with the states."
     },
     "debating-the-constitution": {
       "title": "Debating the Constitution",
@@ -763,7 +798,8 @@
         "Compare proposals for state representation at the 1787 convention.",
         "Examine Federalist and Anti-Federalist arguments about centralized power.",
         "Identify whose interests the compromises protected and whose voices were excluded."
-      ]
+      ],
+      "exitPrompt": "Choose one constitutional compromise. Explain how it changed representation and name a group that had no direct voice in the decision."
     },
     "the-bill-of-rights-and-individual-liberty": {
       "title": "The Bill of Rights and Individual Liberty",
@@ -796,7 +832,8 @@
         "Match a fictional restriction to a potentially relevant amendment.",
         "Distinguish the 1791 ratification from later constitutional interpretation.",
         "Explain what further facts are needed before determining a legal outcome."
-      ]
+      ],
+      "exitPrompt": "Match one rights case to an amendment. Explain which detail makes it a reasonable match and identify one fact you would still need."
     },
     "george-washington-and-the-presidency": {
       "title": "George Washington and the Presidency",
@@ -829,7 +866,8 @@
         "Identify a practice begun or shaped by Washington's administration.",
         "Compare a presidential custom with a later binding constitutional rule.",
         "Evaluate how a precedent could affect future presidents and the public."
-      ]
+      ],
+      "exitPrompt": "Choose one action by Washington. Use the reading to explain whether it followed a requirement or created a precedent and why the difference matters."
     },
     "the-emergence-of-political-parties": {
       "title": "The Emergence of Political Parties",
@@ -862,7 +900,8 @@
         "Compare arguments over a national bank and the scope of federal power.",
         "Identify the author, audience and persuasive techniques of a partisan newspaper.",
         "Corroborate one factual claim rather than accepting a confident headline."
-      ]
+      ],
+      "exitPrompt": "Compare the two sample editorials. Identify a policy disagreement and use the factual reading to check one claim or persuasive phrase."
     },
     "challenges-facing-the-new-republic": {
       "title": "Challenges Facing the New Republic",
@@ -895,7 +934,8 @@
         "Compare responses to the Whiskey Rebellion and questions about federal enforcement.",
         "Study the 1793 neutrality proclamation and the interests of different groups.",
         "Evaluate the effect of government decisions on Indigenous nations as well as national leaders."
-      ]
+      ],
+      "exitPrompt": "Pick a crisis from the lesson. Explain one government response, one trade-off it created, and the detail that makes your explanation credible."
     }
   }
 }

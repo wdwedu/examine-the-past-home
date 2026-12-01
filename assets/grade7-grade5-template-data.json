@@ -161,7 +161,8 @@
           "Purpose-driven groupings"
         ]
       },
-      "investigationKind": "map"
+      "investigationKind": "map",
+      "exitPrompt": "Compare your two ways of grouping the same places. Cite which map evidence supports each and explain how a different criterion moves a boundary."
     },
     "geography-identity-and-cultural-development": {
       "title": "Geography, Identity, and Cultural Development",
@@ -236,7 +237,8 @@
           "Language and memory"
         ]
       },
-      "investigationKind": "compare"
+      "investigationKind": "compare",
+      "exitPrompt": "Use evidence about both landforms and human networks to explain a pattern of identity. Say why neither alone can explain it."
     },
     "comparing-cultural-landscapes": {
       "title": "Comparing Cultural Landscapes",
@@ -311,7 +313,8 @@
           "People not represented"
         ]
       },
-      "investigationKind": "gallery"
+      "investigationKind": "gallery",
+      "exitPrompt": "Use a detail from each landscape diagram to make a supported inference. Identify whose perspective is missing and how you would look for it."
     },
     "why-do-people-migrate": {
       "title": "Why Do People Migrate?",
@@ -386,7 +389,8 @@
           "New ties and challenges"
         ]
       },
-      "investigationKind": "decision"
+      "investigationKind": "decision",
+      "exitPrompt": "Compare two options in the migration decision tree. Use a stated constraint to distinguish choice from coercion and name evidence that would help test a real case."
     },
     "historical-migration-and-population-change": {
       "title": "Historical Migration and Population Change",
@@ -461,7 +465,8 @@
           "People left uncounted"
         ]
       },
-      "investigationKind": "evidence"
+      "investigationKind": "evidence",
+      "exitPrompt": "Give two explanations for the pattern in the chart. Explain which additional data would let you test them and why the chart alone cannot settle the question."
     },
     "migration-identity-and-cultural-exchange": {
       "title": "Migration, Identity, and Cultural Exchange",
@@ -536,7 +541,8 @@
           "Adapted traditions"
         ]
       },
-      "investigationKind": "timeline"
+      "investigationKind": "timeline",
+      "exitPrompt": "Trace one change in your storyboard. Explain how the example models cultural exchange, then name a documented source that could test a comparable real-life claim."
     },
     "the-silk-roads-and-global-connections": {
       "title": "The Silk Roads and Global Connections",
@@ -611,7 +617,8 @@
           "Multiple destinations"
         ]
       },
-      "investigationKind": "network"
+      "investigationKind": "network",
+      "exitPrompt": "Defend two decisions in your caravan route. Cite evidence about exchange centers or access to water and explain why a map cannot prove the exact path a traveler used."
     },
     "indian-ocean-trade-networks": {
       "title": "Indian Ocean Trade Networks",
@@ -686,7 +693,8 @@
           "Cultural interactions"
         ]
       },
-      "investigationKind": "trade"
+      "investigationKind": "trade",
+      "exitPrompt": "Explain how seasonal winds could affect both legs of a voyage. Use the lesson evidence and identify one factor other than wind that could change your plan."
     },
     "trans-saharan-trade-and-african-kingdoms": {
       "title": "Trans-Saharan Trade and African Kingdoms",
@@ -761,7 +769,8 @@
           "West African centers"
         ]
       },
-      "investigationKind": "council"
+      "investigationKind": "council",
+      "exitPrompt": "Compare a detail from the route map with evidence of scholarship in Timbuktu. Explain what the two sources show together and one thing they cannot establish."
     },
     "goods-ideas-and-the-growth-of-cities": {
       "title": "Goods, Ideas, and the Growth of Cities",
@@ -836,7 +845,8 @@
           "Unequal outcomes"
         ]
       },
-      "investigationKind": "map"
+      "investigationKind": "map",
+      "exitPrompt": "Use your diagram and a historical example to explain how trade changed a city. Identify one group that benefited and a source that might reveal who paid the cost."
     },
     "comparing-political-systems": {
       "title": "Comparing Political Systems",
@@ -911,7 +921,8 @@
           "Rights and exclusions"
         ]
       },
-      "investigationKind": "compare"
+      "investigationKind": "compare",
+      "exitPrompt": "Compare the two governance models using representation or accountability. Explain whose voice each includes and identify a missing perspective."
     },
     "resources-trade-and-economic-decisions": {
       "title": "Resources, Trade, and Economic Decisions",
@@ -986,7 +997,8 @@
           "Winners and trade-offs"
         ]
       },
-      "investigationKind": "gallery"
+      "investigationKind": "gallery",
+      "exitPrompt": "Defend one resource choice and name the opportunity cost. Explain why a different group in the town might prefer another choice."
     },
     "how-geography-influences-power": {
       "title": "How Geography Influences Power",
@@ -1061,7 +1073,8 @@
           "New routes and risks"
         ]
       },
-      "investigationKind": "decision"
+      "investigationKind": "decision",
+      "exitPrompt": "Use evidence about two places to defend a strategy. Explain one advantage location provides and one decision people make that geography alone does not determine."
     },
     "world-religions-and-cultural-exchange": {
       "title": "World Religions and Cultural Exchange",
@@ -1136,7 +1149,8 @@
           "Diverse practice"
         ]
       },
-      "investigationKind": "evidence"
+      "investigationKind": "evidence",
+      "exitPrompt": "Compare two buildings or texts in their historical settings. Cite a detail from each and explain why neither can tell you what all followers believed."
     },
     "cultural-diffusion-across-regions": {
       "title": "Cultural Diffusion Across Regions",
@@ -1211,7 +1225,8 @@
           "New uses"
         ]
       },
-      "investigationKind": "timeline"
+      "investigationKind": "timeline",
+      "exitPrompt": "Trace two documented points in the spread of papermaking. Identify one missing link and explain what evidence would support a claim about that route."
     },
     "cooperation-conflict-and-historical-change": {
       "title": "Cooperation, Conflict, and Historical Change",
@@ -1286,7 +1301,8 @@
           "Effects on communities"
         ]
       },
-      "investigationKind": "network"
+      "investigationKind": "network",
+      "exitPrompt": "Compare two interests at the trade crossing. Explain one way the groups might cooperate, one likely source of conflict, and whose interests the proposal overlooks."
     },
     "how-geography-shapes-daily-life": {
       "title": "How Geography Shapes Daily Life",
@@ -1361,7 +1377,8 @@
           "Varied livelihoods"
         ]
       },
-      "investigationKind": "trade"
+      "investigationKind": "trade",
+      "exitPrompt": "Compare one daily routine in each setting. Separate a detail supported by historical evidence from one you invented, and explain how geography and human choices matter."
     },
     "natural-resources-and-human-development": {
       "title": "Natural Resources and Human Development",
@@ -1436,7 +1453,8 @@
           "Benefits and costs"
         ]
       },
-      "investigationKind": "council"
+      "investigationKind": "council",
+      "exitPrompt": "Choose between two resource proposals. Compare who benefits and who bears a cost, then identify evidence that could change your judgment."
     },
     "historical-responses-to-environmental-challenges": {
       "title": "Historical Responses to Environmental Challenges",
@@ -1511,7 +1529,8 @@
           "Long-term trade-offs"
         ]
       },
-      "investigationKind": "map"
+      "investigationKind": "map",
+      "exitPrompt": "Use the flood scenario to compare two responses. Explain who would gain protection, who might face new risk, and what local evidence you would need before recommending one."
     }
   }
 }

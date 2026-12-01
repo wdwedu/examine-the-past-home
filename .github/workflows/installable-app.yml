@@ -1,6 +1,7 @@
 name: Enable installable website app
 on:
   push:
+    branches: [main]
     paths:
       - 'app-assets/**'
       - 'scripts/integrate_timeline_art.py'
@@ -10,6 +11,12 @@ on:
       - 'assets/repair-v63.js'
       - 'assets/site-shell.js'
       - 'assets/home-expansion.js'
+      - 'assets/approved-lesson-template.js'
+      - 'assets/grade[5-8]-*.js'
+      - 'assets/grade[5-8]-*.json'
+      - 'assets/history-hub-lesson.js'
+      - 'assets/middle-school-assessments*'
+      - 'lessons/curriculum/grade-[5-8]-*/**'
       - 'games/assets/site-shell.js'
       - 'assets/icons/**'
       - '.github/scripts/check_shell.py'
@@ -29,6 +36,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   app:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

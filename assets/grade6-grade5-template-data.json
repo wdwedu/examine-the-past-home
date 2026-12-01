@@ -3,8 +3,8 @@
   "units": {
     "6.1": {
       "source": [
-        "California Grade Six History–Social Science Framework",
-        "https://www.cde.ca.gov/ci/hs/cf/documents/hssfwchapter10.pdf"
+        "National Geographic Education — Measuring Distances on a Map",
+        "https://education.nationalgeographic.org/resource/measuring-distances-on-a-map/"
       ],
       "video": [
         "TED-Ed: Why every world map is wrong",
@@ -17,8 +17,8 @@
     },
     "6.2": {
       "source": [
-        "California Grade Six History–Social Science Framework",
-        "https://www.cde.ca.gov/ci/hs/cf/documents/hssfwchapter10.pdf"
+        "Smithsonian Human Origins Program — Humans Change the World",
+        "https://humanorigins.si.edu/human-characteristics/humans-change-world"
       ],
       "video": [
         "TED-Ed: Can we create the perfect farm?",
@@ -45,8 +45,8 @@
     },
     "6.4": {
       "source": [
-        "California Grade Six History–Social Science Framework",
-        "https://www.cde.ca.gov/ci/hs/cf/documents/hssfwchapter10.pdf"
+        "Musée du Louvre — The Code of Hammurabi",
+        "https://www.louvre.fr/en/the-code-of-hammurabi"
       ],
       "video": [
         "TED-Ed: What did democracy mean in Athens?",
@@ -73,8 +73,8 @@
     },
     "6.6": {
       "source": [
-        "California Grade Six History–Social Science Framework",
-        "https://www.cde.ca.gov/ci/hs/cf/documents/hssfwchapter10.pdf"
+        "U.S. Geological Survey — Irrigation Water Use",
+        "https://www.usgs.gov/mission-areas/water-resources/science/irrigation-water-use"
       ],
       "video": [
         "TED-Ed: Can we create the perfect farm?",
@@ -164,7 +164,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Use two details from the historical map you selected to make a claim about the place it shows. Identify something the mapmaker left out and name a source that could help."
     },
     "geography-and-human-settlement": {
       "title": "Geography and Human Settlement",
@@ -243,7 +244,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Defend one settlement location with two geographic advantages and one risk. Explain which piece of evidence matters most to your decision."
     },
     "investigating-the-ancient-world-through-evidence": {
       "title": "Investigating the Ancient World Through Evidence",
@@ -322,7 +324,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Choose one artifact from the investigation. Distinguish what you can observe from what you infer, and identify a source that could test the inference."
     },
     "from-hunting-and-gathering-to-agriculture": {
       "title": "From Hunting and Gathering to Agriculture",
@@ -401,7 +404,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Use a specific landscape to explain one benefit and one risk of adopting farming. Cite a lesson detail that helps explain why communities made different choices."
     },
     "why-did-early-cities-develop": {
       "title": "Why Did Early Cities Develop?",
@@ -480,7 +484,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Use your city-services diagram to explain how two conditions helped a settlement grow. Connect each condition to a detail from the reading."
     },
     "surplus-specialization-and-social-organization": {
       "title": "Surplus, Specialization, and Social Organization",
@@ -559,7 +564,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Trace how one stored harvest might change who does what work. Explain one benefit and one likely trade-off, using evidence from the lesson."
     },
     "mesopotamia-and-the-first-cities": {
       "title": "Mesopotamia and the First Cities",
@@ -638,7 +644,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Use the Mesopotamian recordkeeper example to explain one connection between water management and city work. Identify something an administrative record would leave out."
     },
     "ancient-egypt-and-the-nile": {
       "title": "Ancient Egypt and the Nile",
@@ -722,7 +729,8 @@
         "TED-Ed: A day in the life of an ancient Egyptian doctor",
         "2rvLEJrQm7g",
         0
-      ]
+      ],
+      "exitPrompt": "Trace how seasonal changes in the Nile affected farming and organized work. Cite a detail and explain why one description of the river may not capture every year."
     },
     "the-indus-valley-civilization": {
       "title": "The Indus Valley Civilization",
@@ -801,7 +809,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Choose one feature in your Indus city plan and name its archaeological support. Explain one question the feature cannot answer about daily life or government."
     },
     "early-chinese-civilizations": {
       "title": "Early Chinese Civilizations",
@@ -880,7 +889,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Use an oracle bone example to explain one aspect of early Chinese life. Identify a group the evidence tells us less about and suggest an additional source."
     },
     "laws-and-leadership-in-ancient-societies": {
       "title": "Laws and Leadership in Ancient Societies",
@@ -959,7 +969,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Compare two outcomes from the law-code hearing. Explain how legal status could affect the result and identify evidence needed to tell how a law worked in practice."
     },
     "belief-systems-and-cultural-traditions": {
       "title": "Belief Systems and Cultural Traditions",
@@ -1038,7 +1049,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Write a brief label for the object you chose. Identify one observation, explain one interpretation, and say what other evidence would help test it."
     },
     "ancient-greece-and-the-origins-of-democracy": {
       "title": "Ancient Greece and the Origins of Democracy",
@@ -1122,7 +1134,8 @@
         "TED-Ed: What did democracy really mean in Athens?",
         "0fivQUlC7-8",
         0
-      ]
+      ],
+      "exitPrompt": "Use the assembly activity to explain who could participate in Athens and who could not. Cite a detail that explains why the distinction matters."
     },
     "rome-republic-empire-and-legacy": {
       "title": "Rome: Republic, Empire, and Legacy",
@@ -1206,7 +1219,8 @@
         "TED-Ed: A glimpse of teenage life in ancient Rome",
         "juWYhMoDTN0",
         0
-      ]
+      ],
+      "exitPrompt": "Connect two points on your Roman timeline. Explain a cause and consequence of political change, then name one institution or practice that continued."
     },
     "ancient-trade-networks": {
       "title": "Ancient Trade Networks",
@@ -1285,7 +1299,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Trace a good through two stages of exchange. Use evidence from the lesson to explain why an intermediary mattered and identify one part of the route you cannot confirm."
     },
     "the-silk-roads-and-cultural-exchange": {
       "title": "The Silk Roads and Cultural Exchange",
@@ -1369,7 +1384,8 @@
         "TED-Ed: The Silk Road and ancient trade",
         "vn3e37VWc0k",
         0
-      ]
+      ],
+      "exitPrompt": "Use your route to show why the Silk Roads worked as a network. Explain how an idea or product could change at an exchange center."
     },
     "migration-and-the-movement-of-ideas": {
       "title": "Migration and the Movement of Ideas",
@@ -1448,7 +1464,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Give two possible explanations for similar objects in different places. Name one kind of evidence that could help decide between migration and another explanation."
     },
     "water-and-the-development-of-civilizations": {
       "title": "Water and the Development of Civilizations",
@@ -1527,7 +1544,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Defend a water plan using evidence about two risks. Explain who would do the work of maintaining it and why that obligation matters."
     },
     "farming-technology-and-environmental-change": {
       "title": "Farming, Technology, and Environmental Change",
@@ -1606,7 +1624,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Compare your before-and-after farming models. Explain one benefit and one environmental or labor cost, then identify a claim the model cannot establish."
     },
     "why-civilizations-adapted-transformed-or-declined": {
       "title": "Why Civilizations Adapted, Transformed, or Declined",
@@ -1685,7 +1704,8 @@
           ],
           "answer": 0
         }
-      ]
+      ],
+      "exitPrompt": "Use two details to explain two possible causes of a society's change. Describe one practice or community that continued."
     }
   }
 }
