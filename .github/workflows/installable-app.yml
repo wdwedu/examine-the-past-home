@@ -79,6 +79,10 @@ jobs:
             git push origin HEAD:main
           fi
       - uses: actions/configure-pages@v5
+      - name: Keep curriculum review records off the public site
+        run: |
+          rm -f docs/qa/2026-11-24-grades9-12-final-release-audit.md \
+            docs/qa/2026-11-24-grades9-12-maryland-standards-crosswalk-queue.md
       - uses: actions/upload-pages-artifact@v3
         with:
           path: '.'

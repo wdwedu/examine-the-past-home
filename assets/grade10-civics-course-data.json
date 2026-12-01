@@ -1,7 +1,6 @@
 {
   "course": "grade-10-civics-government",
   "version": "civics-20261119-v1",
-  "framework": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
   "units": {
     "10.1": {
       "id": "10.1",
@@ -45,14 +44,6 @@
               "type": "Primary",
               "url": "https://www.archives.gov/founding-docs/constitution-transcript",
               "summary": "The Preamble and articles establish a proposed structure of government. Compare the document's promises with rules about representation and ratification."
-            },
-            {
-              "title": "Maryland Government Framework",
-              "creator": "Maryland State Department of Education",
-              "date": "2025",
-              "type": "Secondary",
-              "url": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-              "summary": "The state framework provides inquiry and assessment expectations, not an original founding-period document."
             }
           ],
           "isPresidentsGame": false
@@ -95,14 +86,6 @@
               "type": "Primary",
               "url": "https://www.archives.gov/founding-docs/constitution-transcript",
               "summary": "The Preamble and articles establish a proposed structure of government. Compare the document's promises with rules about representation and ratification."
-            },
-            {
-              "title": "Maryland Government Framework",
-              "creator": "Maryland State Department of Education",
-              "date": "2025",
-              "type": "Secondary",
-              "url": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-              "summary": "The state framework provides inquiry and assessment expectations, not an original founding-period document."
             }
           ],
           "isPresidentsGame": false
@@ -145,14 +128,6 @@
               "type": "Primary",
               "url": "https://www.archives.gov/founding-docs/constitution-transcript",
               "summary": "The Preamble and articles establish a proposed structure of government. Compare the document's promises with rules about representation and ratification."
-            },
-            {
-              "title": "Maryland Government Framework",
-              "creator": "Maryland State Department of Education",
-              "date": "2025",
-              "type": "Secondary",
-              "url": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-              "summary": "The state framework provides inquiry and assessment expectations, not an original founding-period document."
             }
           ],
           "isPresidentsGame": false
@@ -174,14 +149,6 @@
           "type": "Primary",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
           "summary": "The Preamble and articles establish a proposed structure of government. Compare the document's promises with rules about representation and ratification."
-        },
-        {
-          "title": "Maryland Government Framework",
-          "creator": "Maryland State Department of Education",
-          "date": "2025",
-          "type": "Secondary",
-          "url": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-          "summary": "The state framework provides inquiry and assessment expectations, not an original founding-period document."
         }
       ],
       "essential": "How should constitutional principles and credible evidence guide decisions about foundations of democracy?"

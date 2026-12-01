@@ -10,146 +10,158 @@
         {
           "title": "Enlightenment Ideas and Natural Rights",
           "slug": "enlightenment-ideas-and-natural-rights",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate enlightenment ideas and natural rights?",
-          "task": "Build a source-backed civic argument"
+          "essential": "How did ideas about limiting rulers change from English legal traditions to the American founding?",
+          "task": "Compare one English legal limit, Locke’s account of consent, and a principle or rule in an American founding document. Explain how each source limits authority and identify one difference in what it does."
         },
         {
           "title": "The Declaration of Independence",
           "slug": "the-declaration-of-independence",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate the declaration of independence?",
-          "task": "Build a source-backed civic argument"
+          "essential": "How did the Declaration justify independence, and how did other people use or challenge its language about rights?",
+          "task": "Explain how rights and consent support Congress’s case for independence. Cite one grievance and compare the Declaration’s argument with what Abigail Adams or the Massachusetts petitioners asked their audience to do."
         },
         {
           "title": "The Principles of Democratic Government",
           "slug": "the-principles-of-democratic-government",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate the principles of democratic government?",
-          "task": "Build a source-backed civic argument"
+          "essential": "How do elections and public testimony give people a role in representative government?",
+          "task": "Use one constitutional change to explain how citizens gained a more direct role in elections. Then apply popular sovereignty and representative democracy to a Maryland bill hearing. Explain one way a witness can participate and who decides what happens to the bill."
         }
       ],
       "sources": [
         {
           "label": "Document A · Declaration of Independence",
-          "title": "Declaration of Independence",
+          "title": "Declaration of Independence, opening principles and grievances",
           "creator": "Second Continental Congress",
-          "date": "1776",
+          "date": "July 4, 1776",
           "url": "https://www.archives.gov/founding-docs/declaration-transcript",
           "sourceUrl": "https://www.archives.gov/founding-docs/declaration-transcript",
-          "sourceType": "Primary historical text",
-          "excerpt": "The Declaration argues that governments derive just powers from consent; it announces political ideals and independence, not an enforceable federal constitution.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Locke's social-contract arguments challenged unlimited monarchy by asking why political authority is legitimate. Natural-rights reasoning holds that certain rights do not depend on a ruler's gift, while consent of the governed requires government to answer to the people. Enlightenment authors disagreed about representation, property, religion and who qualified as a political member. Their arguments should be studied in their historical context, including exclusions they did not remedy."
+          "sourceType": "Primary founding document",
+          "excerpt": "The Declaration says governments receive legitimate authority from consent and exist to protect rights. The grievances support a case for independence.",
+          "limitation": "The document presents Congress’s public argument. State laws and records of participation provide evidence of how rights worked in practice.",
+          "lessonContext": "Identify the principle about the source of political power and the action Congress sought to justify."
         },
         {
           "label": "Document B · Constitution",
-          "title": "Constitution",
+          "title": "U.S. Constitution, Preamble and Article I, §§2, 3, and 9",
           "creator": "Constitutional Convention",
           "date": "1787",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
           "sourceUrl": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "sourceType": "Primary historical text",
-          "excerpt": "The Preamble and articles establish a proposed structure of government. Compare the document's promises with rules about representation and ratification.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "The Declaration of Independence was adopted by the Second Continental Congress in 1776. It states political principles concerning equality, rights, consent and the right to alter a destructive government. Its list of grievances makes an argument against British rule and addresses audiences at home and abroad. Unlike the Constitution, it did not create the operating branches of the later federal government."
+          "sourceType": "Primary founding document",
+          "excerpt": "The original Constitution provided for an elected House, state legislatures’ selection of senators, and spending from the Treasury only under appropriations made by law.",
+          "limitation": "Later amendments changed how senators are selected and added protections for voting rights.",
+          "lessonContext": "Read the House and Senate selection rules as they stood in 1787."
         },
         {
-          "label": "Document C · Maryland Government Framework",
-          "title": "Maryland Government Framework",
-          "creator": "Maryland State Department of Education",
-          "date": "2025",
-          "url": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-          "sourceUrl": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-          "sourceType": "Secondary institutional context",
-          "excerpt": "The state framework provides inquiry and assessment expectations, not an original founding-period document.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Popular sovereignty places ultimate political authority in the people. Republican government uses representatives selected through established political rules, while constitutionalism limits the powers of public officials. The rule of law requires government action to follow legal constraints; it does not mean every law or decision is automatically fair. These principles can reinforce one another or come into tension."
+          "label": "Document C · Massachusetts petition for freedom",
+          "title": "Petition for freedom to the Massachusetts legislature, opening paragraph",
+          "creator": "Black petitioners held in slavery in Massachusetts",
+          "date": "January 13, 1777",
+          "url": "https://csac.history.wisc.edu/wp-content/uploads/sites/1026/2025/06/8-PS-Prince-Hall-Petition-13-Jan-1777.pdf",
+          "sourceUrl": "https://csac.history.wisc.edu/wp-content/uploads/sites/1026/2025/06/8-PS-Prince-Hall-Petition-13-Jan-1777.pdf",
+          "sourceType": "Primary petition",
+          "excerpt": "The petitioners asserted an equal natural right to freedom and asked Massachusetts lawmakers to end their enslavement.",
+          "limitation": "The petition documents a demand for action. The legislature’s response requires a separate record.",
+          "lessonContext": "Identify how the petitioners applied natural-rights reasoning and what they asked state lawmakers to do."
+        },
+        {
+          "label": "Document D · Seventeenth Amendment",
+          "title": "U.S. Constitution, Seventeenth Amendment",
+          "creator": "United States Congress and ratifying states",
+          "date": "1913",
+          "url": "https://www.archives.gov/founding-docs/amendments-11-27",
+          "sourceUrl": "https://www.archives.gov/founding-docs/amendments-11-27",
+          "sourceType": "Primary constitutional amendments",
+          "excerpt": "The amendment requires the people of each state to elect its two U.S. senators.",
+          "limitation": "It changes the method of selecting senators. It does not measure voter turnout or explain later election results.",
+          "lessonContext": "Compare the method of choosing senators with Article I, Section 3 in Document B."
         }
       ],
       "questions": [
         {
-          "prompt": "Which evidence would best support an analysis of natural-rights ideas influencing later government?",
+          "prompt": "Which argument connects Locke’s account of consent with Document A?",
           "choices": [
-            "Assume every Enlightenment writer supported identical voting rights.",
-            "Use only a modern slogan without examining its historical meaning.",
-            "Compare a dated Enlightenment argument with passages of a later founding document and identify both agreement and limits."
+            "Rulers may suspend laws whenever their supporters approve.",
+            "A legislature’s lawmaking power comes from royal inheritance.",
+            "Legitimate government depends on the consent of the people it governs."
           ],
           "answer": 2,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "Locke grounds membership in political society in consent. Congress makes consent the basis of legitimate government."
         },
         {
-          "prompt": "Which research method best evaluates a tension between the Declaration's ideals and society in 1776?",
+          "prompt": "How does Document C use an idea found in Document A?",
           "choices": [
-            "Dismiss the political text as useless because its promises were not universally fulfilled.",
-            "Compare its stated principles with contemporary law and experiences of people excluded from political rights.",
-            "Infer that every adult could vote immediately after July 1776."
+            "It asks Congress to create a second chamber.",
+            "It applies an asserted natural right to freedom to a demand to end enslavement.",
+            "It argues that a court had already freed the petitioners."
           ],
           "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The petitioners claimed an inherent right to freedom and asked the Massachusetts legislature to act on it."
         },
         {
-          "prompt": "A city council passes a popular ordinance that conflicts with constitutional protections. Which conclusion is strongest?",
+          "prompt": "How did Document D change the rule for senators in Document B?",
           "choices": [
-            "Majority support matters but cannot alone authorize government to violate constitutional rights.",
-            "A popular ordinance cannot face court review.",
-            "Only judges determine every policy choice regardless of elections."
+            "Voters in each state began electing their senators directly.",
+            "The House of Representatives gained the power to select senators.",
+            "State legislatures gained control of Senate selection from voters."
           ],
           "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "In 1787 the Constitution assigned Senate selection to state legislatures. The amendment gave voters the choice."
         },
         {
-          "prompt": "A representative claims their authority comes only from birthright. Which founding principle challenges that claim?",
+          "prompt": "What can a Maryland resident do by testifying at a committee hearing?",
           "choices": [
-            "Hereditary power is a constitutional requirement for every office.",
-            "The rule of law permits officeholders to ignore ordinary legal limits.",
-            "Consent of the governed requires political power to be justified to the people."
+            "Cast the committee’s final vote on a bill.",
+            "Put a bill into effect without action from legislators.",
+            "Present evidence or an argument for lawmakers to consider."
           ],
           "answer": 2,
-          "explain": "Consent-based government does not treat heredity as sufficient political legitimacy."
+          "explain": "Testimony supplies public input. Lawmakers retain the authority to vote."
         },
         {
-          "prompt": "The Declaration argues for independence while the Constitution establishes federal institutions. Which comparison is defensible?",
+          "prompt": "Which comparison correctly explains a similarity between the English Bill of Rights and the U.S. Constitution’s appropriations rule?",
           "choices": [
-            "The Constitution was adopted before the Declaration was written.",
-            "The Declaration creates the three modern federal branches.",
-            "They are different kinds of documents, one announcing reasons for separation and one structuring federal government."
+            "Both require the executive to hold an election before spending public money.",
+            "Both give a legislative body a role in authorizing a financial action by the government.",
+            "Both describe how voters choose the members of every legislative chamber."
           ],
-          "answer": 2,
-          "explain": "Their purposes and legal roles differ."
+          "answer": 1,
+          "explain": "The English act limited raising money for the Crown without a parliamentary grant. The Constitution requires spending from the Treasury to follow an appropriation made by law."
         },
         {
-          "prompt": "Why might a political principle receive broad public support but still require constitutional limits?",
+          "prompt": "Which record would help determine how Massachusetts lawmakers responded to Document C?",
           "choices": [
-            "Because popularity always creates legal authority.",
-            "Because the Constitution has no relationship to the public.",
-            "Because elected institutions must also respect individual rights and valid law."
+            "The legislative journal or a committee report on the petition.",
+            "A later list of U.S. senators elected under Document D.",
+            "A list of the signers of Document A."
           ],
-          "answer": 2,
-          "explain": "Majorities and constitutional protections are both relevant."
+          "answer": 0,
+          "explain": "A record of the legislature’s proceedings can show how lawmakers handled the petition."
         }
       ],
       "matchingOptions": [
-        "Declaration of Independence",
-        "Constitution",
-        "Maryland Government Framework"
+        "Continental Congress’s public declaration",
+        "Constitutional amendment",
+        "Petition to a state legislature"
       ],
       "matchingPrompts": [
         {
-          "prompt": "Which founding document argues that political independence is justified by violations of rights and consent?",
+          "prompt": "Which source offers a justification for breaking with Britain?",
           "answer": 0
         },
         {
-          "prompt": "Which founding document establishes the later federal government's constitutional structure?",
+          "prompt": "Which source changes the constitutional rule for choosing U.S. senators?",
           "answer": 1
         },
         {
-          "prompt": "Which source describes the state's current inquiry and assessment expectations rather than eighteenth-century ideas?",
+          "prompt": "Which source asks lawmakers to act on the authors’ claim to freedom?",
           "answer": 2
         }
       ],
-      "inquiryPrompt": "When a majority supports a policy but a minority claims it violates rights, how can the Declaration, Constitution, and a contemporary excluded voice help us distinguish ideals, authority, and lived experience?",
+      "inquiryPrompt": "How can you trace a governing principle from a public argument to a concrete change or demand?",
       "inquirySteps": [
-        "Compare Locke's account of political consent with the Declaration's claim about government by consent.",
-        "Identify an excluded population or a contemporary critique, such as Abigail Adams's 1776 correspondence, and state which claims the provided packet does not document directly.",
-        "Reach a qualified conclusion distinguishing founding ideals, constitutional institutions and actual political participation."
+        "Compare the public principle with a dated demand for action or a specific change to a rule.",
+        "Identify the principle and distinguish the original document’s purpose and audience.",
+        "Draw a conclusion about what changed or was sought, and name evidence needed to evaluate the result."
       ],
       "inquiryAnswers": [
         1,
@@ -157,21 +169,21 @@
         2
       ],
       "conclusions": [
-        "The Declaration expresses political claims about consent; the later Constitution sets out a federal framework, and neither proves equal participation in 1776.",
-        "A founding ideal about equality automatically meant everyone had the franchise in 1776.",
-        "Locke's philosophy and Abigail Adams's letter reveal distinct arguments about authority and exclusion, not identical authors or audiences."
+        "Documents B and D show that the method for choosing senators changed from selection by state legislators to direct election by voters.",
+        "Document A proves that everyone in the new states gained equal legal and political rights in 1776.",
+        "Document C shows that people held in slavery used natural-rights reasoning to call for legislative action."
       ],
       "conclusionKey": [
         true,
         false,
         true
       ],
-      "writing": "Compare the Declaration's consent principle with the actual government designed by the Constitution and an excluded contemporary perspective. Explain what the documents say, what rights they do not establish, and why that distinction matters.",
-      "challenge": "Civic Policy Lab: create a nonpartisan brief or mock hearing packet about Foundations of Democracy. Identify the decision-making body, make a sourced recommendation, compare at least two affected perspectives, and propose measurable outcomes.",
-      "standards": "Maryland American Government framework: unit-level inquiry and civics skills. Exact edition, indicators and alignment require separate verification.",
-      "framework": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-      "sourceAudit": "Three attributed linked records or official resources, with primary, secondary and collection status labeled per document. These are instructional summaries, not verified verbatim excerpts. Exact standards indicators and historical/legal quotations require source-level editorial confirmation. Unit 10.1 packet has the Declaration and Constitution as primary texts, plus the Maryland framework as secondary curricular context; Locke and Abigail Adams are referenced in the corresponding lessons.",
-      "sampleAnswer": "Democratic government rests on claims about legitimate authority, rights and public consent. The Declaration of Independence advanced an argument for independence by connecting political authority to consent and naming grievances against British rule. The later Constitution created an institutional system for federal government. These documents were related, but they performed different functions.\n\nThe Declaration (1776) states a political theory of rights and the justification for separation. The Constitution (1787) establishes government institutions and limits their authority through written procedures. The documents show that declaring a principle and creating a workable government are different steps.\n\nA counterargument might say the founding documents immediately established political equality because they used expansive language about the people. That overlooks legal exclusions facing enslaved people, many women and Indigenous nations. The source texts reveal claims and structures, not the full experience of every person in the founding era.\n\nTherefore, the founders' language shaped an enduring civic argument, but the distance between ideals and implementation must be investigated through laws, political participation records and the accounts of excluded communities. A responsible judgment recognizes both the documents' influence and their historical limits."
+      "writing": "How did consent and rights function as ideals and as rules in the early United States and later reforms? Use the Declaration, the Massachusetts petition, and one detail from each of the original Constitution and the Seventeenth Amendment. Explain one gap between an ideal and participation, address a plausible counterargument, and name a record that could show what happened in practice.",
+      "challenge": "Trace public participation in one Maryland bill. Use the hearing guidance, the bill’s public history, and a committee or floor vote. Explain how residents could offer input, who had formal decision-making power, and whether the record shows that the input changed the bill.",
+      "sourceAudit": "The source cards summarize the opening principles of the Declaration, specific sections of Article I, the opening of the 1777 Massachusetts petition, and the Seventeenth Amendment. Cite the linked passage and tell the reader whether it is an argument, a request, or a rule.",
+      "sampleAnswer": "The Declaration argues that legitimate government derives its powers from the people and protects their rights. The 1777 Massachusetts petition put the principle of natural rights to work by asking lawmakers to recognize the petitioners’ right to freedom. The petition shows the gap between the ideal of equal rights and the petitioners’ lived position in slavery.\n\nThe original Constitution used both direct and indirect representation. Article I let voters choose House members while state legislatures chose U.S. senators. The Seventeenth Amendment gave voters a direct choice for the Senate as well.\n\nOne could argue that state legislatures already represented the people, so the original Senate could draw legitimacy from public elections indirectly. The amendment still changed who made the final selection.\n\nTo judge the effects of the change in practice, I would compare state election and turnout records across the transition. To learn what happened to the petition, I would look for a Massachusetts legislative journal or committee report.",
+      "writingGuide": "a source-backed argument of approximately 3–5 developed paragraphs with a claim, specific document evidence, a counterargument, and a source limitation",
+      "learningFocus": "Founding ideas, representative institutions, and evidence about political participation."
     },
     "10.2": {
       "id": "10.2",
@@ -182,174 +194,186 @@
         {
           "title": "The Constitutional Convention",
           "slug": "the-constitutional-convention",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate the constitutional convention?",
-          "task": "Build a source-backed civic argument"
+          "essential": "What problems did the delegates try to solve in 1787, and who gained power from their decisions?",
+          "task": "Use Article VIII of the Articles and Article I, Section 8 of the Constitution to explain how the financing of common expenses changed. Then use Article I, Section 2 to explain one consequence of the apportionment rule for people who could not vote."
         },
         {
           "title": "Federalism and Separation of Powers",
           "slug": "federalism-and-separation-of-powers",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate federalism and separation of powers?",
-          "task": "Build a source-backed civic argument"
+          "essential": "How can we tell which level and which branch of government can act?",
+          "task": "Use the Constitution and Tenth Amendment to classify four actions: Congress regulates interstate shipments, a state runs public schools, both levels levy taxes, and a state attempts to make a treaty. Then explain which level and branch would act if a federal court heard a shipping dispute and when federal law would have priority."
         },
         {
           "title": "Checks and Balances",
           "slug": "checks-and-balances",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate checks and balances?",
-          "task": "Build a source-backed civic argument"
+          "essential": "When can one branch prevent another branch’s decision from taking effect?",
+          "task": "Use Article I, Section 7 to explain what happens when the House reaches the override threshold but the Senate falls short. Compare that check with the kind of limit the Court applied in Marbury. Explain one benefit or cost of requiring multiple institutions to act."
         },
         {
           "title": "Constitutional Change and Interpretation",
           "slug": "constitutional-change-and-interpretation",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate constitutional change and interpretation?",
-          "task": "Build a source-backed civic argument"
+          "essential": "How does changing the Constitution’s wording differ from changing how its rules are applied?",
+          "task": "Map both Article V proposal routes and identify the shared ratification threshold. Compare one Article V rule with Article XIII of the Articles. Explain why Marbury is an example of interpretation and give one reason the framers might have required broad support for formal change."
         }
       ],
       "sources": [
         {
-          "label": "Document A · Constitution — Articles I–III",
-          "title": "Constitution — Articles I–III",
+          "label": "Document A · Articles of Confederation",
+          "title": "Articles of Confederation, Articles V, VIII and XIII",
+          "creator": "Continental Congress",
+          "date": "Adopted 1777; effective 1781",
+          "url": "https://www.archives.gov/milestone-documents/articles-of-confederation",
+          "sourceUrl": "https://www.archives.gov/milestone-documents/articles-of-confederation",
+          "sourceType": "Primary founding document",
+          "excerpt": "Each state had one vote in Congress. States supplied the common treasury and their legislatures levied the taxes for their shares. Altering the Articles required approval by Congress and every state legislature.",
+          "limitation": "The text assigns obligations. Treasury or state records would show how much states paid.",
+          "lessonContext": "Compare Article VIII with the taxing power in Document B."
+        },
+        {
+          "label": "Document B · U.S. Constitution",
+          "title": "U.S. Constitution, Article I, §§1–3 and 7–10; Articles II, III, V and VI",
           "creator": "Constitutional Convention",
           "date": "1787",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
           "sourceUrl": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "sourceType": "Primary historical text",
-          "excerpt": "The articles distribute legislative, executive and judicial powers; constitutional powers and actual institutional influence should be examined separately.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Delegates met in Philadelphia in 1787 after difficulties under the Articles of Confederation. They debated representation, federal powers, slavery and the balance between national and state authority. The Connecticut Compromise helped create different representation rules for the House and Senate, while the Three-Fifths Clause strengthened slaveholding states' representation without granting enslaved people political rights."
+          "sourceType": "Primary founding document",
+          "excerpt": "Congress received taxing power, the House and Senate used different representation rules, and the president received a veto subject to override. The text also establishes the branches, sets procedures for amendments, and gives constitutional federal law priority over conflicting state law.",
+          "limitation": "The original text records the rules adopted in 1787. Evidence from cases, votes, or later amendments shows how specific rules were applied or changed.",
+          "lessonContext": "Use Article I for representation, taxes and vetoes, Article V for amendment, and Article VI for supremacy."
         },
         {
-          "label": "Document B · Federalist No. 51",
-          "title": "Federalist No. 51",
-          "creator": "James Madison (under the name Publius)",
-          "date": "1788",
-          "url": "https://guides.loc.gov/federalist-papers/text-51-60",
-          "sourceUrl": "https://guides.loc.gov/federalist-papers/text-51-60",
-          "sourceType": "Primary historical text",
-          "excerpt": "Madison defended checks among branches; this is an argument for ratification, not proof that checks always work as designed.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Federalism divides responsibilities between national and state governments, while separation of powers distributes federal authority among legislative, executive and judicial branches. These are different arrangements. Congress legislates within constitutional authority; the president executes federal law; federal courts resolve cases within their jurisdiction."
-        },
-        {
-          "label": "Document C · Bill of Rights",
-          "title": "Bill of Rights",
-          "creator": "U.S. Congress / ratifying states",
-          "date": "1789–1791",
+          "label": "Document C · Tenth Amendment",
+          "title": "Bill of Rights, Tenth Amendment",
+          "creator": "U.S. Congress and ratifying states",
+          "date": "1791",
           "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
           "sourceUrl": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
-          "sourceType": "Primary historical text",
-          "excerpt": "The first ten amendments set protections and constraints on federal power; later amendments and case law shaped their application.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Checks and balances give institutions ways to limit other institutions while performing their own assigned responsibilities. The president may veto legislation; Congress may override a veto by the required supermajority; the Senate exercises advice-and-consent powers for certain appointments and treaties. Courts may review governmental actions in cases properly before them."
+          "sourceType": "Primary constitutional amendment",
+          "excerpt": "Powers neither delegated to the United States nor prohibited to the states are reserved to the states or the people.",
+          "limitation": "The reservation rule alone cannot settle whether a specific federal policy is within a delegated power.",
+          "lessonContext": "Read this alongside the delegated powers in Document B."
+        },
+        {
+          "label": "Document D · Marbury v. Madison",
+          "title": "Marbury v. Madison, opinion on original jurisdiction and conflicting laws",
+          "creator": "U.S. Supreme Court, Chief Justice John Marshall",
+          "date": "1803",
+          "url": "https://www.archives.gov/milestone-documents/marbury-v-madison",
+          "sourceUrl": "https://www.archives.gov/milestone-documents/marbury-v-madison",
+          "sourceType": "Primary judicial opinion",
+          "excerpt": "The Court declined to order delivery of Marbury’s commission. It concluded that Congress could not expand the Court’s original jurisdiction beyond the Constitution and applied the Constitution over a conflicting statutory provision.",
+          "limitation": "The ruling concerns the Court’s authority to issue a particular order in a case brought directly to it.",
+          "lessonContext": "Compare the statutory provision discussed in the opinion with the Constitution’s limits on original jurisdiction."
         }
       ],
       "questions": [
         {
-          "prompt": "Which evidence best supports a nuanced evaluation of the Constitutional Convention?",
+          "prompt": "A state falls behind on its share of common expenses. Which comparison best explains what changed from Document A to Document B?",
           "choices": [
-            "Read only a modern summary of the word compromise.",
-            "Compare proposed plans, convention debates and the final compromises, noting who had no seat in the debates.",
-            "Treat the finished Constitution as proof that delegates never disagreed."
-          ],
-          "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A state and federal rule conflict over a regulated issue. What must a student establish first?",
-          "choices": [
-            "Identify the constitutional authority for each rule and whether the federal rule is valid in the relevant field.",
-            "Assume state policy automatically wins because schools are local.",
-            "Assume every federal announcement overrides the Constitution."
+            "Document B allows Congress to levy federal taxes; Document A relied on state legislatures to levy their shares.",
+            "Document B transfers control of all taxes to the courts; Document A assigned it to Congress.",
+            "Document B requires the states to approve every federal tax; Document A allowed the president to collect it."
           ],
           "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "Article VIII put collection of each state’s share under its legislature. Article I, Section 8 grants federal taxing power to Congress."
         },
         {
-          "prompt": "Congress wants to enact a bill despite a presidential veto. What demonstrates the constitutional check?",
+          "prompt": "Under the original Constitution, how did including three-fifths of the enslaved population affect representation?",
           "choices": [
-            "The Supreme Court must rewrite the bill before a vote.",
-            "The vice president alone can sign the vetoed bill into law.",
-            "Both houses can attempt a two-thirds override under Article I."
-          ],
-          "answer": 2,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A proposal would directly change the constitutional text. Which path is appropriate?",
-          "choices": [
-            "Require only a presidential press release and no ratification.",
-            "Follow the amendment procedures in Article V rather than treating an ordinary statute as a textual amendment.",
-            "Have one federal judge rewrite the Constitution without a case."
+            "It gave enslaved people a direct vote for House members.",
+            "It increased House representation for states with slavery compared with excluding enslaved residents from the count.",
+            "It increased the number of Senate seats for states with larger enslaved populations."
           ],
           "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "Article I, Section 2 applied the count to House apportionment. It gave enslaved people no voting rights."
         },
         {
-          "prompt": "A proposed reform changes the actual words of the federal Constitution. Which action is required?",
+          "prompt": "A federal and state shipping rule demand opposite conduct. What should a court determine before giving the federal rule priority?",
           "choices": [
-            "A presidential order that is published once.",
-            "Article V proposal and ratification procedures.",
-            "A simple committee vote in the House."
-          ],
-          "answer": 1,
-          "explain": "Formal amendment is distinct from legislation or interpretation."
-        },
-        {
-          "prompt": "Which fact best distinguishes federalism from separation of powers?",
-          "choices": [
-            "They are names for the same power held by judges alone.",
-            "Federalism means the president controls all state legislatures.",
-            "Federalism divides authority between national and state levels; separation allocates roles among branches."
+            "Whether the state rule was enacted after the federal rule.",
+            "Whether the state also has a legislature and a court system.",
+            "Whether the federal rule rests on valid federal authority and applies to the dispute."
           ],
           "answer": 2,
-          "explain": "The arrangements distribute power in different directions."
+          "explain": "Article VI gives priority to valid federal law in a conflict. The Tenth Amendment helps frame the question of delegated authority."
+        },
+        {
+          "prompt": "Both houses pass a bill. After a veto, the House reaches the override threshold but the Senate falls short. What follows?",
+          "choices": [
+            "The veto stands because both chambers must reach the threshold.",
+            "The override succeeds if the combined count reaches two-thirds.",
+            "The original majority in the Senate is enough for an override."
+          ],
+          "answer": 0,
+          "explain": "Article I, Section 7 requires the supermajority in each chamber."
+        },
+        {
+          "prompt": "A proposed reform would change the wording of the Constitution. Which process can accomplish that?",
+          "choices": [
+            "A federal court publishes a new interpretation of the existing provision.",
+            "An Article V proposal is ratified by three-fourths of the states.",
+            "Congress passes a statute and the president signs it."
+          ],
+          "answer": 1,
+          "explain": "Article V governs formal amendment. A ruling can change how an existing provision applies without amending its text."
+        },
+        {
+          "prompt": "Why did the Supreme Court decline to issue the order at issue in Document D?",
+          "choices": [
+            "It held that all disputes over federal offices belonged in state legislatures.",
+            "It held that the Constitution left original jurisdiction entirely to Congress.",
+            "It concluded the statute could not enlarge the original jurisdiction fixed by the Constitution."
+          ],
+          "answer": 2,
+          "explain": "The opinion applied the Constitution when the statutory provision and the constitutional rule were in conflict."
         }
       ],
       "matchingOptions": [
-        "Constitution — Articles I–III",
-        "Federalist No. 51",
-        "Bill of Rights"
+        "Document D · Marbury v. Madison",
+        "Document A · Articles of Confederation",
+        "Document C · Tenth Amendment"
       ],
       "matchingPrompts": [
         {
-          "prompt": "Which original text assigns legislative, executive and judicial authority?",
-          "answer": 0
-        },
-        {
-          "prompt": "Which essay defends institutional checks against concentrations of power during the ratification debate?",
+          "prompt": "Which source assigns the levying of taxes for each state’s share to that state’s legislature?",
           "answer": 1
         },
         {
-          "prompt": "Which adopted amendments provide early explicit protections against federal governmental action?",
+          "prompt": "Which source describes how powers neither delegated nor prohibited are reserved?",
           "answer": 2
+        },
+        {
+          "prompt": "Which source shows a court applying a constitutional jurisdiction rule over a conflicting statute?",
+          "answer": 0
         }
       ],
-      "inquiryPrompt": "A proposal changes the written Constitution while another only changes the application of an existing clause. Which institutions and procedures distinguish those paths?",
+      "inquiryPrompt": "How would you test whether the Constitution addressed a weakness in national funding under the Articles?",
       "inquirySteps": [
-        "Identify a concrete constitutional provision for legislative, executive and judicial powers in Articles I–III.",
-        "Use Federalist No. 51 to compare an advocate's reasoning with the adopted constitutional rules; include the amendment process if textual change is proposed.",
-        "Explain how the relevant check, federal-state division or amendment route would operate in the chosen case."
+        "Explain how the change could affect revenue and identify a record that would show actual collections.",
+        "Compare the actor responsible for levying taxes under each text.",
+        "Identify the problem and locate the funding provisions in both documents."
       ],
       "inquiryAnswers": [
+        2,
         1,
-        0,
-        2
+        0
       ],
       "conclusions": [
-        "A presidential veto can be ignored permanently by a simple majority of the House alone.",
-        "Article V sets constitutional amendment procedures that differ from the passage of an ordinary statute.",
-        "The Constitutional Convention's compromises affected power and representation, including unequal treatment of enslaved people."
+        "Documents A and B use different rules for raising funds for common expenses.",
+        "Document C means every state law takes priority over every federal law.",
+        "Document D describes how a constitutional rule governed the outcome of a dispute over the Court’s authority."
       ],
       "conclusionKey": [
-        false,
         true,
+        false,
         true
       ],
-      "writing": "Evaluate a constitutional dispute using Article I, Article V, and a dated ratification-era source. Identify what changes through an amendment rather than judicial interpretation or an ordinary statute.",
-      "challenge": "Civic Policy Lab: create a nonpartisan brief or mock hearing packet about The Constitution. Identify the decision-making body, make a sourced recommendation, compare at least two affected perspectives, and propose measurable outcomes.",
-      "standards": "Maryland American Government framework: unit-level inquiry and civics skills. Exact edition, indicators and alignment require separate verification.",
-      "framework": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-      "sourceAudit": "Three attributed linked records or official resources, with primary, secondary and collection status labeled per document. These are instructional summaries, not verified verbatim excerpts. Exact standards indicators and historical/legal quotations require source-level editorial confirmation.",
-      "sampleAnswer": "The Constitution attempts to limit concentrated power by distributing responsibilities among institutions and levels of government. Article I gives Congress legislative power, Article II assigns executive power and Article III establishes a federal judicial branch. Federalism adds a distinct division between national and state authority.\n\nFederalist No. 51 is a persuasive ratification-era argument for institutional checks, not a neutral measurement of how the new system would work. Its argument should be compared with the actual text of the Constitution, including vetoes, appointments and the relationship between federal and state powers.\n\nA critic could argue that such divisions delay decisions even when a proposal is popular. Delay is a real possible cost, but the design also aims to make important actions answerable to several institutions. The Bill of Rights later specified constraints that popular majorities also must respect.\n\nThe more defensible conclusion is that the constitutional structure creates mechanisms for accountability rather than guaranteeing perfect balance. A student should examine a specific conflict, identify each actor's legal power and evaluate how the checks operated in practice."
+      "writing": "Did the Constitution address the Confederation’s funding problem while placing workable limits on federal power? Compare Article VIII of Document A with Article I of Document B. Analyze one limit using Document C or D. Address a plausible drawback and identify a record that could test one claim about how the system worked in practice.",
+      "challenge": "Find one actual veto and follow it through the president’s veto message and the official House and Senate records. Explain where the bill stopped or how it became law. Compare what the voting record proves with what the veto message can tell you.",
+      "sourceAudit": "Compare Articles V, VIII and XIII of the Confederation with Constitution Articles I, II, III, V and VI. Use the Tenth Amendment for reserved powers and the Marbury opinion for the dispute over original jurisdiction. The cards give teaching summaries of linked primary records.",
+      "sampleAnswer": "The Constitution addressed the Confederation’s funding problem by giving Congress its own taxing power. Article VIII of the Articles relied on each state legislature to levy the taxes for its share of common expenses. Under Article I, Section 8, Congress could levy federal taxes. That reduced the national government’s reliance on each state to raise the needed money.\n\nA national power can still have limits. In Marbury, the Court treated the Constitution’s allocation of original jurisdiction as controlling when a statute conflicted with it. That shows Congress could have substantial authority in one area, such as taxation, while remaining subject to constitutional limits in another.\n\nA critic might worry that federal taxation weakened state control over revenue decisions. The gain was a national government better able to support common expenses.\n\nThe texts show who had authority. To test whether the change helped in practice, I would compare state payments toward Confederation expenses with early federal Treasury receipts.",
+      "writingGuide": "a 3–5 paragraph argument comparing an exact rule from Documents A and B, analyzing a limit with Document C or D, and explaining a trade-off and a source limitation",
+      "learningFocus": "Constitutional change, federalism, and limits on public power."
     },
     "10.3": {
       "id": "10.3",
@@ -360,146 +384,154 @@
         {
           "title": "How Congress Is Organized",
           "slug": "how-congress-is-organized",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate how congress is organized?",
-          "task": "Build a source-backed civic argument"
+          "essential": "How do Congress and the Maryland General Assembly organize representation and legislative work?",
+          "task": "Compare how members are distributed in the two chambers of Congress and in Maryland’s General Assembly. Name one power at each level and use the House committee report to explain what a committee can do before a floor vote."
         },
         {
           "title": "How a Bill Becomes Law",
           "slug": "how-a-bill-becomes-law",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate how a bill becomes law?",
-          "task": "Build a source-backed civic argument"
+          "essential": "What evidence shows when a federal proposal became law?",
+          "task": "Build a four-step timeline for H.R. 3076 from committee recommendation to enactment. Label what each dated record establishes. Explain how the March 7 Senate vote differs from the March 8 vote."
         },
         {
           "title": "Congressional Representation and Oversight",
           "slug": "congressional-representation-and-oversight",
-          "essential": "How can we use credible sources and constitutional reasoning to investigate congressional representation and oversight?",
-          "task": "Build a source-backed civic argument"
+          "essential": "How do local, state, and national lawmakers make decisions and check how services are carried out?",
+          "task": "Assign national postal policy, Maryland’s statewide budget, and the county operating budget to the bodies with authority over them. Then explain one difference between what the 2020 postal hearing and audit can establish, and name evidence you would use to evaluate the 2022 law."
         }
       ],
       "sources": [
         {
-          "label": "Document A · Constitution Article I",
-          "title": "Constitution Article I",
-          "creator": "Constitutional Convention",
-          "date": "1787",
-          "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "sourceUrl": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "sourceType": "Primary historical text",
-          "excerpt": "Article I gives legislative power to a bicameral Congress; a law's passage requires multiple institutional stages.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Congress has two chambers: the House of Representatives, apportioned among states by population, and the Senate, with two senators per state. House members have two-year terms; senators have six-year staggered terms. Committees specialize in subjects, hold hearings, draft bills and conduct oversight, but they do not enact laws on their own."
+          "label": "Document A · Committee recommendation",
+          "title": "House Report 117-89, Part 1, H.R. 3076 recommendation",
+          "creator": "House Committee on Oversight and Reform",
+          "date": "July 16, 2021",
+          "url": "https://www.govinfo.gov/content/pkg/CRPT-117hrpt89/pdf/CRPT-117hrpt89-pt1.pdf",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/CRPT-117hrpt89/pdf/CRPT-117hrpt89-pt1.pdf",
+          "sourceType": "Primary government record",
+          "excerpt": "The committee recommended that the House pass H.R. 3076 with an amendment.",
+          "limitation": "The recommendation records committee action. Later votes and the public law establish what happened next."
         },
         {
-          "label": "Document B · How Our Laws Are Made",
-          "title": "How Our Laws Are Made",
-          "creator": "U.S. House of Representatives",
-          "date": "Modern guide",
-          "url": "https://www.house.gov/the-house-explained/the-legislative-process",
-          "sourceUrl": "https://www.house.gov/the-house-explained/the-legislative-process",
-          "sourceType": "Secondary institutional context",
-          "excerpt": "The House explains committee, chamber, reconciliation and presentation procedures; a guide describes legal procedure but not why any specific bill passes.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Most proposed federal laws are introduced as bills, referred for committee consideration and voted on by the House and Senate. Both chambers must generally agree to the same text before a bill is presented to the president. The president may sign or veto; a veto can be overridden by two-thirds of each chamber. Other constitutional outcomes include a bill becoming law without signature in defined circumstances and the pocket veto."
+          "label": "Document B · House passage record",
+          "title": "House Roll Call 38, H.R. 3076",
+          "creator": "Clerk of the U.S. House of Representatives",
+          "date": "February 8, 2022",
+          "url": "https://clerk.house.gov/Votes/202238",
+          "sourceUrl": "https://clerk.house.gov/Votes/202238",
+          "sourceType": "Primary government record",
+          "excerpt": "The House passed H.R. 3076 by 342 votes to 92.",
+          "limitation": "This record establishes the House result, one stage in the bill’s progress."
         },
         {
-          "label": "Document C · Congressional Oversight",
-          "title": "Congressional Oversight",
-          "creator": "Congressional Research Service / Congress",
-          "date": "Modern research",
-          "url": "https://www.congress.gov/crs-products",
-          "sourceUrl": "https://www.congress.gov/crs-products",
-          "sourceType": "Secondary institutional context",
-          "excerpt": "Oversight can involve hearings, investigations and information demands. Congress's authority is subject to constitutional and statutory limits.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Congress represents constituents through lawmaking, appropriations, oversight and casework. Committees may hold hearings and request information from executive agencies. Oversight investigates whether public programs follow law and use resources appropriately; it is not automatically evidence of misconduct."
+          "label": "Document C · Public Law 117-108",
+          "title": "Public Law 117-108, Postal Service Reform Act of 2022",
+          "creator": "United States Congress",
+          "date": "April 6, 2022",
+          "url": "https://www.govinfo.gov/app/details/PLAW-117publ108",
+          "sourceUrl": "https://www.govinfo.gov/app/details/PLAW-117publ108",
+          "sourceType": "Primary government record",
+          "excerpt": "H.R. 3076 became Public Law 117-108 when the president signed it.",
+          "limitation": "Enactment establishes legal status. Service and financial data are needed to evaluate the law’s results."
+        },
+        {
+          "label": "Document D · Postal oversight audit",
+          "title": "Operational Changes to Mail Delivery, audit 20-292-R21",
+          "creator": "U.S. Postal Service Office of Inspector General",
+          "date": "October 19, 2020",
+          "url": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/20-292-R21.pdf",
+          "sourceUrl": "https://www.uspsoig.gov/sites/default/files/reports/2023-01/20-292-R21.pdf",
+          "sourceType": "Primary audit report",
+          "excerpt": "The audit reported declining service performance beginning in July 2020 and identified operational changes and pandemic-related employee availability as contributing factors.",
+          "limitation": "The report addresses a 2020 service problem. Data after April 2022 are needed to evaluate the later law."
         }
       ],
       "questions": [
         {
-          "prompt": "A bill concerns a specialized federal transportation policy. Which procedural explanation is strongest?",
+          "prompt": "What can you conclude from Document A?",
           "choices": [
-            "A committee may study and revise it, but passage still requires both chambers and applicable constitutional steps.",
-            "A committee vote alone makes it federal law.",
-            "Only senators can introduce all federal legislation."
+            "The committee recommended passage with an amendment.",
+            "Both chambers approved the final text.",
+            "The president approved the proposal."
           ],
           "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The report records a committee recommendation. Floor proceedings and the public law establish later steps."
         },
         {
-          "prompt": "A news headline says the House passed a bill. What fact is still needed before stating it became law?",
+          "prompt": "What event does Document B directly establish?",
           "choices": [
-            "Assume the House vote itself creates a federal statute.",
-            "Check only whether the bill has an attractive title.",
-            "Check Senate action, agreement on text and the constitutionally required presidential stage."
-          ],
-          "answer": 2,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A hearing witness alleges misuse of funds. What is the best next step?",
-          "choices": [
-            "Assume oversight hearings themselves rewrite the funding statute.",
-            "Compare testimony with audited records and agency responses before reaching a conclusion.",
-            "Treat one allegation as a final judicial judgment."
+            "Senate passage by 79–19.",
+            "House passage by 342–92.",
+            "Enactment on April 6, 2022."
           ],
           "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The House Clerk reports the House vote for passage."
         },
         {
-          "prompt": "The House approves a bill and the Senate passes a different version. What follows before final presentation?",
+          "prompt": "What fact makes Document C the strongest evidence that the bill became law?",
           "choices": [
-            "The House version is automatically enrolled.",
-            "Both chambers must generally agree to identical final text.",
-            "A committee chairman can issue the final statute unilaterally."
-          ],
-          "answer": 1,
-          "explain": "Bicameral agreement is required."
-        },
-        {
-          "prompt": "An oversight hearing includes a disputed witness claim. Which next evidence is strongest?",
-          "choices": [
-            "The witness's volume and speaking speed.",
-            "The number of news clips repeating the accusation.",
-            "Agency records, documentary evidence and responses from multiple involved parties."
+            "It records the first committee recommendation.",
+            "It lists the vote to limit Senate debate.",
+            "It identifies the enacted statute and its April 6, 2022 date."
           ],
           "answer": 2,
-          "explain": "Hearings require corroboration of allegations."
+          "explain": "The published law confirms enactment and the enacted text."
         },
         {
-          "prompt": "Which claim about congressional committees is best supported?",
+          "prompt": "What distinction should a reader make between the March 7 and March 8 Senate votes discussed in the lesson?",
           "choices": [
-            "Committees can investigate and revise bills, while enactment requires further constitutional steps.",
-            "A single committee can enact binding federal laws without either chamber.",
-            "Committees are part of the judiciary."
+            "The first addressed debate. The second was final passage.",
+            "The first was Senate passage. The second was the president’s signature.",
+            "Both were House committee votes."
           ],
           "answer": 0,
-          "explain": "Committees support, but do not replace, congressional procedure."
+          "explain": "The question printed on each Senate roll call identifies cloture or passage."
+        },
+        {
+          "prompt": "Which legislative body acts on Maryland’s statewide budget?",
+          "choices": [
+            "The U.S. Senate alone.",
+            "The Maryland General Assembly acts on the state budget.",
+            "The Charles County commissioners allocate the statewide budget."
+          ],
+          "answer": 1,
+          "explain": "The General Assembly acts on Maryland’s state budget. County commissioners handle county budgets."
+        },
+        {
+          "prompt": "How can a reader use Document D when researching the 2022 law?",
+          "choices": [
+            "Use its date to determine the result of the House vote.",
+            "Use it as proof that the 2022 statute improved service.",
+            "Use it as evidence of service conditions before enactment, then compare later measures."
+          ],
+          "answer": 2,
+          "explain": "The audit studied conditions in 2020. Evaluating the law requires data from after it took effect."
         }
       ],
       "matchingOptions": [
-        "Constitution Article I",
-        "How Our Laws Are Made",
-        "Congressional Oversight"
+        "House committee report",
+        "House roll call",
+        "Published public law"
       ],
       "matchingPrompts": [
         {
-          "prompt": "Which original constitutional article gives Congress lawmaking powers?",
+          "prompt": "Which source establishes committee action on an amended proposal?",
           "answer": 0
         },
         {
-          "prompt": "Which official guide describes committee review, bicameral action and presidential presentation?",
+          "prompt": "Which source establishes how the full House voted?",
           "answer": 1
         },
         {
-          "prompt": "Which research collection explains the scope and limits of congressional investigations?",
+          "prompt": "Which source establishes enactment and the legal text?",
           "answer": 2
         }
       ],
-      "inquiryPrompt": "A proposed federal school-safety bill passes one chamber and a committee alleges agency misconduct. What separate steps turn the bill into law and verify the oversight claim?",
+      "inquiryPrompt": "How can you determine what happened to a bill and what the resulting law achieved?",
       "inquirySteps": [
-        "Trace a federal bill through committee consideration and explain what the committee has and has not approved.",
-        "Locate the bicameral and presentment steps in Article I, Section 7, using the House procedural guide.",
-        "Evaluate an oversight claim separately from whether the proposal became an enacted statute."
+        "Compare the dated committee, floor, and enactment records.",
+        "Identify the bill, jurisdiction, and status claim to be investigated.",
+        "Draw a conclusion about legal status and identify data to test the law’s effects."
       ],
       "inquiryAnswers": [
         1,
@@ -507,21 +539,21 @@
         2
       ],
       "conclusions": [
-        "A committee hearing can collect evidence and scrutinize agency decisions without itself creating a new law.",
-        "House passage alone is enough to make a bill a public law regardless of Senate action.",
-        "Presentment and the potential presidential veto are relevant after both chambers have agreed to a bill."
+        "Documents A and B establish distinct stages of House consideration.",
+        "Document D proves that the 2022 law improved delivery times.",
+        "Document C establishes that the proposal became Public Law 117-108."
       ],
       "conclusionKey": [
         true,
         false,
         true
       ],
-      "writing": "Prepare a memorandum distinguishing a committee hearing, passage of a bill by one chamber, bicameral agreement, and enactment. Cite Article I and an official congressional procedural source.",
-      "challenge": "Civic Policy Lab: create a nonpartisan brief or mock hearing packet about The Legislative Branch. Identify the decision-making body, make a sourced recommendation, compare at least two affected perspectives, and propose measurable outcomes.",
-      "standards": "Maryland American Government framework: unit-level inquiry and civics skills. Exact edition, indicators and alignment require separate verification.",
-      "framework": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-      "sourceAudit": "Three attributed linked records or official resources, with primary, secondary and collection status labeled per document. These are instructional summaries, not verified verbatim excerpts. Exact standards indicators and historical/legal quotations require source-level editorial confirmation.",
-      "sampleAnswer": "Congress makes federal law through a bicameral process involving both the House of Representatives and the Senate. Article I establishes the legislative branch, while the House's official process guide explains how committees, chamber votes and presentation to the president operate.\n\nA proposed transportation bill might receive hearings and amendment in a committee, but a committee vote alone cannot enact it. Both chambers must generally approve identical text before the constitutional presidential stage. If the president vetoes, Congress may attempt to override by the required two-thirds vote in each chamber.\n\nOne might argue that committees hold so much influence that the full legislature is only ceremonial. Committees do affect which proposals advance, but their role does not erase the distinct constitutional stages. Official bill histories provide a way to examine how a real proposal changed.\n\nCongressional oversight is another responsibility. Hearings may identify agency problems, but testimony is not a judicial verdict. A sound civic judgment compares allegations with records and affected perspectives before recommending legislative or administrative action."
+      "writing": "Write a memo explaining how H.R. 3076 moved from committee to law. Use Documents A, B, and C and the Senate passage record from the lesson. Then use Document D to explain what Congress could investigate and identify one measure that would help evaluate the law’s effects. Address a plausible claim that a recorded vote alone establishes the bill’s legal status.",
+      "challenge": "Find a dated bill from Congress or the Maryland General Assembly. Use its official history to trace where it advanced, changed, or stopped. Identify one record of public input and explain what that record can establish.",
+      "sourceAudit": "Use the committee recommendation, roll-call question, public law, and inspector general’s audit to distinguish the legislative stage from policy outcomes. The Senate passage record is linked from How a Bill Becomes Law.",
+      "sampleAnswer": "The House Committee on Oversight and Reform recommended that H.R. 3076 pass with an amendment. The full House then passed it 342–92 on February 8, 2022. Senate Roll Call 71 records passage by 79–19 on March 8. The president signed the bill on April 6 and the published statute identifies it as Public Law 117-108.\n\nA House vote could be mistaken for enactment because the word passed appears on the official record. The question and chamber on that record limit the claim to House passage. The Senate roll call and enacted law establish separate steps.\n\nThe 2020 audit identified operational changes and staffing challenges as factors in service problems. It shows what investigators were examining before the reform and helps identify a question for oversight.\n\nI would compare on-time delivery rates by mail class before and after enactment, using consistent definitions and time periods. Information about other operational or staffing changes would help test whether the law contributed to any improvement.",
+      "writingGuide": "a source-backed memo of approximately 3–5 developed paragraphs, with a dated sequence, a response to a competing claim, and a measure for evaluating outcomes",
+      "learningFocus": "Legislative organization, lawmaking, and oversight."
     },
     "10.4": {
       "id": "10.4",
@@ -533,167 +565,175 @@
           "title": "The Powers of the President",
           "slug": "the-powers-of-the-president",
           "essential": "How can we use credible sources and constitutional reasoning to investigate the powers of the president?",
-          "task": "Build a source-backed civic argument"
+          "task": "Identify one power in Article II. Use Youngstown to explain a limit on presidential action and which branch enforced it."
         },
         {
           "title": "Executive Departments and Federal Agencies",
           "slug": "executive-departments-and-federal-agencies",
           "essential": "How can we use credible sources and constitutional reasoning to investigate executive departments and federal agencies?",
-          "task": "Build a source-backed civic argument"
+          "task": "Compare the 2023 proposal with the 2024 final rule. Identify the agency and law behind the rule, and explain which record establishes the adopted requirements."
         },
         {
           "title": "Executive Orders and Constitutional Limits",
           "slug": "executive-orders-and-constitutional-limits",
           "essential": "How can we use credible sources and constitutional reasoning to investigate executive orders and constitutional limits?",
-          "task": "Build a source-backed civic argument"
+          "task": "Explain one action required by Executive Order 9981 and one limit established by Youngstown. Identify what evidence could show how the order was implemented."
         }
       ],
       "sources": [
         {
-          "label": "Document A · Constitution Article II",
-          "title": "Constitution Article II",
+          "label": "Document A · U.S. Constitution",
+          "title": "U.S. Constitution, Articles I and II",
           "creator": "Constitutional Convention",
           "date": "1787",
           "url": "https://www.archives.gov/founding-docs/constitution-transcript",
           "sourceUrl": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "sourceType": "Primary historical text",
-          "excerpt": "The Constitution specifies the presidency's executive role and powers including veto and commander-in-chief duties; statutory and judicial constraints also apply.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Article II vests federal executive power in the presidency, including executing laws, certain appointment and treaty roles, veto powers described in Article I, and commander-in-chief duties. Congress controls legislation and appropriations; courts hear legal challenges in appropriate cases. The president does not create ordinary federal statutes alone."
+          "sourceType": "Primary government record",
+          "excerpt": "Article II assigns executive power and duties to the president. Article I gives Congress lawmaking and appropriations powers.",
+          "limitation": "The text establishes the distribution of power. Application requires a specific act or dispute."
         },
         {
-          "label": "Document B · Federal Register: Executive Orders",
-          "title": "Federal Register: Executive Orders",
-          "creator": "Office of the Federal Register",
-          "date": "Historical and current records",
-          "url": "https://www.federalregister.gov/presidential-documents/executive-orders",
-          "sourceUrl": "https://www.federalregister.gov/presidential-documents/executive-orders",
-          "sourceType": "Official records portal / mixed document types",
-          "excerpt": "Executive orders are published presidential directives within asserted legal authority; they cannot override the Constitution or valid federal statutes.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Cabinet departments and agencies implement programs established by law, carry out enforcement and provide public services. Congress authorizes agency responsibilities and funds operations. Agencies may issue rules under delegated authority through procedures established by law; they do not possess unlimited power simply because they belong to the executive branch."
+          "label": "Document B · Youngstown Co. v. Sawyer",
+          "title": "Youngstown Co. v. Sawyer, 343 U.S. 579, majority opinion",
+          "creator": "U.S. Supreme Court",
+          "date": "1952",
+          "url": "https://www.govinfo.gov/app/details/USREPORTS-343/USREPORTS-343-579/context",
+          "sourceUrl": "https://www.govinfo.gov/app/details/USREPORTS-343/USREPORTS-343-579/context",
+          "sourceType": "Primary government record",
+          "excerpt": "The Court held that the president lacked authority to seize steel mills under the order at issue.",
+          "limitation": "The holding concerns the seizure and authority in this case."
         },
         {
-          "label": "Document C · Executive Branch",
-          "title": "Executive Branch",
-          "creator": "USAGov",
-          "date": "Modern reference",
-          "url": "https://www.usa.gov/branches-of-government",
-          "sourceUrl": "https://www.usa.gov/branches-of-government",
-          "sourceType": "Secondary institutional context",
-          "excerpt": "Federal executive agencies implement authorized programs; their rules and decisions remain subject to other governmental checks.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "An executive order directs federal executive operations under an asserted source of constitutional or statutory authority. Orders are recorded in the Federal Register; their legal reach depends on underlying powers and may be challenged in court. Orders cannot override the Constitution or repeal statutes passed by Congress."
+          "label": "Document C · DOJ web accessibility proposal",
+          "title": "DOJ web accessibility proposal, 88 FR 51948",
+          "creator": "U.S. Department of Justice",
+          "date": "August 4, 2023",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2023-08-04/html/2023-15823.htm",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2023-08-04/html/2023-15823.htm",
+          "sourceType": "Primary government record",
+          "excerpt": "The department proposed accessibility requirements for state and local government websites and apps under Title II of the ADA and invited comments.",
+          "limitation": "A proposal documents what was under consideration."
+        },
+        {
+          "label": "Document D · DOJ web accessibility final rule",
+          "title": "DOJ web accessibility final rule, 89 FR 31320",
+          "creator": "U.S. Department of Justice",
+          "date": "April 24, 2024",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-24/html/2024-07758.htm",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2024-04-24/html/2024-07758.htm",
+          "sourceType": "Primary government record",
+          "excerpt": "DOJ published a final rule setting a technical accessibility standard for covered state and local government web content and apps.",
+          "limitation": "This is the rule as published on that date. Later notices and evidence of compliance must be checked separately."
         }
       ],
       "questions": [
         {
-          "prompt": "A president announces a permanent new federal tax in a speech. What must be evaluated?",
+          "prompt": "Which branch receives executive power under Article II?",
           "choices": [
-            "Whether the speech is longer than a congressional debate.",
-            "Whether the president's announcement means courts no longer have jurisdiction.",
-            "Whether Congress enacted legal tax authority; a presidential speech alone is not a federal tax statute."
-          ],
-          "answer": 2,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "An agency posts a proposed regulation. Which conclusion follows?",
-          "choices": [
-            "Congress has lost all oversight authority for that agency.",
-            "The proposal begins or continues a rulemaking process; it is not necessarily a binding final rule.",
-            "The agency has amended the Constitution."
+            "Federal trial courts",
+            "The presidency",
+            "Congress"
           ],
           "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "Article II vests executive power in the president."
         },
         {
-          "prompt": "An executive order conflicts with a valid federal statute. Which assessment is strongest?",
+          "prompt": "What did the Court decide in Youngstown?",
           "choices": [
-            "An order cannot displace a valid statute; legal authority and judicial review are relevant.",
-            "Any executive order always prevails over congressional enactments.",
-            "An executive order is identical to a ratified constitutional amendment."
-          ],
-          "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A president directs an agency to act without mentioning a legal source of authority. What should a student check?",
-          "choices": [
-            "The Constitution or statute authorizing the action and any applicable limits.",
-            "Whether the president has appeared on a popular quiz.",
-            "Whether the announcement contains a national flag."
-          ],
-          "answer": 0,
-          "explain": "Executive authority must rest on legal sources."
-        },
-        {
-          "prompt": "Why does a Federal Register notice matter when analyzing an executive order?",
-          "choices": [
-            "It automatically changes every state statute.",
-            "It provides dated official text that can be compared with the underlying law.",
-            "It proves courts cannot review the order."
-          ],
-          "answer": 1,
-          "explain": "The published text is evidence of the directive, not its unlimited legality."
-        },
-        {
-          "prompt": "Congress declines to fund a proposed executive program. What does this illustrate?",
-          "choices": [
-            "The president's power to appropriate funds without law.",
-            "Federal courts' sole authority over budgets.",
-            "Congressional appropriations as a constraint on executive implementation."
+            "The Court could start a new steel company.",
+            "The president may enact statutes in a crisis.",
+            "The steel seizure lacked legal authority."
           ],
           "answer": 2,
-          "explain": "Appropriations are a legislative check."
+          "explain": "The holding concerned the seizure under the asserted authority."
+        },
+        {
+          "prompt": "What did the 2023 DOJ notice do?",
+          "choices": [
+            "Proposed a rule and invited comments",
+            "Announced an enacted statute",
+            "Recorded an appellate judgment"
+          ],
+          "answer": 0,
+          "explain": "The 2023 document is a proposed rule."
+        },
+        {
+          "prompt": "Which document contains the rule as adopted in 2024?",
+          "choices": [
+            "Document C",
+            "Document D",
+            "Document B"
+          ],
+          "answer": 1,
+          "explain": "Document D publishes the final rule."
+        },
+        {
+          "prompt": "Which record best establishes improvement in access after implementation?",
+          "choices": [
+            "Dated accessibility tests and user reports",
+            "A list of federal judges",
+            "A presidential election result"
+          ],
+          "answer": 0,
+          "explain": "Direct measures of access help evaluate outcomes."
+        },
+        {
+          "prompt": "What is the most relevant first step in evaluating an executive directive?",
+          "choices": [
+            "Determine how many agencies exist",
+            "Count news stories about it",
+            "Identify the authority cited for that directive"
+          ],
+          "answer": 2,
+          "explain": "Assessing the power requires the particular legal basis."
         }
       ],
       "matchingOptions": [
-        "Constitution Article II",
-        "Federal Register: Executive Orders",
-        "Executive Branch"
+        "Document A · U.S. Constitution",
+        "Document C · DOJ web accessibility proposal",
+        "Document B · Youngstown Co. v. Sawyer"
       ],
       "matchingPrompts": [
         {
-          "prompt": "Which original text is the basis for analyzing the president's enumerated responsibilities?",
+          "prompt": "Which record describes constitutional executive duties?",
           "answer": 0
         },
         {
-          "prompt": "Which official collection lets investigators compare dated presidential directives and their asserted authority?",
-          "answer": 1
+          "prompt": "Which record addresses the 1952 steel-mill seizure?",
+          "answer": 2
         },
         {
-          "prompt": "Which government reference identifies the functions of executive agencies?",
-          "answer": 2
+          "prompt": "Which record invited comment on proposed web accessibility requirements?",
+          "answer": 1
         }
       ],
-      "inquiryPrompt": "A president directs a federal agency to change a regulation. Which source of legal authority, publication stage, and checks determine whether the action is valid?",
+      "inquiryPrompt": "How would you evaluate an agency action?",
       "inquirySteps": [
-        "Identify the presidential power or legal delegation claimed for a specific executive action.",
-        "Read a dated executive-order or regulatory record and classify its status; do not treat a proposed rule as final.",
-        "Decide what Congress, the courts or affected members of the public could review, challenge or measure."
+        "Identify the agency, the document’s date, and its stage.",
+        "Explain the policy’s legal status and identify evidence of its effects.",
+        "Compare the stated authority, proposal, and final text."
       ],
       "inquiryAnswers": [
-        1,
         0,
-        2
+        2,
+        1
       ],
       "conclusions": [
-        "Article II gives the president responsibilities, but a presidential speech alone cannot enact a federal tax statute.",
-        "An agency's proposed rule is binding in every circumstance as soon as comments are invited.",
-        "Executive orders and administrative rules must have legal authority and are subject to appropriate review."
+        "Youngstown illustrates a judicial limit on a particular presidential action.",
+        "The 2023 proposal proves local websites met the final rule’s requirements.",
+        "The proposal and final rule document different stages of agency action."
       ],
       "conclusionKey": [
         true,
         false,
         true
       ],
-      "writing": "Evaluate a hypothetical executive directive and agency rule. Identify statutory authorization, rulemaking status, potential congressional checks and judicial review without claiming the president can legislate alone.",
+      "writing": "Write a memo explaining how the source of authority and the stage of a decision affect what the executive branch can do. Use Article II and Youngstown, then explain what changed between the Justice Department’s 2023 proposal and its 2024 final rule. Name evidence needed to evaluate implementation.",
       "challenge": "Civic Policy Lab: create a nonpartisan brief or mock hearing packet about The Executive Branch. Identify the decision-making body, make a sourced recommendation, compare at least two affected perspectives, and propose measurable outcomes.",
-      "standards": "Maryland American Government framework: unit-level inquiry and civics skills. Exact edition, indicators and alignment require separate verification.",
-      "framework": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-      "sourceAudit": "Three attributed linked records or official resources, with primary, secondary and collection status labeled per document. These are instructional summaries, not verified verbatim excerpts. Exact standards indicators and historical/legal quotations require source-level editorial confirmation.",
-      "sampleAnswer": "The president directs the executive branch, but executive power has constitutional and legal limits. Article II identifies the presidency's executive responsibilities; Congress has distinct authority to enact statutes and appropriate federal funds. An executive order may instruct agencies under existing authority, but it is not automatically a substitute for a law passed by Congress.\n\nThe Federal Register provides the dated text of executive orders. A student studying a disputed order should examine its stated constitutional or statutory basis, the agencies it directs and whether an existing statute authorizes the action. USAGov can help identify the department responsible for implementing a program.\n\nSupporters of a particular executive action may argue that rapid decisions are necessary. Speed can matter in administration, but urgency does not suspend constitutional boundaries. Courts may review a contested legal action when an appropriate case is brought, and Congress can examine or change the underlying statute.\n\nThe strongest recommendation therefore distinguishes political priorities from lawful powers. Government effectiveness should be evaluated using the exact directive, its legal authority, appropriations and evidence of its effects, not simply the public announcement."
+      "sourceAudit": "Read the dated documents in the evidence packet. Use the kind of evidence each source provides to support your answer.",
+      "sampleAnswer": "Article II assigns executive duties, including carrying out federal laws. The scope of a particular action depends on the powers the Constitution and laws assign.\n\nYoungstown illustrates a limit. The Court found no legal authority for the steel-mill seizure at issue, even though the president acted during a national crisis.\n\nThe Justice Department’s 2023 notice proposed an accessibility rule and invited comment. The 2024 final rule set requirements under Title II for covered public websites and apps.\n\nTo assess implementation I would compare dated accessibility checks and agency records. The published rule establishes requirements, while outcomes require evidence from affected services.",
+      "writingGuide": "a source-based response of about 3–5 developed paragraphs that explains your reasoning and identifies one limitation",
+      "learningFocus": "Executive authority, constitutional limits, and agency rulemaking."
     },
     "10.5": {
       "id": "10.5",
@@ -705,167 +745,175 @@
           "title": "Understanding the Federal Court System",
           "slug": "understanding-the-federal-court-system",
           "essential": "How can we use credible sources and constitutional reasoning to investigate understanding the federal court system?",
-          "task": "Build a source-backed civic argument"
+          "task": "Map a hypothetical federal civil case from trial through a possible appeal. Explain what an appeals panel would need from the trial record to address an alleged legal error."
         },
         {
           "title": "Judicial Review",
           "slug": "judicial-review",
           "essential": "How can we use credible sources and constitutional reasoning to investigate judicial review?",
-          "task": "Build a source-backed civic argument"
+          "task": "Explain why the Court did not issue the requested order in Marbury. Identify the conflict and explain how it illustrates judicial review."
         },
         {
           "title": "Landmark Supreme Court Decisions",
           "slug": "landmark-supreme-court-decisions",
           "essential": "How can we use credible sources and constitutional reasoning to investigate landmark supreme court decisions?",
-          "task": "Build a source-backed civic argument"
+          "task": "Compare the facts, rights, and holdings in Brown and Tinker. Name one fact you would check before using either decision in a new case."
         }
       ],
       "sources": [
         {
-          "label": "Document A · Constitution Article III",
-          "title": "Constitution Article III",
-          "creator": "Constitutional Convention",
-          "date": "1787",
-          "url": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "sourceUrl": "https://www.archives.gov/founding-docs/constitution-transcript",
-          "sourceType": "Primary historical text",
-          "excerpt": "Article III creates the Supreme Court and authorizes a federal judiciary; Congress establishes and structures lower federal courts.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "The Constitution creates a Supreme Court and authorizes Congress to establish lower federal courts. Federal district courts typically conduct trials and develop case records; courts of appeals review legal issues and lower-court decisions; the Supreme Court has appellate and limited original jurisdiction."
+          "label": "Document A · Court Role and Structure",
+          "title": "Court Role and Structure, trial and appellate courts",
+          "creator": "Administrative Office of the U.S. Courts",
+          "date": "Institutional overview",
+          "url": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure",
+          "sourceUrl": "https://www.uscourts.gov/about-federal-courts/court-role-and-structure",
+          "sourceType": "Official institutional explanation",
+          "excerpt": "District courts develop trial records. Appeals courts review lower-court proceedings for errors.",
+          "limitation": "Actual jurisdiction and appeal routes depend on the case."
         },
         {
           "label": "Document B · Marbury v. Madison",
-          "title": "Marbury v. Madison",
+          "title": "Marbury v. Madison, 5 U.S. 137, 173–180",
           "creator": "U.S. Supreme Court",
           "date": "1803",
-          "url": "https://supreme.justia.com/cases/federal/us/5/137/",
-          "sourceUrl": "https://supreme.justia.com/cases/federal/us/5/137/",
-          "sourceType": "Primary judicial opinion",
-          "excerpt": "Chief Justice Marshall's opinion is a foundational articulation of judicial review; the decision has a particular dispute and procedural context.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Judicial review is the power of courts, in cases properly before them, to evaluate whether governmental actions conflict with the Constitution. Marbury v. Madison (1803) famously articulated the Supreme Court's role in refusing to enforce unconstitutional federal law in the case before it."
+          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-5/pdf/USREPORTS-5-137.pdf",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-5/pdf/USREPORTS-5-137.pdf",
+          "sourceType": "Primary government record",
+          "excerpt": "The Court found that Congress could not expand the Court’s original jurisdiction beyond Article III.",
+          "limitation": "The opinion applies to a dispute over the requested order and the Court’s authority."
         },
         {
-          "label": "Document C · Supreme Court Landmarks",
-          "title": "Supreme Court Landmarks",
-          "creator": "Administrative Office of the U.S. Courts",
-          "date": "Modern reference",
-          "url": "https://www.uscourts.gov/about-federal-courts/educational-resources/supreme-court-landmarks",
-          "sourceUrl": "https://www.uscourts.gov/about-federal-courts/educational-resources/supreme-court-landmarks",
-          "sourceType": "Secondary institutional context",
-          "excerpt": "Case examples illustrate how facts, questions, holdings and later interpretations differ.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Landmark cases are best studied through facts, constitutional question, holding and consequences. Brown v. Board of Education (1954) rejected state-mandated racial segregation in public schools, while Tinker v. Des Moines (1969) addressed student political expression at school. These cases concern different rights and different contexts."
+          "label": "Document C · Brown v. Board of Education",
+          "title": "Brown v. Board of Education, 347 U.S. 483, 493–495",
+          "creator": "U.S. Supreme Court",
+          "date": "1954",
+          "url": "https://www.govinfo.gov/app/details/USREPORTS-347/USREPORTS-347-483",
+          "sourceUrl": "https://www.govinfo.gov/app/details/USREPORTS-347/USREPORTS-347-483",
+          "sourceType": "Primary government record",
+          "excerpt": "The Court held that state-imposed racial segregation in public education violates the Equal Protection Clause.",
+          "limitation": "The 1954 opinion establishes the holding. Implementation requires later records."
+        },
+        {
+          "label": "Document D · Tinker v. Des Moines",
+          "title": "Tinker v. Des Moines, 393 U.S. 503, 505–514",
+          "creator": "U.S. Supreme Court",
+          "date": "1969",
+          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-393/pdf/USREPORTS-393-503.pdf",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-393/pdf/USREPORTS-393-503.pdf",
+          "sourceType": "Primary government record",
+          "excerpt": "The Court protected students’ wearing of protest armbands in the circumstances of the case.",
+          "limitation": "The opinion examines the nature of the expression and evidence of disruption in a public school."
         }
       ],
       "questions": [
         {
-          "prompt": "A witness disputes facts in a federal case. Which court ordinarily hears testimony and develops a trial record?",
+          "prompt": "Which court usually develops a federal civil trial record?",
           "choices": [
-            "A congressional committee acting as the final criminal court.",
-            "A federal district court with jurisdiction.",
-            "The Supreme Court in every case."
-          ],
-          "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A court rules a statute unconstitutional in a properly presented case. What principle does this illustrate?",
-          "choices": [
-            "Judicial review, subject to jurisdiction and constitutional reasoning.",
-            "The court's authority to amend Article V on its own.",
-            "The president's power to nullify any judicial decision."
+            "A federal district court",
+            "A federal appellate panel",
+            "The Senate"
           ],
           "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "District courts normally conduct federal trials."
         },
         {
-          "prompt": "A student claims Tinker means schools may never regulate student expression. What should the student do?",
+          "prompt": "What does an appellate court normally review?",
           "choices": [
-            "Rely on the word freedom without reading the opinion.",
-            "Apply Brown's school-segregation holding as the direct rule on every speech issue.",
-            "Read the case holding and circumstances, including the substantial-disruption standard and later relevant decisions."
+            "A new election",
+            "New laws it writes for Congress",
+            "The existing record and alleged errors"
           ],
           "answer": 2,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "An appeal ordinarily uses the existing record."
         },
         {
-          "prompt": "A student cites a Supreme Court ruling but ignores what question the Court decided. What should be reviewed?",
+          "prompt": "What constitutional provision controlled the jurisdiction issue in Marbury?",
           "choices": [
-            "Whether an unrelated statute is popular.",
-            "The case's holding, facts, procedural posture and relevant constitutional rule.",
-            "Only which justice wrote the longest opinion."
+            "Article I on taxes",
+            "Article III",
+            "The First Amendment"
           ],
           "answer": 1,
-          "explain": "Case analysis requires the holding in context."
+          "explain": "The issue concerned the Court’s original jurisdiction."
         },
         {
-          "prompt": "A dispute falls outside the federal courts' jurisdiction. Which statement is accurate?",
+          "prompt": "Which issue was central in Brown?",
           "choices": [
-            "Federal courts can always decide any political question.",
-            "Jurisdictional rules limit which disputes may be heard in federal court.",
-            "All disputes must begin at the Supreme Court."
+            "Presidential appointments",
+            "Voting age",
+            "Equal protection in public education"
           ],
-          "answer": 1,
-          "explain": "Federal courts have defined jurisdiction."
+          "answer": 2,
+          "explain": "The opinion addresses state-imposed racial segregation in public education."
         },
         {
-          "prompt": "Which distinction is accurate about trial and appellate courts?",
+          "prompt": "Which question fits the facts in Tinker?",
           "choices": [
-            "Appeals courts decide all facts through new witness trials as a rule.",
-            "District courts generally develop trial records; appellate courts review decisions through applicable review standards.",
-            "Trial courts never evaluate evidence."
+            "What evidence supported the school’s restriction on the armbands?",
+            "How are federal judges nominated?",
+            "Who apportions House seats?"
+          ],
+          "answer": 0,
+          "explain": "The opinion considered student expression and the school’s justification."
+        },
+        {
+          "prompt": "What should you compare before applying an earlier ruling?",
+          "choices": [
+            "The length of each opinion",
+            "The material facts and legal questions",
+            "The authors’ ages"
           ],
           "answer": 1,
-          "explain": "The levels serve different procedural purposes."
+          "explain": "Similar facts and legal issues help determine whether precedent is relevant."
         }
       ],
       "matchingOptions": [
-        "Constitution Article III",
-        "Marbury v. Madison",
-        "Supreme Court Landmarks"
+        "Document A · Court Role and Structure",
+        "Document C · Brown v. Board of Education",
+        "Document B · Marbury v. Madison"
       ],
       "matchingPrompts": [
         {
-          "prompt": "Which constitutional text establishes the federal judicial branch?",
+          "prompt": "Which source describes trial and appellate roles?",
           "answer": 0
         },
         {
-          "prompt": "Which judicial opinion is used to explain judicial review of federal law?",
-          "answer": 1
+          "prompt": "Which record addresses original jurisdiction and judicial review?",
+          "answer": 2
         },
         {
-          "prompt": "Which court-system resource summarizes how landmark rulings apply in distinct factual settings?",
-          "answer": 2
+          "prompt": "Which ruling rejects state-mandated segregation in public schools?",
+          "answer": 1
         }
       ],
-      "inquiryPrompt": "Two court cases involve public schools but different rights and facts. How should students trace the holding, lower-court record, and appellate jurisdiction before citing precedent?",
+      "inquiryPrompt": "How do you decide whether a precedent fits another case?",
       "inquirySteps": [
-        "Read the facts and jurisdiction of a selected court case before interpreting the ruling.",
-        "Use Marbury or another named opinion to distinguish what the court held from broad statements about judges.",
-        "Apply the holding to the scenario, identifying any factual difference that might limit the analogy."
+        "Identify the government action and right at issue.",
+        "Compare the facts, legal issue, and holding with the new dispute.",
+        "Explain which reasoning may apply and what fact remains uncertain."
       ],
       "inquiryAnswers": [
-        1,
         0,
+        1,
         2
       ],
       "conclusions": [
-        "An appellate court normally hears every witness again and starts a case from the beginning.",
-        "Marbury v. Madison concerns judicial review; courts still require jurisdiction and a properly presented legal controversy.",
-        "Tinker and Brown addressed different school-related constitutional questions and cannot be used interchangeably."
+        "In Marbury, the Court applied Article III to limit its own original jurisdiction.",
+        "A federal appeal ordinarily uses the existing case record.",
+        "Brown and Tinker apply the same constitutional clause because both concern schools."
       ],
       "conclusionKey": [
-        false,
         true,
-        true
+        true,
+        false
       ],
-      "writing": "Select a properly attributed federal judicial decision and explain the facts, legal question, holding, court level, limitations and why a different case might require different reasoning.",
+      "writing": "Write a case comparison for a classmate. Explain where a federal trial record is developed, how Marbury illustrates judicial review, and why Brown and Tinker call for different factual and constitutional questions. Identify one fact you would need before applying one case to a new school dispute.",
       "challenge": "Civic Policy Lab: create a nonpartisan brief or mock hearing packet about The Judicial Branch. Identify the decision-making body, make a sourced recommendation, compare at least two affected perspectives, and propose measurable outcomes.",
-      "standards": "Maryland American Government framework: unit-level inquiry and civics skills. Exact edition, indicators and alignment require separate verification.",
-      "framework": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-      "sourceAudit": "Three attributed linked records or official resources, with primary, secondary and collection status labeled per document. These are instructional summaries, not verified verbatim excerpts. Exact standards indicators and historical/legal quotations require source-level editorial confirmation.",
-      "sampleAnswer": "Federal courts resolve cases under the Constitution and laws within their jurisdiction. Article III establishes the Supreme Court; Congress also created lower federal courts. Trial and appellate courts perform different roles, and judicial review addresses whether government action conflicts with higher law.\n\nMarbury v. Madison (1803) is important to the history of judicial review, but the opinion arose from a particular dispute. A student should identify the actual issue decided rather than conclude judges may rewrite constitutional text whenever they disagree with an elected official.\n\nBrown v. Board of Education (1954) addressed state-imposed racial segregation in public schools. Tinker v. Des Moines (1969) addressed student political expression at school. Both are landmark decisions, yet their facts, rights and legal standards differ and should not be treated as interchangeable.\n\nA critic may worry that judicial review gives unelected judges substantial authority. That concern can be evaluated against the constitutional design, legal reasoning, precedents and constraints of jurisdiction. A sound case brief separates the legal holding from its later social effects."
+      "sourceAudit": "Read the dated documents in the evidence packet. Use the kind of evidence each source provides to support your answer.",
+      "sampleAnswer": "A district court develops a trial record. An appellate court usually reviews the existing record to decide whether legal error affected the lower court’s decision.\n\nMarbury addressed whether the Supreme Court could hear a particular request first. The justices treated Article III as controlling when the statute conflicted with its limits.\n\nBrown examined state-mandated racial segregation under equal protection. Tinker examined public-school restrictions on student political expression. Their shared school setting does not answer which constitutional protection applies.\n\nFor a later speech dispute I would check what students did and the school’s evidence of interference with its work. This fact matters to whether the situation resembles Tinker.",
+      "writingGuide": "a source-based response of about 3–5 developed paragraphs that explains your reasoning and identifies one limitation",
+      "learningFocus": "Trial and appellate roles, judicial review, and precedents in context."
     },
     "10.6": {
       "id": "10.6",
@@ -877,173 +925,181 @@
           "title": "The Bill of Rights",
           "slug": "the-bill-of-rights",
           "essential": "How can we use credible sources and constitutional reasoning to investigate the bill of rights?",
-          "task": "Build a source-backed civic argument"
+          "task": "Choose a First Amendment protection and use Tinker to explain one way courts apply it when a local public school acts."
         },
         {
           "title": "Freedom of Speech and Religion",
           "slug": "freedom-of-speech-and-religion",
           "essential": "How can we use credible sources and constitutional reasoning to investigate freedom of speech and religion?",
-          "task": "Build a source-backed civic argument"
+          "task": "Compare a student wearing a protest armband with an administrator directing a school prayer. Use Tinker and Engel to explain the two constitutional issues."
         },
         {
           "title": "Due Process and Equal Protection",
           "slug": "due-process-and-equal-protection",
           "essential": "How can we use credible sources and constitutional reasoning to investigate due process and equal protection?",
-          "task": "Build a source-backed civic argument"
+          "task": "Explain which clause you would examine for the permit suspension and which governed Brown. State one fact about the permit decision you would need."
         },
         {
           "title": "Civil Rights Through Constitutional Change",
           "slug": "civil-rights-through-constitutional-change",
           "essential": "How can we use credible sources and constitutional reasoning to investigate civil rights through constitutional change?",
-          "task": "Build a source-backed civic argument"
+          "task": "Summarize one change made by each Reconstruction Amendment. Use the Voting Rights Act to explain why a constitutional protection still needed enforcement."
         }
       ],
       "sources": [
         {
           "label": "Document A · Bill of Rights",
-          "title": "Bill of Rights",
-          "creator": "U.S. Congress / ratifying states",
+          "title": "Bill of Rights, First and Fifth Amendments",
+          "creator": "U.S. Congress and ratifying states",
           "date": "1791",
           "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
           "sourceUrl": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
-          "sourceType": "Primary historical text",
-          "excerpt": "The First Amendment protects speech, religion, press, petition and peaceful assembly; most Bill of Rights protections also apply to states through later doctrine.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "The first ten amendments, ratified in 1791, protect important liberties and set limits on federal governmental power. They address religious practice, expression, criminal procedure, privacy-related protections, jury rights and other issues. Most of these protections later became applicable to states through interpretation of the Fourteenth Amendment."
+          "sourceType": "Primary government record",
+          "excerpt": "The First Amendment protects freedoms including speech, religion and petition. The Fifth Amendment protects due process against federal action.",
+          "limitation": "The original text and later court decisions answer different questions about which governments are bound."
         },
         {
-          "label": "Document B · Fourteenth Amendment",
-          "title": "Fourteenth Amendment",
-          "creator": "U.S. Congress / ratifying states",
-          "date": "1868",
-          "url": "https://www.archives.gov/milestone-documents/14th-amendment",
-          "sourceUrl": "https://www.archives.gov/milestone-documents/14th-amendment",
-          "sourceType": "Primary historical text",
-          "excerpt": "Due process and equal protection constrain state government; rights disputes often require examining government action and relevant case law.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "The First Amendment protects free speech and religious exercise while prohibiting governmental establishment of religion. These protections apply to governmental conduct, not every action by a private individual. Specific contexts, such as public schools or public employment, can involve legal standards shaped by court decisions."
+          "label": "Document B · Constitutional amendments",
+          "title": "Constitutional amendments, Amendments XII–XV",
+          "creator": "U.S. Congress and ratifying states",
+          "date": "1804 and 1865–1870",
+          "url": "https://www.archives.gov/founding-docs/amendments-11-27",
+          "sourceUrl": "https://www.archives.gov/founding-docs/amendments-11-27",
+          "sourceType": "Primary government record",
+          "excerpt": "The Twelfth Amendment provides separate electoral ballots for president and vice president. Amendments XIII–XV address slavery, citizenship and legal protections, and race-based voting discrimination.",
+          "limitation": "Text establishes legal rules. Implementation and enforcement need other records."
         },
         {
-          "label": "Document C · Tinker v. Des Moines",
-          "title": "Tinker v. Des Moines",
+          "label": "Document C · Engel v. Vitale",
+          "title": "Engel v. Vitale, 370 U.S. 421, 424–430",
           "creator": "U.S. Supreme Court",
-          "date": "1969",
-          "url": "https://supreme.justia.com/cases/federal/us/393/503/",
-          "sourceUrl": "https://supreme.justia.com/cases/federal/us/393/503/",
-          "sourceType": "Primary judicial opinion",
-          "excerpt": "The Court protected student expression in a particular public-school context; later student-speech cases and school circumstances must be distinguished.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "The Fifth and Fourteenth Amendments contain due-process guarantees, while the Fourteenth Amendment also prohibits states from denying equal protection of the laws. Due process concerns fair legal procedures and, in particular contexts, substantive limits; equal protection concerns government's unequal treatment under constitutional standards."
+          "date": "1962",
+          "url": "https://www.govinfo.gov/content/pkg/USREPORTS-370/pdf/USREPORTS-370-421.pdf",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/USREPORTS-370/pdf/USREPORTS-370-421.pdf",
+          "sourceType": "Primary government record",
+          "excerpt": "The Court held that state officials could not compose a prayer for use in public schools as part of a school-sponsored program.",
+          "limitation": "The decision concerns government sponsorship in that setting."
+        },
+        {
+          "label": "Document D · Voting Rights Act of 1965",
+          "title": "Voting Rights Act of 1965, §§2 and 4 as enacted",
+          "creator": "U.S. Congress",
+          "date": "1965",
+          "url": "https://www.archives.gov/milestone-documents/voting-rights-act",
+          "sourceUrl": "https://www.archives.gov/milestone-documents/voting-rights-act",
+          "sourceType": "Primary government record",
+          "excerpt": "The statute provided mechanisms to enforce voting rights and address discriminatory practices.",
+          "limitation": "The 1965 statute shows what Congress enacted at the time."
         }
       ],
       "questions": [
         {
-          "prompt": "A government action raises a possible First Amendment issue. Which starting evidence is most useful?",
+          "prompt": "Which amendment contains the protections for speech and religious exercise?",
           "choices": [
-            "The text of the relevant amendment and cases governing the particular type of government action.",
-            "A student's personal view alone.",
-            "The number of words in the Bill of Rights."
-          ],
-          "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A student expresses a political view peacefully at a public school. Which analysis is most appropriate?",
-          "choices": [
-            "Assume all school rules are unconstitutional.",
-            "Assume students lose all constitutional protection at school.",
-            "Check whether the school restriction is supported by relevant student-speech law and the actual facts."
+            "Twelfth",
+            "Tenth",
+            "First"
           ],
           "answer": 2,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The First Amendment protects both freedoms."
         },
         {
-          "prompt": "A public agency removes a benefit without notice or a meaningful opportunity to respond. Which legal concern is most directly raised?",
+          "prompt": "What feature of Engel made government action central?",
           "choices": [
-            "A presidential veto of an agency decision.",
-            "Procedural due process, depending on the protected interest and applicable rules.",
-            "The requirement that all laws use identical language."
+            "The prayer was spoken privately at home.",
+            "State officials composed the prayer for a public-school program.",
+            "The dispute concerned an election."
           ],
           "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The case involved a prayer sponsored through government action."
         },
         {
-          "prompt": "A rights amendment is ratified but discrimination continues. Which conclusion is historically sound?",
+          "prompt": "Which protection addresses a state’s denial of equal protection?",
           "choices": [
-            "Legal guarantees can reshape rights even when enforcement and access remain contested.",
-            "An unenforced right has no legal importance.",
-            "A constitutional amendment automatically changes every practice immediately."
+            "The Fourteenth Amendment",
+            "The Presidential Oath",
+            "The Origination Clause"
           ],
           "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The Equal Protection Clause applies to states."
         },
         {
-          "prompt": "A school restricts political armbands but cannot show disruption. Which source would most directly help analyze the issue?",
+          "prompt": "Which amendment directly bars race-based denial of voting rights?",
           "choices": [
-            "A state sales-tax chart.",
-            "The presidential veto clause.",
-            "Tinker v. Des Moines and its specific public-school speech context."
+            "Seventeenth",
+            "Third",
+            "Fifteenth"
           ],
           "answer": 2,
-          "explain": "Tinker is relevant to student political expression."
+          "explain": "The Fifteenth Amendment addresses voting discrimination on account of race, color, or previous condition of servitude."
         },
         {
-          "prompt": "A government rule treats similarly situated people differently. Which constitutional provision may be implicated?",
+          "prompt": "What difference does the Voting Rights Act illustrate?",
           "choices": [
-            "Article I's term length for senators.",
-            "The treaty-making clause alone.",
-            "The Fourteenth Amendment's Equal Protection Clause, with the relevant legal standards."
+            "Congress can create enforcement tools through legislation.",
+            "The statutory date changes the date of ratification.",
+            "A judge can enact a statute alone."
           ],
-          "answer": 2,
-          "explain": "Equal protection may apply to governmental classifications."
+          "answer": 0,
+          "explain": "The Act was a federal statute enforcing voting rights."
+        },
+        {
+          "prompt": "Which evidence would best show a change in access to the polls?",
+          "choices": [
+            "An unverified slogan",
+            "Dated registration and enforcement records",
+            "The title of a school policy"
+          ],
+          "answer": 1,
+          "explain": "Implementation requires evidence about access and enforcement."
         }
       ],
       "matchingOptions": [
-        "Bill of Rights",
-        "Fourteenth Amendment",
-        "Tinker v. Des Moines"
+        "Document C · Engel v. Vitale",
+        "Document B · Constitutional amendments",
+        "Document A · Bill of Rights"
       ],
       "matchingPrompts": [
         {
-          "prompt": "Which ratified amendments protect expression and other liberties from federal encroachment?",
-          "answer": 0
+          "prompt": "Which source states the First Amendment’s protections?",
+          "answer": 2
         },
         {
-          "prompt": "Which amendment directly provides equal protection and due process constraints on state government?",
+          "prompt": "Which source contains the Fifteenth Amendment?",
           "answer": 1
         },
         {
-          "prompt": "Which Supreme Court opinion concerns student political expression in a public-school setting?",
-          "answer": 2
+          "prompt": "Which opinion considers a government-sponsored prayer in public schools?",
+          "answer": 0
         }
       ],
-      "inquiryPrompt": "A public school restricts student expression while a state agency denies a benefit without a hearing. How do the First and Fourteenth Amendments frame the distinct issues?",
+      "inquiryPrompt": "How do you analyze a claim about a constitutional protection?",
       "inquirySteps": [
-        "Identify which government action raises speech, religion, due-process or equal-protection questions.",
-        "Use the relevant amendment and Tinker or another controlling case without assuming every right uses the same legal standard.",
-        "Explain one likely protected interest and one factual/legal limitation requiring further research."
+        "Identify the government actor and the protection at issue.",
+        "Compare the rule with the facts and suitable enforcement records.",
+        "Explain the evidence supporting the claim and one unresolved question."
       ],
       "inquiryAnswers": [
-        1,
         0,
+        1,
         2
       ],
       "conclusions": [
-        "The First Amendment includes speech and religion protections, but specific disputes depend on the type of government action.",
-        "The Fourteenth Amendment constrains state government through due process and equal protection provisions.",
-        "The text of a rights amendment proves that discriminatory enforcement ended immediately everywhere."
+        "The Fifteenth Amendment’s ratification by itself shows all voting barriers immediately ended.",
+        "Government sponsorship was important to the question in Engel.",
+        "A statute can supply enforcement tools for a constitutional voting protection."
       ],
       "conclusionKey": [
+        false,
         true,
-        true,
-        false
+        true
       ],
-      "writing": "Analyze a realistic civil-liberties scenario by specifying the government actor, constitutional clause, applicable case law, a competing lawful interest and facts still needed.",
+      "writing": "Compare a hypothetical public-school prayer directed by an administrator with a state practice that blocks citizens from voting on account of race. Identify the relevant constitutional rules and use Engel and the Voting Rights Act to show how courts and Congress can enforce protections. Explain one fact you would verify in each scenario.",
       "challenge": "Civic Policy Lab: create a nonpartisan brief or mock hearing packet about Civil Rights and Liberties. Identify the decision-making body, make a sourced recommendation, compare at least two affected perspectives, and propose measurable outcomes.",
-      "standards": "Maryland American Government framework: unit-level inquiry and civics skills. Exact edition, indicators and alignment require separate verification.",
-      "framework": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-      "sourceAudit": "Three attributed linked records or official resources, with primary, secondary and collection status labeled per document. These are instructional summaries, not verified verbatim excerpts. Exact standards indicators and historical/legal quotations require source-level editorial confirmation.",
-      "sampleAnswer": "Constitutional liberties and civil rights create limits on government action and rules for equal treatment. The Bill of Rights contains protections for speech, religion and legal process. The Fourteenth Amendment added important constraints on state government, including due process and equal protection.\n\nImagine a public-school student disciplined for peaceful political expression. Tinker v. Des Moines is relevant because it addressed student speech in a public-school setting. The case's facts and legal standard matter; it does not mean every kind of student expression is immune from all school rules.\n\nA critic might argue that order and safety require administrators to restrict some conduct. Government does have legitimate responsibilities, but restrictions need to be analyzed under the appropriate law and circumstances. The same careful reasoning applies to procedural fairness and government classifications under the Fourteenth Amendment.\n\nTherefore, a civic argument should not merely invoke the word freedom. It should identify who acted, what constitutional right is implicated, which rule applies, and what evidence would establish a violation or justified limitation. The model is reasoned legal analysis, not an automatic verdict."
+      "sourceAudit": "Read the dated documents in the evidence packet. Use the kind of evidence each source provides to support your answer.",
+      "sampleAnswer": "An administrator directing a school prayer raises a question under the First Amendment. Engel dealt with government sponsorship of a school prayer, so the identity of the speaker and the school’s role matter.\n\nThe Fifteenth Amendment prohibits denial or abridgment of voting rights on account of race. The Voting Rights Act supplied statutory tools to address discriminatory voting practices.\n\nEngel shows a court reviewing an official practice. The Voting Rights Act shows Congress enacting enforcement rules. Both records help identify legal authority but answer different kinds of questions.\n\nI would check who created and directed the prayer and what policy the school adopted. For voting I would examine the text of the state requirement, registration data, and documented treatment of voters.",
+      "writingGuide": "a source-based response of about 3–5 developed paragraphs that explains your reasoning and identifies one limitation",
+      "learningFocus": "Civil liberties, equal protection, and enforcement of voting rights."
     },
     "10.7": {
       "id": "10.7",
@@ -1055,173 +1111,181 @@
           "title": "How American Elections Work",
           "slug": "how-american-elections-work",
           "essential": "How can we use credible sources and constitutional reasoning to investigate how american elections work?",
-          "task": "Build a source-backed civic argument"
+          "task": "Explain one difference between open and closed primaries. Compare the problem in 1800 with the outcome in 2000, then evaluate the electoral system using a criterion such as a clear winner or alignment with the national vote."
         },
         {
           "title": "Political Parties and Interest Groups",
           "slug": "political-parties-and-interest-groups",
           "essential": "How can we use credible sources and constitutional reasoning to investigate political parties and interest groups?",
-          "task": "Build a source-backed civic argument"
+          "task": "Compare a party nomination activity with one disclosure record linked here. Explain what the reported expenditure can establish and how you would test whether it influenced voters."
         },
         {
           "title": "Media Literacy and Political Information",
           "slug": "media-literacy-and-political-information",
           "essential": "How can we use credible sources and constitutional reasoning to investigate media literacy and political information?",
-          "task": "Build a source-backed civic argument"
+          "task": "Explain what is misleading about the hypothetical graphic. Correct it with a date and a statement that accurately describes both measures."
         },
         {
           "title": "Citizen Participation Beyond Voting",
           "slug": "citizen-participation-beyond-voting",
           "essential": "How can we use credible sources and constitutional reasoning to investigate citizen participation beyond voting?",
-          "task": "Build a source-backed civic argument"
+          "task": "Draft two sentences of testimony requesting review of a crosswalk. Identify the relevant local authority, one useful data source, and one fact you still need."
         }
       ],
       "sources": [
         {
-          "label": "Document A · Twelfth Amendment",
-          "title": "Twelfth Amendment: revised presidential and vice-presidential elector voting",
-          "creator": "United States Congress and ratifying states",
-          "date": "Ratified 1804",
+          "label": "Document A · Electoral College returns for 1800",
+          "title": "Electoral College returns for 1800",
+          "creator": "National Archives",
+          "date": "1800 election",
+          "url": "https://www.archives.gov/electoral-college/1800",
+          "sourceUrl": "https://www.archives.gov/electoral-college/1800",
+          "sourceType": "Official historical tally",
+          "excerpt": "Jefferson and Burr tied at 73 electoral votes under the original system. The House selected Jefferson.",
+          "limitation": "The returns document the electoral result and how that contest was resolved."
+        },
+        {
+          "label": "Document B · Constitutional amendments",
+          "title": "Constitutional amendments, Amendments XII–XV",
+          "creator": "U.S. Congress and ratifying states",
+          "date": "1804 and 1865–1870",
           "url": "https://www.archives.gov/founding-docs/amendments-11-27",
           "sourceUrl": "https://www.archives.gov/founding-docs/amendments-11-27",
-          "sourceType": "Primary constitutional amendment",
-          "excerpt": "The Twelfth Amendment revised the Electoral College balloting procedures for president and vice president; Article II provides related founding constitutional structure.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "The original Article II presidential electoral system was modified by the Twelfth Amendment. The base Constitution and later amendment must be examined as separate documents."
+          "sourceType": "Primary government record",
+          "excerpt": "The Twelfth Amendment provides separate electoral ballots for president and vice president. Amendments XIII–XV address slavery, citizenship and legal protections, and race-based voting discrimination.",
+          "limitation": "Text establishes legal rules. Implementation and enforcement need other records."
         },
         {
-          "label": "Document B · Voting Rights Act",
-          "title": "Voting Rights Act",
-          "creator": "U.S. Congress",
-          "date": "1965",
-          "url": "https://www.archives.gov/milestone-documents/voting-rights-act",
-          "sourceUrl": "https://www.archives.gov/milestone-documents/voting-rights-act",
-          "sourceType": "Primary historical text",
-          "excerpt": "Federal voting-rights protections responded to discrimination; effects and contemporary law require dated evidence.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Political parties organize candidates, campaign messages and legislative coalitions. Interest groups seek to influence policy through advocacy, education, lobbying and sometimes election-related activities. Parties and groups are not branches of government, and their internal priorities may change over time."
+          "label": "Document C · Electoral College returns for 2000",
+          "title": "Electoral College returns for 2000",
+          "creator": "National Archives",
+          "date": "2000 election",
+          "url": "https://www.archives.gov/electoral-college/2000",
+          "sourceUrl": "https://www.archives.gov/electoral-college/2000",
+          "sourceType": "Official historical tally",
+          "excerpt": "Bush received a majority of electoral votes while Gore received more popular votes nationally.",
+          "limitation": "Electoral totals and national popular vote totals measure different things."
         },
         {
-          "label": "Document C · Federal Election Commission",
-          "title": "Federal Election Commission",
+          "label": "Document D · Federal Elections 2000",
+          "title": "Federal Elections 2000, presidential returns",
           "creator": "Federal Election Commission",
-          "date": "Modern reference",
-          "url": "https://www.fec.gov/introduction-campaign-finance/",
-          "sourceUrl": "https://www.fec.gov/introduction-campaign-finance/",
-          "sourceType": "Secondary institutional context",
-          "excerpt": "Campaign finance disclosures explain some funding; they do not reveal every form of influence or guarantee impartial information.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Political information appears in reporting, official records, advocacy, advertisements, satire and personal posts. Different genres have different purposes. A headline can summarize facts accurately or omit essential context; a viral image may be authentic yet miscaptioned."
+          "date": "2000 election",
+          "url": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/federal-elections-2000/president2000/",
+          "sourceUrl": "https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/federal-elections-2000/president2000/",
+          "sourceType": "Official statistical compilation",
+          "excerpt": "The FEC compiles popular-vote returns by state.",
+          "limitation": "Totals establish reported results for a particular election. They do not establish why people voted as they did."
         }
       ],
       "questions": [
         {
-          "prompt": "A website gives conflicting registration deadlines. Which action is most responsible?",
+          "prompt": "What do the 1800 returns show?",
           "choices": [
-            "Choose the date shared most often on social media.",
-            "Treat a historical deadline as applicable to every election.",
-            "Check the appropriate official state or local election authority for current rules."
-          ],
-          "answer": 2,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A group funds advertisements for a proposal. What can this establish without further evidence?",
-          "choices": [
-            "Every voter exposed to the advertisement changed opinions.",
-            "The group devoted resources to advocacy; its actual effect on votes requires additional evidence.",
-            "The proposal must have become law."
+            "A direct national runoff",
+            "A tie between Jefferson and Burr",
+            "A Senate tie between two justices"
           ],
           "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The returns show 73 electoral votes for each candidate."
         },
         {
-          "prompt": "A viral chart claims a new law doubled crime overnight. What should the learner check?",
+          "prompt": "What change did the Twelfth Amendment make?",
           "choices": [
-            "The original dataset, definitions, date range, denominator and whether the law was in effect.",
-            "Only how many times the chart was shared.",
-            "Whether the chart uses red or blue colors."
+            "It required separate ballots for president and vice president.",
+            "It set the voting age at 18.",
+            "It abolished state involvement."
           ],
           "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The amendment separated the offices on electoral ballots."
         },
         {
-          "prompt": "A neighborhood group wants safer crosswalks. Which is the most effective initial civic plan?",
+          "prompt": "Which record best verifies national popular vote totals in 2000?",
           "choices": [
-            "Send anonymous accusations without identifying an intersection.",
-            "Assume only national government can address road design.",
-            "Collect location-specific safety evidence and identify the public agency responsible before proposing action."
+            "A city budget",
+            "The original presidential oath",
+            "The FEC’s presidential returns"
           ],
           "answer": 2,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The FEC compilation reports popular voting returns."
         },
         {
-          "prompt": "Two campaign charts show different conclusions from the same dataset. What should be checked?",
+          "prompt": "How did the two measures differ in 2000?",
           "choices": [
-            "Which campaign shared the chart first.",
-            "Whether the charts use identical colors.",
-            "Scale, axes, time period, population and original dataset."
+            "Gore won the electoral majority.",
+            "Bush won an electoral majority while Gore received more popular votes.",
+            "Both measures counted the same individual electors."
+          ],
+          "answer": 1,
+          "explain": "The official electoral returns and popular returns distinguish the results."
+        },
+        {
+          "prompt": "How do open and closed primary rules generally differ?",
+          "choices": [
+            "They use separate national electoral ballots.",
+            "They choose whether courts hear appeals.",
+            "They set different participation rules for voters by party affiliation."
           ],
           "answer": 2,
-          "explain": "Visual display choices can distort comparisons."
+          "explain": "The rules govern who can take part in a party’s primary."
         },
         {
-          "prompt": "A source claims a bill will change every voter's eligibility next week. What should students verify?",
+          "prompt": "What can one reported independent expenditure establish?",
           "choices": [
-            "Whether the proposal became law, what it actually says and which election authority administers it.",
-            "Whether the claim is repeated by a celebrity.",
-            "How often it appears in online advertisements."
+            "Who reported spending and how much",
+            "Why a candidate won",
+            "How every voter reacted"
           ],
           "answer": 0,
-          "explain": "Bills are not automatically enacted and legal specifics matter."
+          "explain": "A disclosure can establish details of reported spending."
         }
       ],
       "matchingOptions": [
-        "Constitution Article II / Twelfth Amendment",
-        "Voting Rights Act",
-        "Federal Election Commission"
+        "Document B · Constitutional amendments",
+        "Document A · Electoral College returns for 1800",
+        "Document C · Electoral College returns for 2000"
       ],
       "matchingPrompts": [
         {
-          "prompt": "Which ratified amendment revised the Electoral College's voting method for president and vice president?",
-          "answer": 0
-        },
-        {
-          "prompt": "Which federal statute provides a record of action against racial voting discrimination?",
+          "prompt": "Which record documents the Jefferson–Burr tie?",
           "answer": 1
         },
         {
-          "prompt": "Which official agency's records help investigate campaign financing and disclosure?",
+          "prompt": "Which document provides separate electoral ballots for the two offices?",
+          "answer": 0
+        },
+        {
+          "prompt": "Which document lists the state-by-state electoral outcome in 2000?",
           "answer": 2
         }
       ],
-      "inquiryPrompt": "Residents receive conflicting voting information and see a viral campaign claim. Which official election records and independent data would resolve each question?",
+      "inquiryPrompt": "How would you verify a headline about an election result?",
       "inquirySteps": [
-        "Consult the Twelfth Amendment for Electoral College rules and the responsible state election authority for current procedures.",
-        "Use a Federal Election Commission record or Voting Rights Act provision to test a distinct campaign or voting-rights claim.",
-        "Explain why a dated official record is stronger evidence than an unattributed post, without overstating what the record proves."
+        "Compare official records and identify what each counts.",
+        "Explain what the returns support and which claim needs more evidence.",
+        "Identify the election year, jurisdiction, and measure in the claim."
       ],
       "inquiryAnswers": [
         1,
-        0,
-        2
+        2,
+        0
       ],
       "conclusions": [
-        "Official state or local election authorities are the appropriate starting point for current registration and voting procedures.",
-        "A viral election graphic that omits its date and denominator is automatically reliable if widely shared.",
-        "Campaign finance disclosure documents reported spending but not a causal account of every voter's behavior."
+        "The 2000 results prove exactly what voters would have done under a different election system.",
+        "The 1800 returns and the Twelfth Amendment help explain a change to electoral ballots.",
+        "Electoral and national popular records can show different leaders in the same election."
       ],
       "conclusionKey": [
-        true,
         false,
+        true,
         true
       ],
-      "writing": "Evaluate two dated election or campaign claims. Use a relevant official state election source and a federal campaign-finance or voting-rights record, while avoiding unsupported causal claims.",
+      "writing": "Use returns for 1800 and 2000 to evaluate presidential selection under two different rules or circumstances. Explain what the Twelfth Amendment addressed, distinguish the 2000 electoral and popular results, and judge the system against a criterion you state. Describe one claim that the tallies cannot answer.",
       "challenge": "Civic Policy Lab: create a nonpartisan brief or mock hearing packet about Elections and Political Participation. Identify the decision-making body, make a sourced recommendation, compare at least two affected perspectives, and propose measurable outcomes.",
-      "standards": "Maryland American Government framework: unit-level inquiry and civics skills. Exact edition, indicators and alignment require separate verification.",
-      "framework": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-      "sourceAudit": "Three attributed linked records or official resources, with primary, secondary and collection status labeled per document. These are instructional summaries, not verified verbatim excerpts. Exact standards indicators and historical/legal quotations require source-level editorial confirmation.",
-      "sampleAnswer": "American elections involve legal rules, institutions and active participation. The Constitution and amendments structure presidential selection, while states administer many election procedures subject to federal protections. The Voting Rights Act (1965) responded to discriminatory restrictions on voting.\n\nFederal Election Commission disclosures can help investigate campaign financing, but a donation record alone does not prove that a particular official changed a vote in exchange. A source-based evaluation requires dated financial records, public statements, legislative actions and independently verifiable evidence.\n\nA student may argue that free expression permits candidates and groups to advocate strongly for their positions. That is an important constitutional value. Equally important is examining claims accurately, checking voting rules with official election authorities, and separating data from campaign predictions.\n\nA strong civic participation plan can remain nonpartisan: find the accurate procedure, understand the issue, consider competing perspectives and choose a lawful participation method. Student achievement should be measured by civic reasoning and source quality, not by which candidate or party a student prefers."
+      "sourceAudit": "Read the dated documents in the evidence packet. Use the kind of evidence each source provides to support your answer.",
+      "sampleAnswer": "In 1800 Jefferson and Burr tied under an electoral rule that did not distinguish the offices on separate ballots. The House chose Jefferson. The Twelfth Amendment later provided separate ballots for president and vice president.\n\nIn 2000 the electoral winner received fewer national popular votes than Gore. The electoral record and the FEC returns measure different results.\n\nIf the criterion is naming a winner through the constitutional process, both elections eventually produced one. If the criterion is picking the national popular-vote leader, the 2000 result shows the two outcomes can diverge.\n\nThe tallies cannot tell us whether turnout would have been the same under a different system. Studying that question would require data and assumptions about campaign and voter behavior.",
+      "writingGuide": "a source-based response of about 3–5 developed paragraphs that explains your reasoning and identifies one limitation",
+      "learningFocus": "Presidential selection across two periods, voter participation, and verification of election claims."
     },
     "10.8": {
       "id": "10.8",
@@ -1233,167 +1297,175 @@
           "title": "State Government and Federalism",
           "slug": "state-government-and-federalism",
           "essential": "How can we use credible sources and constitutional reasoning to investigate state government and federalism?",
-          "task": "Build a source-backed civic argument"
+          "task": "Use California’s constitution to distinguish a statute from an amendment and identify where voters participate. Compare one state responsibility with one federal responsibility."
         },
         {
           "title": "Local Government and Public Services",
           "slug": "local-government-and-public-services",
           "essential": "How can we use credible sources and constitutional reasoning to investigate local government and public services?",
-          "task": "Build a source-backed civic argument"
+          "task": "Choose a local service listed in the county’s adopted budget. Identify who authorizes funds, who administers the service, and where a resident could verify how to comment."
         },
         {
           "title": "How Local Policies Affect Communities",
           "slug": "how-local-policies-affect-communities",
           "essential": "How can we use credible sources and constitutional reasoning to investigate how local policies affect communities?",
-          "task": "Build a source-backed civic argument"
+          "task": "Recommend one of the two hypothetical approaches. Explain one tradeoff for two affected groups and specify which local records could test your reasoning."
         }
       ],
       "sources": [
         {
-          "label": "Document A · Maryland Constitution",
-          "title": "Maryland Constitution",
-          "creator": "State of Maryland",
-          "date": "1867; amended",
-          "url": "https://msa.maryland.gov/msa/mdmanual/43const/html/const.html",
-          "sourceUrl": "https://msa.maryland.gov/msa/mdmanual/43const/html/const.html",
-          "sourceType": "Primary legal text",
-          "excerpt": "Maryland's constitution structures state government; its provisions and amendments should be read alongside current statutes.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Maryland operates under its state constitution, which creates executive, legislative and judicial institutions. State laws cover many matters such as education and transportation, subject to federal constitutional constraints. A state bill is not the same as an enacted law; legislative records allow students to follow each stage."
+          "label": "Document A · California Constitution",
+          "title": "California Constitution, Articles IV and XVIII",
+          "creator": "State of California",
+          "date": "Constitution and amendments",
+          "url": "https://www.senate.ca.gov/sites/senate.ca.gov/files/2021-22_constitution_ada.pdf",
+          "sourceUrl": "https://www.senate.ca.gov/sites/senate.ca.gov/files/2021-22_constitution_ada.pdf",
+          "sourceType": "Primary government record",
+          "excerpt": "Article IV sets out legislative rules. Article XVIII describes constitutional changes, including approval by voters.",
+          "limitation": "A state constitution illustrates its own procedures. Consult the relevant state’s law for another example."
         },
         {
-          "label": "Document B · Maryland General Assembly",
-          "title": "Maryland General Assembly",
-          "creator": "State of Maryland",
-          "date": "Modern legislative record",
-          "url": "https://mgaleg.maryland.gov/mgawebsite/",
-          "sourceUrl": "https://mgaleg.maryland.gov/mgawebsite/",
-          "sourceType": "Official records portal / mixed document types",
-          "excerpt": "Bills, hearings and voting records document state lawmaking; proposals must be distinguished from laws in force.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Local governments carry out responsibilities permitted by state law. In Maryland, counties and municipalities have different structures and powers. Charles County manages various local services and public processes; municipalities within the county may have additional authority in their boundaries."
+          "label": "Document B · County commissioners",
+          "title": "County commissioners, responsibilities",
+          "creator": "Charles County Government",
+          "date": "Institutional overview",
+          "url": "https://www.charlescountymd.gov/government/charles-county-commissioners",
+          "sourceUrl": "https://www.charlescountymd.gov/government/charles-county-commissioners",
+          "sourceType": "Official institutional explanation",
+          "excerpt": "Commissioners are responsible for raising county revenue and funding county departments and agencies.",
+          "limitation": "Check the budget and relevant agency records for the specific service."
         },
         {
-          "label": "Document C · Charles County Government",
-          "title": "Charles County Government",
-          "creator": "Charles County, Maryland",
-          "date": "Modern local reference",
-          "url": "https://www.charlescountymd.gov/government",
-          "sourceUrl": "https://www.charlescountymd.gov/government",
-          "sourceType": "Secondary institutional context",
-          "excerpt": "County services, budgets and public participation provide local civic examples; verify current procedures with the official county site.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Local policies concerning zoning, roads, water, parks and public safety can affect communities differently. A planning decision may benefit one neighborhood while shifting costs or traffic elsewhere. Residents can participate through hearings, written comments and local boards according to applicable rules."
+          "label": "Document C · Adopted Fiscal 2025 budget message",
+          "title": "Adopted Fiscal 2025 budget message",
+          "creator": "Charles County Government",
+          "date": "Fiscal year 2025",
+          "url": "https://www.charlescountymd.gov/home/showpublisheddocument/26479/638756500648670000",
+          "sourceUrl": "https://www.charlescountymd.gov/home/showpublisheddocument/26479/638756500648670000",
+          "sourceType": "Primary government record",
+          "excerpt": "The county describes its adopted fiscal 2025 spending plan and selected priorities.",
+          "limitation": "An adopted budget establishes planned funds. Actual expenditures and results require later records."
+        },
+        {
+          "label": "Document D · Council testimony registration",
+          "title": "Council testimony registration",
+          "creator": "Portland City Council Clerk",
+          "date": "Council procedure guide",
+          "url": "https://www.portland.gov/council-clerk/testimony-registration",
+          "sourceUrl": "https://www.portland.gov/council-clerk/testimony-registration",
+          "sourceType": "Official institutional explanation",
+          "excerpt": "Portland provides procedures for oral and written input on eligible council matters.",
+          "limitation": "Check the agenda and the specific item’s rules before submitting testimony."
         }
       ],
       "questions": [
         {
-          "prompt": "A Maryland policy proposal concerns a state-regulated issue. Which source best establishes its legislative status?",
+          "prompt": "Which source would you consult first for California’s constitutional amendment rules?",
           "choices": [
-            "A screenshot that omits the bill number.",
-            "The Maryland General Assembly's official bill history and enrolled law records.",
-            "An undated campaign flyer."
-          ],
-          "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A county proposes expanding library hours. Which evidence best evaluates the proposal?",
-          "choices": [
-            "The adopted budget, staffing needs, usage records and community accessibility data.",
-            "The proposal's title alone.",
-            "One undated photograph of a library."
-          ],
-          "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A new road may reduce traffic downtown but increase it near a school. What is the strongest evaluation?",
-          "choices": [
-            "Count only downtown drivers who favor the proposal.",
-            "Treat the plan's stated purpose as proof it cannot cause harm.",
-            "Compare traffic forecasts, safety data, costs and experiences of both areas before choosing a policy."
+            "Document D",
+            "Document C",
+            "Document A"
           ],
           "answer": 2,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The California Constitution describes its own process."
         },
         {
-          "prompt": "A county announces a road project but no budget has been adopted. What should a student conclude?",
+          "prompt": "What does the county responsibilities page help identify?",
           "choices": [
-            "The federal government necessarily runs all county roads.",
-            "The announcement proves that the funds are legally spent.",
-            "It is a proposal or plan until the relevant approval steps occur."
-          ],
-          "answer": 2,
-          "explain": "Proposals and enacted appropriations differ."
-        },
-        {
-          "prompt": "A state and federal rule may conflict. What is needed for a legal assessment?",
-          "choices": [
-            "The scope and validity of both laws, federal authority and any preemption question.",
-            "Only a list of newspaper headlines.",
-            "A map showing the state capital."
+            "Which local officials handle county decisions",
+            "National election totals",
+            "How the U.S. Supreme Court decides a case"
           ],
           "answer": 0,
-          "explain": "Federalism disputes require legal authority and facts."
+          "explain": "The county record describes the board’s responsibilities."
         },
         {
-          "prompt": "An environmental decision benefits one district and harms another. What evidence best supports equitable review?",
+          "prompt": "What can an adopted county budget show directly?",
           "choices": [
-            "A slogan about progress.",
-            "Maps, environmental and cost data and testimony from both affected districts.",
-            "Only endorsements from the winning district."
+            "Actual performance of every service",
+            "Planned funding for the budget period",
+            "The intent of each resident"
           ],
           "answer": 1,
-          "explain": "Distribution and tradeoffs require diverse evidence."
+          "explain": "Adoption records the authorized plan."
+        },
+        {
+          "prompt": "What should a resident check before offering Portland council testimony?",
+          "choices": [
+            "Whether the agenda item allows testimony and how to submit it",
+            "What bill Congress passed most recently",
+            "Which state has the most electoral votes"
+          ],
+          "answer": 0,
+          "explain": "The council’s rules and agenda guide public input."
+        },
+        {
+          "prompt": "What would help evaluate whether a local service improved?",
+          "choices": [
+            "A campaign logo",
+            "The state constitution alone",
+            "Dated service data and feedback from users"
+          ],
+          "answer": 2,
+          "explain": "Service outcomes need implementation records."
+        },
+        {
+          "prompt": "Why verify the correct jurisdiction before making a request?",
+          "choices": [
+            "All local bodies have identical powers.",
+            "Different bodies have different authority over services.",
+            "Cities may amend the U.S. Constitution directly."
+          ],
+          "answer": 1,
+          "explain": "The correct agency or governing body depends on the service and jurisdiction."
         }
       ],
       "matchingOptions": [
-        "Maryland Constitution",
-        "Maryland General Assembly",
-        "Charles County Government"
+        "Document A · California Constitution",
+        "Document C · Adopted Fiscal 2025 budget message",
+        "Document B · County commissioners"
       ],
       "matchingPrompts": [
         {
-          "prompt": "Which state constitutional document defines Maryland's basic government structure?",
+          "prompt": "Which source explains statewide lawmaking authority in California?",
           "answer": 0
         },
         {
-          "prompt": "Which official legislative website can verify whether a Maryland proposal actually passed?",
-          "answer": 1
+          "prompt": "Which source identifies the county board’s responsibilities?",
+          "answer": 2
         },
         {
-          "prompt": "Which local government resource describes Charles County services and participation?",
-          "answer": 2
+          "prompt": "Which source documents the county’s adopted financial plan?",
+          "answer": 1
         }
       ],
-      "inquiryPrompt": "A Maryland county proposes a road near a school. Who has legal authority, which budget and safety evidence matter, and how can affected residents respond?",
+      "inquiryPrompt": "How could a resident move a local service request forward?",
       "inquirySteps": [
-        "Use the Maryland Constitution or legislative website to identify which body can decide the policy.",
-        "Examine Charles County service, budget or meeting records appropriate to the scenario and identify affected neighborhoods.",
-        "Recommend a procedure and outcome measure that reflect both state law and local needs."
+        "Present a specific request and plan a measure for follow-up.",
+        "Find the relevant budget, meeting agenda, and public input rules.",
+        "Identify the jurisdiction and who has authority over the service."
       ],
       "inquiryAnswers": [
+        2,
         1,
-        0,
-        2
+        0
       ],
       "conclusions": [
-        "Every county policy is automatically valid merely because it has majority support.",
-        "Maryland bills and constitutional amendments follow different procedures, with voter approval required for state constitutional amendments.",
-        "Local public-service decisions should be evaluated using legal authority, budgets, access needs and consequences across communities."
+        "Portland’s guide supplies an example of how a city accepts testimony on eligible matters.",
+        "Different institutional records establish authority, funding, and public input procedures.",
+        "A county budget proves that every planned service met its goals."
       ],
       "conclusionKey": [
-        false,
         true,
-        true
+        true,
+        false
       ],
-      "writing": "Write a county-policy recommendation using Maryland state and local government records, budget evidence, the correct decision-making authority and the concerns of affected residents.",
+      "writing": "Write a short memo for a resident requesting a change in a local service. Identify whether the decision belongs to a state or a local body, explain how the county budget can inform the request, and use Portland’s procedure as an example of how to confirm public input rules. Include one limitation and one follow-up record.",
       "challenge": "Civic Policy Lab: create a nonpartisan brief or mock hearing packet about State and Local Government. Identify the decision-making body, make a sourced recommendation, compare at least two affected perspectives, and propose measurable outcomes.",
-      "standards": "Maryland American Government framework: unit-level inquiry and civics skills. Exact edition, indicators and alignment require separate verification.",
-      "framework": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-      "sourceAudit": "Three attributed linked records or official resources, with primary, secondary and collection status labeled per document. These are instructional summaries, not verified verbatim excerpts. Exact standards indicators and historical/legal quotations require source-level editorial confirmation.",
-      "sampleAnswer": "State and local government decisions affect transportation, education, public safety and land use. Maryland's constitution structures state institutions, while its General Assembly records show how proposed bills become or fail to become state law. A proposal is not automatically an enacted rule.\n\nSuppose Charles County considers changing library hours or a road plan. An official county document describes the proposal, but a responsible evaluation also needs the adopted budget, service usage, traffic or safety information and testimony from affected neighborhoods. These sources answer different questions.\n\nSupporters may emphasize lower costs or improved access, while critics point to unequal burdens or unintended effects. Neither position becomes true merely because it appears in government testimony. A good argument distinguishes available data from projections and identifies uncertainties.\n\nThe strongest recommendation should name the institution with legal authority, describe the proposed action, evaluate who benefits and who pays, and propose a measurable test of results. An official county website supplies procedural information; local experiences add evidence about effects."
+      "sourceAudit": "Read the dated documents in the evidence packet. Use the kind of evidence each source provides to support your answer.",
+      "sampleAnswer": "I would first identify who controls the service. A state constitution explains statewide authority and how the legislature operates. The county responsibilities record helps determine whether a local request belongs with county officials.\n\nAn adopted budget shows planned public spending. I would use the relevant dated line item and identify which department administers it.\n\nPortland’s testimony guide is an example of verifying procedure before speaking. For an issue elsewhere I would check that jurisdiction’s agenda and comment instructions.\n\nAn appropriation does not show whether the service improved. I would compare dated performance records and seek feedback from people who use the service.",
+      "writingGuide": "a source-based response of about 3–5 developed paragraphs that explains your reasoning and identifies one limitation",
+      "learningFocus": "State constitutional powers, local budgets, and public input across jurisdictions."
     },
     "10.9": {
       "id": "10.9",
@@ -1405,173 +1477,181 @@
           "title": "How Public Policy Is Developed",
           "slug": "how-public-policy-is-developed",
           "essential": "How can we use credible sources and constitutional reasoning to investigate how public policy is developed?",
-          "task": "Build a source-backed civic argument"
+          "task": "Outline a stormwater policy from problem definition through evaluation. Identify the role of the federal permit and where the local decision-maker and public enter."
         },
         {
           "title": "Taxes, Budgets, and Public Priorities",
           "slug": "taxes-budgets-and-public-priorities",
           "essential": "How can we use credible sources and constitutional reasoning to investigate taxes, budgets, and public priorities?",
-          "task": "Build a source-backed civic argument"
+          "task": "Compare the county budget, CBO estimate and Federal Reserve statement. Identify which actor made each record and which document would help answer a question about planned spending."
         },
         {
           "title": "Evaluating a Public Policy Debate",
           "slug": "evaluating-a-public-policy-debate",
           "essential": "How can we use credible sources and constitutional reasoning to investigate evaluating a public policy debate?",
-          "task": "Build a source-backed civic argument"
+          "task": "Compare a cost claim with a safety claim about the hypothetical route. Identify one well-matched source and one missing measure for each."
         },
         {
           "title": "Designing a Community Civic Action Project",
           "slug": "designing-a-community-civic-action-project",
           "essential": "How can we use credible sources and constitutional reasoning to investigate designing a community civic action project?",
-          "task": "Build a source-backed civic argument"
+          "task": "Propose a small action to improve a transit stop. Identify who could approve it, an alternative, a baseline measure, and how you would compare outcomes afterward."
         }
       ],
       "sources": [
         {
-          "label": "Document A · Maryland General Assembly Bill Search",
-          "title": "Maryland General Assembly Bill Search",
-          "creator": "State of Maryland",
-          "date": "Public records",
-          "url": "https://mgaleg.maryland.gov/mgawebsite/",
-          "sourceUrl": "https://mgaleg.maryland.gov/mgawebsite/",
-          "sourceType": "Official records portal / mixed document types",
-          "excerpt": "Bills show proposals, sponsors, amendments, committee action and voting history; introduced bills are not automatically enacted.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Public policy starts with a defined problem and competing ideas about goals, costs, authority and fairness. Proposals can be developed through legislation, regulations, executive decisions or local government processes depending on jurisdiction. Interested groups can disagree reasonably over values while relying on different evidence."
+          "label": "Document A · Stormwater discharges from municipal sources",
+          "title": "Stormwater discharges from municipal sources",
+          "creator": "U.S. Environmental Protection Agency",
+          "date": "Program overview",
+          "url": "https://www.epa.gov/npdes/stormwater-discharges-municipal-sources",
+          "sourceUrl": "https://www.epa.gov/npdes/stormwater-discharges-municipal-sources",
+          "sourceType": "Official institutional explanation",
+          "excerpt": "Covered municipal storm sewer systems operate under discharge permits and stormwater management programs.",
+          "limitation": "The overview describes a federal program. A specific permit and local records establish local obligations."
         },
         {
-          "label": "Document B · Congressional Budget Office",
-          "title": "Congressional Budget Office",
-          "creator": "U.S. Congressional Budget Office",
-          "date": "Modern nonpartisan analyses",
-          "url": "https://www.cbo.gov/",
-          "sourceUrl": "https://www.cbo.gov/",
-          "sourceType": "Secondary institutional context",
-          "excerpt": "Budget estimates examine assumptions and possible effects; projections carry uncertainty.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Government budgets allocate limited revenues among competing public needs. Taxes are one revenue source, while expenditures fund programs, operations and capital projects. Students should distinguish an annual budget from long-term debt, and a proposal from an adopted appropriation. Different communities can experience costs and services unevenly."
+          "label": "Document B · Adopted Fiscal 2025 budget message",
+          "title": "Adopted Fiscal 2025 budget message",
+          "creator": "Charles County Government",
+          "date": "Fiscal year 2025",
+          "url": "https://www.charlescountymd.gov/home/showpublisheddocument/26479/638756500648670000",
+          "sourceUrl": "https://www.charlescountymd.gov/home/showpublisheddocument/26479/638756500648670000",
+          "sourceType": "Primary government record",
+          "excerpt": "The county describes its adopted fiscal 2025 spending plan and selected priorities.",
+          "limitation": "An adopted budget establishes planned funds. Actual expenditures and results require later records."
         },
         {
-          "label": "Document C · Maryland Open Data",
-          "title": "Maryland Open Data",
-          "creator": "State of Maryland",
-          "date": "Current datasets",
-          "url": "https://opendata.maryland.gov/",
-          "sourceUrl": "https://opendata.maryland.gov/",
-          "sourceType": "Government collection / statistical data",
-          "excerpt": "Official datasets can inform policy evaluation but require attention to units, dates, missing values and causal limits.",
-          "limitation": "This is an attributed instructional summary, not a verbatim excerpt. Open the linked original and verify the cited provision, author, date, source genre, and limits before making a claim.",
-          "lessonContext": "Policy disputes often mix empirical claims with competing public values. One speaker may prioritize cost, another equity or liberty, while a third emphasizes effectiveness. Students should identify each argument's claim, supporting data, assumptions and possible unintended consequences."
+          "label": "Document C · Estimated Budgetary Effects of H.R. 3076",
+          "title": "Estimated Budgetary Effects of H.R. 3076, Rules Committee Print 117-32",
+          "creator": "Congressional Budget Office",
+          "date": "February 4, 2022",
+          "url": "https://www.cbo.gov/publication/57821",
+          "sourceUrl": "https://www.cbo.gov/publication/57821",
+          "sourceType": "Official budget estimate",
+          "excerpt": "CBO estimated budget effects for a specified proposed version of the postal reform bill.",
+          "limitation": "The estimate uses assumptions and a budget window. Later actual spending is a different measure."
+        },
+        {
+          "label": "Document D · Federal Open Market Committee policy statement",
+          "title": "Federal Open Market Committee policy statement",
+          "creator": "Federal Reserve",
+          "date": "December 14, 2022",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+          "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+          "sourceType": "Primary policy statement",
+          "excerpt": "The committee raised the target range for the federal funds rate to 4.25–4.50 percent.",
+          "limitation": "The statement documents the decision. Several sources are needed to evaluate the effects."
         }
       ],
       "questions": [
         {
-          "prompt": "A city considers regulating stormwater runoff. Which policy-analysis question is strongest?",
+          "prompt": "What does EPA’s overview help a policymaker identify?",
           "choices": [
-            "What legal authority exists, who bears costs and benefits, and how will flood outcomes be measured?",
-            "Which speaker uses the most confident tone?",
-            "Can the government skip public information and outcome review?"
+            "Standing rules of the U.S. Senate",
+            "The permit context for covered municipal storm sewers",
+            "The location of every local drain"
           ],
-          "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "answer": 1,
+          "explain": "The overview describes the relevant stormwater program."
         },
         {
-          "prompt": "A county has funds for only one of two projects. Which analysis best supports a defensible budget recommendation?",
+          "prompt": "Which source records an adopted spending plan?",
           "choices": [
-            "Choose whichever project has a shorter title.",
-            "Assume the cheaper project must always be more effective.",
-            "Compare costs, expected outcomes, equity, legal duties and the forgone benefits of the alternative."
+            "The Fed policy statement",
+            "The federal permit overview",
+            "The county budget message"
           ],
           "answer": 2,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The county message describes adopted funding."
         },
         {
-          "prompt": "Two groups disagree about a school transportation proposal. Which response is strongest?",
+          "prompt": "How should a CBO estimate be used?",
           "choices": [
-            "Treat any uncertainty as a reason no policy can ever be chosen.",
-            "Compare route data, costs, access and safety, and state which criteria justify the recommendation.",
-            "Accept whichever group has the louder presentation."
-          ],
-          "answer": 1,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
-        },
-        {
-          "prompt": "A student group proposes adding shade at bus stops. What makes the project assessable?",
-          "choices": [
-            "A defined location, authority, baseline conditions, proposed action, outcome measure and individual roles.",
-            "A promise that every resident will approve the project.",
-            "A poster with no sources, costs or success measures."
+            "As a projection for a particular version of a proposal",
+            "As proof that money has already been spent",
+            "As an audit of local flood counts"
           ],
           "answer": 0,
-          "explain": "The best response uses the appropriate source, legal authority, context and evidence, instead of treating a slogan or unsupported inference as proof."
+          "explain": "The estimate concerns a specified proposal and assumptions."
         },
         {
-          "prompt": "A city plans a new transit service. Which criterion can best measure success?",
+          "prompt": "What action does the Fed statement document?",
           "choices": [
-            "Rider access, travel times, actual cost and use before and after implementation.",
-            "Whether the proposal has a patriotic logo.",
-            "How many positive adjectives appear in the plan."
+            "A monetary policy decision",
+            "A court finding about permits",
+            "An appropriation for county drainage"
           ],
           "answer": 0,
-          "explain": "A measurable outcome requires baseline and follow-up data."
+          "explain": "A decision about the federal funds rate is monetary policy."
         },
         {
-          "prompt": "A policy brief quotes a projection as a guaranteed result. What correction is needed?",
+          "prompt": "What would best measure the effect of the hypothetical stormwater project?",
           "choices": [
-            "Remove the date and source of the projection.",
-            "State the model assumptions, uncertainties and alternative scenarios.",
-            "Treat projections as accomplished facts."
+            "The length of the CBO report",
+            "Flood events in comparable rainfall conditions before and after the project",
+            "The title of the county budget"
           ],
           "answer": 1,
-          "explain": "Forecasts are conditional."
+          "explain": "Comparable conditions help test changes in outcomes."
+        },
+        {
+          "prompt": "Why include more than one possible response in a policy memo?",
+          "choices": [
+            "So outcomes need not be measured",
+            "So existing authorities can be ignored",
+            "So officials can compare costs, benefits, and effects on different groups"
+          ],
+          "answer": 2,
+          "explain": "Alternatives make tradeoffs visible."
         }
       ],
       "matchingOptions": [
-        "Maryland General Assembly Bill Search",
-        "Congressional Budget Office",
-        "Maryland Open Data"
+        "Document B · Adopted Fiscal 2025 budget message",
+        "Document C · Estimated Budgetary Effects of H.R. 3076",
+        "Document A · Stormwater discharges from municipal sources"
       ],
       "matchingPrompts": [
         {
-          "prompt": "Which state record can distinguish a proposed bill from an enacted Maryland statute?",
+          "prompt": "Which source describes the stormwater permit program?",
+          "answer": 2
+        },
+        {
+          "prompt": "Which source records an adopted county financial plan?",
           "answer": 0
         },
         {
-          "prompt": "Which nonpartisan federal analysis office publishes estimates and economic projections for Congress?",
+          "prompt": "Which source estimates a federal proposal’s budgetary effects?",
           "answer": 1
-        },
-        {
-          "prompt": "Which Maryland dataset portal could be used to examine public service measures over time?",
-          "answer": 2
         }
       ],
-      "inquiryPrompt": "A community must choose between two costly projects. How can a public proposal identify opportunity cost, equity, implementation authority, and measurable outcomes?",
+      "inquiryPrompt": "How would you evaluate a proposed response to local flooding?",
       "inquirySteps": [
-        "Identify the public problem and compare at least two feasible solutions using explicit assumptions.",
-        "Use a Maryland bill record, CBO analysis or open-data measure only when its jurisdiction and topic fit the proposal.",
-        "Propose a lawful decision, opportunity-cost statement and measurable check after implementation."
+        "Define the local problem and identify who can act.",
+        "Compare alternatives, costs, and impacts using an authority record and baseline evidence.",
+        "Recommend a response and set a measure and date for follow-up."
       ],
       "inquiryAnswers": [
-        1,
         0,
+        1,
         2
       ],
       "conclusions": [
-        "A policy should name the public body responsible and criteria for judging costs, benefits, equity and outcomes.",
-        "A projection about a proposed policy guarantees the future result without any need to test assumptions.",
-        "A student civic-action proposal can be assessed through baseline data, a feasible action and a follow-up measure."
+        "Documents B and C help distinguish an adopted plan from a projection.",
+        "The Fed statement shows a particular county spent money on stormwater construction.",
+        "A fair project evaluation uses a baseline and comparable follow-up observations."
       ],
       "conclusionKey": [
         true,
         false,
         true
       ],
-      "writing": "Develop a feasible student civic-action proposal with a defined local problem, verified public authority, alternatives, projected costs, equity considerations and a measurable follow-up.",
+      "writing": "Draft a short policy memo for a hypothetical local stormwater improvement. Explain the permit context, name the local decision-maker you would verify, and compare two possible responses. Use the county budget and CBO estimate to distinguish planned funds from projected effects. Explain why the Fed’s rate decision is a different kind of policy. Identify an outcome measure and a follow-up date.",
       "challenge": "Civic Policy Lab: create a nonpartisan brief or mock hearing packet about Public Policy and Civic Action. Identify the decision-making body, make a sourced recommendation, compare at least two affected perspectives, and propose measurable outcomes.",
-      "standards": "Maryland American Government framework: unit-level inquiry and civics skills. Exact edition, indicators and alignment require separate verification.",
-      "framework": "https://www.marylandpublicschools.org/about/Documents/DCAA/SocialStudies/Framework/AmericanGovernment-A.pdf",
-      "sourceAudit": "Three attributed linked records or official resources, with primary, secondary and collection status labeled per document. These are instructional summaries, not verified verbatim excerpts. Exact standards indicators and historical/legal quotations require source-level editorial confirmation.",
-      "sampleAnswer": "Public policy is a process of choosing among possible actions under legal, fiscal and ethical constraints. A community may identify a need, such as safer transit or improved stormwater management, but its proposal must name the responsible agency, funding source and criteria for success.\n\nMaryland General Assembly records can establish the status of legislation. Congressional Budget Office reports illustrate how estimates depend on assumptions, and Maryland Open Data may provide baseline indicators. None of these sources alone can guarantee a future outcome.\n\nOne argument for a proposed project might emphasize immediate cost savings, while another prioritizes equitable access or long-term safety. A responsible student compares both using evidence and acknowledges opportunity costs—the benefits of what cannot be funded if the proposal is chosen.\n\nThe final civic product should include a clear question, sourced data, stakeholders, alternatives, a recommended action and a plan to measure effects. Its value is demonstrated through transparent reasoning and realistic evaluation, not whether the student endorses a particular political position."
+      "sourceAudit": "Read the dated documents in the evidence packet. Use the kind of evidence each source provides to support your answer.",
+      "sampleAnswer": "A covered municipal storm sewer system can have federal permit obligations. I would check the local permit and identify the agency responsible for maintaining the drains in the area.\n\nI would compare replacing a section of drainage pipe with adding a site that absorbs runoff. Either could reduce flooding, but each would affect nearby residents and maintenance costs differently.\n\nA county’s adopted budget helps locate planned local funds. A CBO estimate projects the effects of a particular federal proposal over a budget window. The Fed’s target-rate decision is monetary policy rather than a decision to fund either project.\n\nI would measure the number of reported flood events for comparable rainfall before construction and one year after it. I would also check maintenance records and ask affected residents what changed.",
+      "writingGuide": "a source-based response of about 3–5 developed paragraphs that explains your reasoning and identifies one limitation",
+      "learningFocus": "Policy design, budget evidence, monetary policy, and evaluation of outcomes."
     }
   }
 }

@@ -20,7 +20,7 @@ function build(d,all){
  D("Upper-secondary historical inquiry, argumentation and disciplinary literacy",'<p>Develop historical inquiry, chronology, geography, cultural comparison, evidence and supported explanation. These original Grade 11–12 objectives emphasize corroboration, chronology, historical and disciplinary reasoning, perspectives of marginalized communities, and multi-causal historical arguments. They are learning goals, not verified certification or official alignment. This is not certified state-standard alignment. Consult '+A("https://www.socialstudies.org/standards/national-curriculum-standards-social-studies","NCSS national curriculum themes")+' as one verified reference, then check adopted local expectations.</p>')+
  D("Pacing · 45 / 60 / 90 minutes",'<p><b>45 minutes:</b> hook and vocabulary 5; reading/video 12; investigation 13; written claim 9; quiz 6.</p><p><b>60 minutes:</b> hook 8; reading/video 18; activity 16; claim 12; quiz 6.</p><p><b>90 minutes:</b> hook 10; reading and media 25; evidence investigation 25; group work and writing 20; quiz and reflection 10.</p><p>Timing is optional; use the countdown bar to pace each section.</p>')+
  D("Teacher, substitute and independent learner guide",'<p><b>Planning:</b> begin with the essential question and intended historical argument. <b>Bloom:</b> identify, explain, analyze, evaluate and create. <b>ADDIE:</b> analyze misconceptions; design aligned measures; develop interactive media and tasks; implement group and independent alternatives; evaluate with formative checks, a rubric and a unit assessment.</p><p>Project the Group mode directions, assign group roles, then collect independent exit tickets. Adapt reading pace and use captions as needed; no student accounts or fixed assessment timers.</p>');
- const reading=d.paragraphs.map((p,i)=>'<article class="g5-reading" data-reading="'+i+'" '+(i?'hidden':'')+'><b>Reading '+(i+1)+' of 3</b><p>'+E(p)+'</p><p class="g5-light">'+["What historical setting and actors are introduced?","Which change, tension, or competing perspective is important?","What further evidence would help confirm or complicate this interpretation?"][i]+'</p></article>').join("");
+ const reading=d.paragraphs.map((p,i)=>'<article class="g5-reading" data-reading="'+i+'" '+(i?'hidden':'')+'><b>Reading '+(i+1)+' of 3</b>'+p.split('\n\n').map(paragraph=>'<p>'+E(paragraph)+'</p>').join('')+'<p class="g5-light">'+["What historical setting and actors are introduced?","Which change, tension, or competing perspective is important?","What further evidence would help confirm or complicate this interpretation?"][i]+'</p></article>').join("");
  const choices=d.options.map((o,i)=>'<button type="button" class="g5-choice" data-answer="'+i+'" aria-pressed="false">'+E(o)+'</button>').join("");
  function extraCheck(id,prompt,answers,correct){
   return '<div class="g5-activity" data-mini="'+E(id)+'" data-correct="'+correct+'"><h3>'+E(prompt)+'</h3><div class="g5-choices">'+answers.map((a,i)=>'<button type="button" data-mini-choice="'+i+'" aria-pressed="false">'+E(a)+'</button>').join("")+'</div><p class="g5-mini-feedback" role="status"></p></div>';
@@ -90,16 +90,49 @@ function reframe(d){
   v=v.replace(/<div class="g5-kicker">[^<]*<\/div><h2>[^<]*<\/h2>/,'<div class="g5-kicker">'+eyebrow+'</div><h2>'+heading+'</h2>');
   return v;
  };
+ const inquiry=d.historicalInquiry;
+ const standardNote='<p>Identify where a record came from, compare independently produced evidence, and qualify claims when the record is incomplete.</p>';
+ const lessonObjective=inquiry
+   ? '<p><strong>Lesson objective:</strong> '+E(inquiry.objective)+'</p>'
+   : '';
+ const exitEvidence=inquiry
+   ? '<p id="history-exit-task">'+E(inquiry.evidence)+'</p><p id="history-exit-criteria"><strong>What to include:</strong> '+E(inquiry.criteria)+'</p>'
+   : '<p>Identify the relevant historical actor, institution, process or social condition, cite one credible piece of evidence, and explain a limitation or perspective you would investigate next.</p>';
+ const caseStudies=(d.caseStudies||[]).map(study=>({...study,id:"history-case-"+study.id}));
+ const caseList=caseStudies.length ? '<h3>Related case studies</h3><ul>'+caseStudies.map(study=>
+   '<li><a href="#'+E(study.id)+'">'+E(study.title)+'</a></li>'
+ ).join("")+'</ul>' : '';
  const planExtra='<div class="civic-goal-dropdowns">'+
- '<details><summary>Standards</summary><div class="g5-detail"><p><strong>Upper-secondary social studies:</strong> historical inquiry, social-science evidence and informed discussion. Match lesson tasks with the adopted state framework; this description is not an official indicator-by-indicator certification.</p><p><strong>Grade 11–12 Literacy:</strong> RI.11-12.1 — cite textual evidence; RI.11-12.9 — analyze accounts; W.11-12.1 — write arguments; W.11-12.8 — evaluate and cite credible evidence.</p><p>'+A("https://msde.maryland.gov/media/17919","Maryland Government Framework")+'</p></div></details>'+
+ D("Standards",standardNote+caseList+'<p><strong>Grade 11–12 disciplinary literacy:</strong> RH.11–12.1 and RH.11–12.9 for evaluating evidence and reconciling sources. WHST.11–12.1 and WHST.11–12.8 for evidence-based writing and credible citations.</p>')+
  '<details><summary>Essential Questions</summary><div class="g5-detail"><p><strong>Primary inquiry:</strong> '+E(d.essential)+'</p><ol><li>Which historical institutions, actors and circumstances shaped the issue?</li><li>How do sources differ in purpose, context, audience and evidentiary value?</li><li>What evidence would justify or challenge a historical interpretation?</li></ol></div></details>'+
- '<details><summary>Objectives</summary><div class="g5-detail"><p>By the end of this lesson, students will be able to:</p><ol><li><strong>Explain</strong> the relevant historical developments and competing interpretations using accurate vocabulary.</li><li><strong>Evaluate</strong> two sourced documents by their origin, date, purpose and limits.</li><li><strong>Construct and defend</strong> a historical or social-science conclusion using two relevant details, a counterargument and a reasonable qualification.</li></ol><p><strong>Success criteria:</strong> accurate contextualization, appropriate evidence, consideration of diverse perspectives, and a justified conclusion.</p></div></details>'+
+ '<details><summary>Objectives</summary><div class="g5-detail"><p>By the end of this lesson, students will be able to:</p>'+lessonObjective+'<ol><li><strong>Explain</strong> the relevant historical developments and competing interpretations using accurate vocabulary.</li><li><strong>Evaluate</strong> two sourced documents by their origin, date, purpose and limits.</li><li><strong>Construct and defend</strong> a historical or social-science conclusion using two relevant details, a counterargument and a reasonable qualification.</li></ol><p><strong>Success criteria:</strong> accurate contextualization, appropriate evidence, consideration of diverse perspectives, and a justified conclusion.</p></div></details>'+
  '<details><summary>Pacing Options</summary><div class="g5-detail"><p>Choose a flexible 45-, 60- or 90-minute lesson. The timer is optional and does not affect scores.</p><div class="civic-pacing-wrap"><table class="civic-pacing"><thead><tr><th>Lesson stage</th><th>45 min</th><th>60 min</th><th>90 min</th></tr></thead><tbody><tr><th>Goals</th><td>3</td><td>4</td><td>5</td></tr><tr><th>Introduction</th><td>5</td><td>8</td><td>10</td></tr><tr><th>Guided Practice</th><td>13</td><td>18</td><td>31</td></tr><tr><th>Independent / Group</th><td>12</td><td>16</td><td>25</td></tr><tr><th>Assessment</th><td>7</td><td>9</td><td>12</td></tr><tr><th>Closure</th><td>5</td><td>5</td><td>7</td></tr></tbody></table></div><p>For 90 minutes, add close viewing of the media, source corroboration and peer discussion. Students may write, speak or present with equivalent source-evidence expectations.</p></div></details></div>';
  let plan=reshape("goals","plan","plan","Goals for Learning","01 · Standards · Essential Questions · Objectives · Pacing");
  plan=plan.replace(/(<h2>Goals for Learning<\/h2>)/,'$1'+planExtra);
  let intro=reshape("prepare","launch","launch","Introduction","02 · Pre-check · Vocabulary · Opening Inquiry");
  intro=intro.replace('</section>','<div class="g5-activity"><h3>Your opening thought</h3><label for="civic-opening-notes">What do you initially think about this historical or social-science question, and what evidence could change your view?</label><textarea class="g5-writing" id="civic-opening-notes" placeholder="Initial thinking… Evidence I need…"></textarea></div></section>');
  let guided=reshape("discover","discover","discover","Guided Practice","03 · Read · Watch · Model · Investigate");
+ const casePanels=caseStudies.map(study=>{
+   const paragraphs=study.reading.map(paragraph=>'<p>'+E(paragraph)+'</p>').join("");
+   const sourceLinks=study.sources.map(source=>'<li>'+A(source.url,source.title)+'</li>').join("");
+   return '<article class="g5-activity g5-history-case" id="'+E(study.id)+'" aria-labelledby="'+E(study.id)+'-heading">'+
+     '<h3 id="'+E(study.id)+'-heading">'+E(study.title)+'</h3>'+
+     paragraphs+'<h4>Read the sources</h4><ul>'+sourceLinks+'</ul>'+
+     '<h4>Student task</h4><p>'+E(study.prompt)+'</p><p><strong>What to include:</strong> '+E(study.criteria)+'</p>'+
+     '<label for="'+E(study.id)+'-response">My case-study response</label>'+
+     '<textarea class="g5-writing" id="'+E(study.id)+'-response" rows="5"></textarea>'+
+     '<p>Keep a copy of your response before leaving this page.</p></article>';
+ }).join("");
+ const focus=d.sourceFocus;
+ const comparisonLinks=focus?.compareSources?.length
+   ? '<h4>Records to compare</h4><ul>'+focus.compareSources.map(source=>'<li>'+A(source.url,source.title)+'</li>').join("")+'</ul>'
+   : '';
+ const sourceFocus=focus ? '<article class="g5-activity" id="history-source-focus" aria-labelledby="history-source-focus-title">'+
+   '<h3 id="history-source-focus-title">Read the evidence</h3><p>'+A(focus.url,focus.title)+'</p>'+
+   '<p>'+E(focus.provenance)+'</p><p><strong>Start here:</strong> '+E(focus.locator)+'</p>'+
+   '<p>'+E(focus.claim)+'</p><p><strong>Compare and verify:</strong> '+E(focus.task)+'</p>'+comparisonLinks+'</article>' : '';
+ if(sourceFocus||casePanels)guided=guided.replace('</section>',sourceFocus+casePanels+'</section>');
+
  let independent=reshape("lab","apply","apply","Independent / Group Practice","04 · Collaborate · Investigate · Create");
  const writing=parts.apply.replace(/^<section[^>]*>/,'').replace(/<\/section>$/,'');
  independent=independent.replace('</section>','<div class="g5-activity civic-independent-writing">'+writing+'</div></section>');
@@ -119,7 +152,7 @@ function reframe(d){
  const unitHref='../unit-assessments/?unit='+encodeURIComponent(d.unit);
  const preview='<details class="civic-final-preview"><summary>Open Unit '+E(d.unit)+' Evidence Assessment</summary><div class="g5-detail"><p><a href="'+E(unitHref)+'" data-etp-transition="warp-tunnel">Open unit evidence assessment →</a></p><p>Includes knowledge checks, primary/secondary source analysis and a teacher-reviewed written argument. This assessment remains in editorial review; automatically scored knowledge checks are not a final unit grade.</p><p>Lesson practice credits remain separate from unit assessment results.</p></div></details>';
  assess=assess.replace('</section>',preview+'</section>');
- const closure='<section class="g5-panel civic-stage-closure" id="closure"><div class="g5-kicker">06 · Summarize · Reflect · Exit Ticket</div><h2>Closure</h2><p><strong>Return to the essential question:</strong> '+E(d.essential)+'</p><div class="g5-activity"><h3>Exit ticket · Connect the lesson to a larger historical question</h3><p>Identify the relevant historical actor, institution, process or social condition, cite one credible piece of evidence, and explain a limitation or perspective you would investigate next.</p><label for="civic-exit-ticket">My evidence-based reflection</label><textarea class="g5-writing" id="civic-exit-ticket" placeholder="I learned… The document shows… Another viewpoint or question is…"></textarea></div><p>Check the assessment preview above whenever you want to see what the unit evaluates. Your written reflections remain on this page unless you copy them.</p></section>';
+ const closure='<section class="g5-panel civic-stage-closure" id="closure"><div class="g5-kicker">06 · Summarize · Reflect · Exit Ticket</div><h2>Closure</h2><p><strong>Return to the essential question:</strong> '+E(d.essential)+'</p><div class="g5-activity"><h3>Exit ticket · Connect the lesson to a larger historical question</h3>'+exitEvidence+'<label for="civic-exit-ticket">My evidence-based reflection</label><textarea class="g5-writing" id="civic-exit-ticket" '+(inquiry?'aria-describedby="history-exit-task history-exit-criteria" ':'')+'placeholder="I learned… The document shows… Another viewpoint or question is…"></textarea></div><p>Check the assessment preview above whenever you want to see what the unit evaluates. Your written reflections remain on this page unless you copy them.</p></section>';
  let extensions=reshape("optional","options","options","Extensions","07 · Optional Inquiry · Explore More");
  let sources=reshape("sources","evidence","evidence","Sources","08 · References · Credits · Source Quality");
  let newHead=head.replace(/<div class="g5-jumps">[\s\S]*?<\/div>/,
@@ -205,5 +238,5 @@ function wire(d){
  QA("[data-source-good]").forEach(b=>b.onclick=()=>{const ok=b.dataset.sourceGood==="true";Q("#g5-source-result").textContent=ok?"Correct. Corroboration and missing perspectives matter.":"Review historical sourcing. Context matters more than confidence.";assess("reliability",ok,b)});
  Q("#g5-copy").onclick=()=>{const txt=Q("#g5-written").value,o=Q("#g5-copy-result");if(!txt.trim()){o.textContent="Write a response first.";return}if(navigator.clipboard&&isSecureContext)navigator.clipboard.writeText(txt).then(()=>o.textContent="Copied.").catch(()=>o.textContent="Select text manually.");else{Q("#g5-written").select();o.textContent="Selected. Copy using your device."}};
 }
-fetch(root+(grade===11?"assets/grade11-grade5-matched-data.json?v=20261124-grade11-academic-v6":"assets/grade12-grade5-matched-data.json?v=20261124-grade12-capstone-v4")).then(r=>{if(!r.ok)throw Error("Data unavailable");return r.json()}).then(all=>{if(!all.lessons[slug])throw Error("Lesson missing");build(all.lessons[slug],all)}).catch(err=>{console.error(err);const target=page.querySelector(".etp-preview-label");if(target)target.textContent="Lesson content unavailable. Refresh or return to course.";});
+fetch(root+(grade===11?"assets/grade11-grade5-matched-data.json?v=20261130-modern-world":"assets/grade12-grade5-matched-data.json?v=20261130-senior-research")).then(r=>{if(!r.ok)throw Error("Data unavailable");return r.json()}).then(all=>{if(!all.lessons[slug])throw Error("Lesson missing");build(all.lessons[slug],all)}).catch(err=>{console.error(err);const target=page.querySelector(".etp-preview-label");if(target)target.textContent="Lesson content unavailable. Refresh or return to course.";});
 })();
