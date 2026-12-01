@@ -87,12 +87,9 @@ function reframe(d){
   v=v.replace(/<div class="g5-kicker">[^<]*<\/div><h2>[^<]*<\/h2>/,'<div class="g5-kicker">'+eyebrow+'</div><h2>'+heading+'</h2>');
   return v;
  };
- const alignment=d.marylandAlignment;
- const standardNames={content:"Maryland high school U.S. history",bridge:"Maryland U.S. history bridge unit",review:"Maryland Grade 8 review"};
- const frameworkIds={content:17926,bridge:17926,review:17918};
- const standard=alignment
-  ? '<p><strong>'+E(standardNames[alignment.kind])+' · '+E(alignment.code)+'</strong></p><p>'+E(alignment.objective)+'</p><p>'+A('https://msde.maryland.gov/media/'+frameworkIds[alignment.kind]+'#page='+alignment.page,"Open Maryland framework")+' · <a href="#g9-md-prompt">Go to the exit ticket</a></p>'
-  : '<p><strong>Grade 9 United States History:</strong> historical inquiry, chronological reasoning, primary and secondary evidence, and supported writing. Check adopted district expectations for specific alignment; this draft is not certified state-standards alignment.</p>';
+ const alignment=d.historicalInquiry;
+ const standard='<p>Read historical evidence in context, compare independently produced sources, and explain what the records can establish.</p>'+
+  (alignment?'<p><a href="#g9-md-prompt">Go to the exit ticket</a></p>':'');
  const planExtra='<div class="civic-goal-dropdowns">'+
  '<details><summary>Standards</summary><div class="g5-detail">'+standard+'<p><strong>Grade 9–10 Literacy:</strong> RI.9-10.1 — cite textual evidence; RI.9-10.9 — analyze accounts; W.9-10.1 — write arguments; W.9-10.8 — evaluate and cite credible evidence.</p><p>'+A("https://www.socialstudies.org/sites/default/files/c3/C3-Framework-for-Social-Studies.pdf","NCSS C3 Framework")+'</p></div></details>'+
  '<details><summary>Essential Questions</summary><div class="g5-detail"><p><strong>Primary inquiry:</strong> '+E(d.essential)+'</p><ol><li>Which historical actors and circumstances shaped this development?</li><li>How do historical sources differ in date, purpose, perspective, and reliability?</li><li>What evidence supports or challenges the historical interpretation?</li></ol></div></details>'+
@@ -206,5 +203,5 @@ function wire(d){
  QA("[data-source-good]").forEach(b=>b.onclick=()=>{const ok=b.dataset.sourceGood==="true";Q("#g5-source-result").textContent=ok?"Correct. Corroboration and missing perspectives matter.":"Review historical sourcing. Context matters more than confidence.";assess("reliability",ok,b)});
  Q("#g5-copy").onclick=()=>{const txt=Q("#g5-written").value,o=Q("#g5-copy-result");if(!txt.trim()){o.textContent="Write a response first.";return}if(navigator.clipboard&&isSecureContext)navigator.clipboard.writeText(txt).then(()=>o.textContent="Copied.").catch(()=>o.textContent="Select text manually.");else{Q("#g5-written").select();o.textContent="Selected. Copy using your device."}};
 }
-fetch(root+"assets/grade9-grade5-template-data.json?v=20261128-twenty-first-century").then(r=>{if(!r.ok)throw Error("Data unavailable");return r.json()}).then(all=>{if(!all.lessons[slug])throw Error("Lesson missing");build(all.lessons[slug],all)}).catch(err=>{console.error(err);const target=page.querySelector(".etp-preview-label");if(target)target.textContent="Lesson content unavailable. Refresh or return to course.";});
+fetch(root+"assets/grade9-grade5-template-data.json?v=20261130-high-school-review").then(r=>{if(!r.ok)throw Error("Data unavailable");return r.json()}).then(all=>{if(!all.lessons[slug])throw Error("Lesson missing");build(all.lessons[slug],all)}).catch(err=>{console.error(err);const target=page.querySelector(".etp-preview-label");if(target)target.textContent="Lesson content unavailable. Refresh or return to course.";});
 })();

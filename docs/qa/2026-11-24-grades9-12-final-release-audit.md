@@ -1,8 +1,6 @@
 # Examine the Past — Grades 9–12 Final Release Audit
-**Audit date:** November 24, 2026
-**Overall decision: EDITORIAL AND REPOSITORY STATIC QA PASSED; FULL CLASSROOM RELEASE NOT CERTIFIED.**
 
-The word "final" means this is the final consolidated audit after the Grade 12 editorial build, **not** that unresolved source, accessibility, Maryland indicator mapping or live-browser gates have passed.
+**November 30, 2026 status:** The review draft passed the desktop and phone-width Chromium curriculum checks. The public site still serves an earlier version. See the November 30 pre-publication audit for the remaining release checks.
 
 ## Follow-up build · November 24, 2026
 
@@ -90,6 +88,14 @@ All 40 lessons now identify a specific source and passage or object, with questi
 All 20 lessons retain their reading content and add guided source comparisons, a lesson-specific research method, and criteria for an evidence-based exit ticket. The five assessments now each include a focused senior argument, a linked evidence packet, and teacher guidance. Students document the procedure behind a conclusion, address a rival explanation, and name evidence that would change their judgment. Part A keeps its six automatic checks per unit. The existing local response storage and teacher-scored research rubric remain in use.
 
 One scoped source claim is documented for each Grade 12 lesson. The cross-grade ledger has 132 supported entries and four open Grade 9 entries. This is a check of the ledger’s stated claims. A public-deployment check, accessibility review and teacher review of student writing remain release steps.
+
+### Grades 9–12 final pre-publication audit · November 30
+
+- **Source evidence:** All 136 scoped ledger entries now identify supporting evidence. The final four Grade 9 entries cover Reconstruction, Standard Oil, Pullman, and Progressive Era reforms. The ledger tracks one claim per lesson.
+- **Course goals:** The four high-school courses use their own learning goals in student pages and teacher notes. Grade 9’s remaining state-framework labels, codes and links were removed from the draft. The Pages build excludes the historical audit and crosswalk from the published site.
+- **Reading and accessibility:** Reviewed source guidance, paragraph organization, response labels, and keyboard interactions in the draft. Automated axe checks found no violations in the main content on a sample of four lessons and four assessment pages at desktop and phone widths, with goals and rubric panels open and reduced motion enabled. Safari, assistive technology, and classroom reading trials remain unverified.
+- **Assessments:** All 36 units passed in desktop and phone-width Chromium. The suite exercises navigation, scoring, writing and rubric controls, and upper-grade evidence packets and response storage. Writing remains teacher-reviewed.
+- **Public site:** A Chromium smoke test using public-site responses rendered one assessment per grade and exercised feedback. Public Grade 11 and Grade 12 samples still showed three questions and no evidence packet. The draft uses six questions and evidence packets. Publish the reviewed revision before running post-deployment acceptance.
 
 The scorecard and gates below record the original audit baseline.
 

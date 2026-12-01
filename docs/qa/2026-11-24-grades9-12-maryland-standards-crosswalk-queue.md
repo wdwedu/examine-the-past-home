@@ -9,7 +9,7 @@ Grades 11–12 disciplinary-literacy benchmark: https://www.thecorestandards.org
 
 | Course | Lesson-level progress | Remaining alignment work |
 |---|---|---|
-| Grade 9 · U.S. History | 44 of 45 have a documented framework code and an exit ticket. Includes 42 high-school lessons, one bridge-unit lesson, and one Grade 8 review. Unit 9.4 also has a revised context lesson on the July Crisis. | The July Crisis lesson provides context without a separate code. Review the remaining objective coverage and breadth of composite objectives. |
+| Grade 9 · U.S. History | 44 of 45 have a course-written objective and source-linked exit ticket. The July Crisis lesson provides historical context. | The July Crisis lesson provides context without a separate code. Review the remaining objective coverage and breadth of composite objectives. |
 | Grade 10 · American Government | All 31 lessons have course-written goals and a source-linked exit ticket. All nine units have an evidence-based assessment. | Review classroom implementation and the public deployment during release. |
 | Grade 11 · Modern World History | All 40 lessons have course-written goals, a source guide, and an exit ticket. The 54 case studies and 11 unit assessments support comparative historical reasoning. | Complete public-deployment and classroom-use checks at release. |
 | Grade 12 · Social Studies Electives | All 20 lessons have course-written goals, source guides, exit tickets and independent research methods. All five unit assessments include a written task and source packet. | Complete public-deployment and classroom-use checks at release. |

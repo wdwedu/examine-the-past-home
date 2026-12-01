@@ -28,63 +28,19 @@ async function open(page, grade, unit) {
   assert.ok(response?.ok(), `Assessment request failed: ${unit}`);
 }
 
-async function checkGrade9Alignment(page) {
+async function checkGrade9LessonEvidence(page) {
   const response = await fetch(new URL("assets/grade9-grade5-template-data.json", root));
   assert.ok(response.ok);
   const { lessons } = await response.json();
-  const mapped = Object.entries(lessons).filter(([, lesson]) => lesson.marylandAlignment);
+  const mapped = Object.entries(lessons).filter(([, lesson]) => lesson.historicalInquiry);
   assert.equal(mapped.length, 44);
-  const imperialismCodes = mapped.filter(([, lesson]) => lesson.unit === "9.3")
-    .flatMap(([, lesson]) => lesson.marylandAlignment.code.split(" and "));
-  assert.deepEqual(imperialismCodes.sort(), ["USH.1.2.a", "USH.1.2.b", "USH.1.2.c", "USH.1.2.d"]);
-  const warCodes = mapped.filter(([, lesson]) => lesson.unit === "9.4")
-    .flatMap(([, lesson]) => lesson.marylandAlignment.code.split(" and "));
-  assert.deepEqual(warCodes.sort(), ["USH.2.1.a", "USH.2.1.b", "USH.2.1.c", "USH.2.1.d",
-    "USH.2.1.e", "USH.2.1.f", "USH.2.1.g"]);
-  const twentiesCodes = mapped.filter(([, lesson]) => lesson.unit === "9.5")
-    .flatMap(([, lesson]) => lesson.marylandAlignment.code.split(" and "));
-  assert.deepEqual(twentiesCodes.sort(), ["USH.2.2.a", "USH.2.2.b", "USH.2.2.c", "USH.2.2.d",
-    "USH.2.2.e", "USH.2.2.f", "USH.2.2.g"]);
-  const depressionCodes = mapped.filter(([, lesson]) => lesson.unit === "9.6")
-    .map(([, lesson]) => lesson.marylandAlignment.code);
-  assert.deepEqual(depressionCodes.sort(), ["USH.2.3.a", "USH.2.3.b", "USH.2.3.c", "USH.2.3.d"]);
-  const worldWarIICodes = mapped.filter(([, lesson]) => lesson.unit === "9.7")
-    .flatMap(([, lesson]) => lesson.marylandAlignment.code.split(" and "));
-  assert.deepEqual(worldWarIICodes.sort(), [
-    "USH.2.4.a", "USH.2.4.b", "USH.2.4.c", "USH.2.4.d", "USH.2.4.e", "USH.2.4.f",
-    "USH.2.5.a", "USH.2.5.b", "USH.2.5.c",
-  ]);
-  const coldWarCodes = mapped.filter(([, lesson]) => lesson.unit === "9.8")
-    .flatMap(([, lesson]) => lesson.marylandAlignment.code.split(" and "));
-  assert.deepEqual(coldWarCodes.sort(), [
-    "USH.3.2.a", "USH.3.2.b", "USH.3.2.c", "USH.3.2.d", "USH.3.2.e", "USH.3.2.f",
-    "USH.3.4.a", "USH.3.4.b", "USH.3.4.d",
-  ]);
-  const civilRightsCodes = mapped.filter(([, lesson]) => lesson.unit === "9.9")
-    .flatMap(([, lesson]) => lesson.marylandAlignment.code.split(" and "));
-  assert.deepEqual(civilRightsCodes.sort(), [
-    "USH.3.3.a", "USH.3.3.b", "USH.3.3.c", "USH.3.3.d", "USH.3.3.e", "USH.3.3.i", "USH.3.3.l",
-  ]);
-  const lateCenturyCodes = mapped.filter(([, lesson]) => lesson.unit === "9.10")
-    .flatMap(([, lesson]) => lesson.marylandAlignment.code.split(" and "));
-  assert.deepEqual(lateCenturyCodes.sort(), [
-    "USH.3.4.c", "USH.3.4.e", "USH.4.4.a", "USH.4.4.b", "USH.4.5.a", "USH.4.5.b", "USH.4.5.c",
-    "USH.5.1.a", "USH.5.1.b", "USH.5.1.c",
-  ]);
-  const twentyFirstCenturyCodes = mapped.filter(([, lesson]) => lesson.unit === "9.11")
-    .flatMap(([, lesson]) => lesson.marylandAlignment.code.split(" and "));
-  assert.deepEqual(twentyFirstCenturyCodes.sort(), [
-    "USH.5.2.a", "USH.5.2.b", "USH.5.2.d", "USH.5.3.b", "USH.5.3.c", "USH.5.3.d",
-  ]);
-  const frameworkIds = { content: 17926, bridge: 17926, review: 17918 };
-  for (const [slug, { unit, marylandAlignment: alignment }] of mapped) {
+  assert.doesNotMatch(JSON.stringify(lessons), /marylandAlignment|msde\.maryland|USH\.\d/i);
+  for (const [slug, { unit, historicalInquiry: alignment }] of mapped) {
     const url = new URL(`lessons/curriculum/${courses[9]}/${slug}/`, root);
     assert.ok((await page.goto(url.href, { waitUntil: "domcontentloaded" }))?.ok(), slug);
     const standards = page.locator("#plan details").filter({ has: page.getByText("Standards", { exact: true }) });
     await standards.locator("summary").click();
-    assert.ok((await standards.innerText()).includes(alignment.code), slug);
-    assert.equal(await standards.getByRole("link", { name: "Open Maryland framework" }).getAttribute("href"),
-      `https://msde.maryland.gov/media/${frameworkIds[alignment.kind]}#page=${alignment.page}`);
+    assert.equal(await page.locator('main a[href*="msde.maryland"], main a[href*="marylandpublicschools.org"]').count(), 0);
     const objectives = page.locator("#plan details").filter({ has: page.getByText("Objectives", { exact: true }) });
     await objectives.locator("summary").click();
     assert.ok((await objectives.innerText()).includes(alignment.objective));
@@ -158,7 +114,7 @@ async function checkGrade9Alignment(page) {
     assessment.getByRole("link", { name: "Open the full Unit 9.4 Assessment" }).click(),
   ]);
   await page.getByRole("heading", { name: "Document C · Versailles, Article X" }).waitFor();
-  console.log("PASS 44 Grade 9 alignments, July Crisis source links, and lesson-to-assessment navigation");
+  console.log("PASS 44 Grade 9 lesson objectives, July Crisis source links, and lesson-to-assessment navigation");
 }
 
 async function checkGrade10LessonEvidence(page, unit) {
@@ -510,7 +466,7 @@ try {
             console.log(`PASS Grade ${grade} · Unit ${unit} · ${mobile ? "mobile viewport" : "desktop"}`);
           }
           if (grade === 9) {
-            await checkGrade9Alignment(page);
+            await checkGrade9LessonEvidence(page);
             assert.deepEqual(errors, [], "Grade 9 lesson browser errors");
           }
           if (grade === 10) {

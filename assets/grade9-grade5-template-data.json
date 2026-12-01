@@ -250,10 +250,7 @@
           "summary": "Read the restriction on denying voting rights because of race, color, or previous condition of servitude. Contrast the legal text with evidence of violence and restrictions on Black voting; the amendment did not guarantee enforcement."
         }
       ],
-      "marylandAlignment": {
-        "code": "8.6.4.a",
-        "page": 29,
-        "kind": "review",
+      "historicalInquiry": {
         "objective": "Weigh factors that weakened federal protection for Reconstruction governments and Black voters in the 1870s.",
         "prompt": "Use the National Park Service study to explain how organized intimidation and changes in federal enforcement contributed to the end of Reconstruction. Which factor better explains what changed by 1877? Cite a dated detail and explain why the Fifteenth Amendment remained important after that turning point.",
         "criteria": "Explains two factors, weighs their significance with a dated example, and distinguishes the constitutional protection from its enforcement.",
@@ -265,7 +262,19 @@
           {
             "title": "National Archives · Fifteenth Amendment",
             "url": "https://www.archives.gov/milestone-documents/15th-amendment"
+          },
+          {
+            "title": "Library of Congress, Reconstruction overview",
+            "url": "https://guides.loc.gov/reconstruction"
+          },
+          {
+            "title": "National Archives, Fourteenth Amendment",
+            "url": "https://www.archives.gov/milestone-documents/14th-amendment"
           }
+        ],
+        "readingTitle": "Federal troop withdrawal and constitutional protections",
+        "reading": [
+          "Federal troops were withdrawn from their remaining positions supporting Reconstruction governments in 1877. The Fourteenth and Fifteenth Amendments remained in force. The withdrawal and the amendments answer different questions about what governments promised and how effectively those protections were enforced."
         ]
       }
     },
@@ -361,10 +370,7 @@
           "summary": "Compare federal railroad regulation with federal antitrust law; they governed different problems and should not be treated as interchangeable."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.BR.1.b",
-        "page": 7,
-        "kind": "bridge",
+      "historicalInquiry": {
         "objective": "Explain how business consolidation shaped competition and led to debate about federal regulation.",
         "prompt": "Choose a business or industry discussed in the lesson. Explain how consolidation could help it operate on a larger scale and how it could limit competition. Cite one detail from the lesson and a provision of the Sherman Act or Interstate Commerce Act to explain what lawmakers sought to change.",
         "criteria": "Distinguishes a possible benefit of scale from a cost of concentrated power and connects the chosen law to a specific practice.",
@@ -376,7 +382,15 @@
           {
             "title": "National Archives · Interstate Commerce Act",
             "url": "https://www.archives.gov/milestone-documents/interstate-commerce-act"
+          },
+          {
+            "title": "Standard Oil Co. v. United States, 221 U.S. 1, 77–82",
+            "url": "https://www.govinfo.gov/content/pkg/USREPORTS-221/pdf/USREPORTS-221-1.pdf"
           }
+        ],
+        "readingTitle": "A statute and a case",
+        "reading": [
+          "The Sherman Act addressed restraints of interstate trade and monopolization. In 1911 the Supreme Court upheld the dissolution of Standard Oil’s unlawful combination, with modifications to the decree. The records establish the legal issues and remedy. Use separate cost and price records to test claims about efficiency."
         ]
       }
     },
@@ -472,10 +486,7 @@
           "summary": "Riis documented tenement conditions through prose and illustrations. He was an advocate with particular editorial choices, not a neutral survey of every immigrant family."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.1.1.a",
-        "page": 9,
-        "kind": "content",
+      "historicalInquiry": {
         "objective": "Explain how collective action and federal intervention affected labor-management relations in the Pullman strike.",
         "prompt": "Use the strike report and the Library of Congress guide. Name a grievance of Pullman workers, explain how the American Railway Union broadened the dispute, and show how the federal response changed the workers’ leverage. Use two dated or specific details.",
         "criteria": "Traces a grievance, a union action, and the federal response. Explains how the balance of power changed.",
@@ -487,7 +498,19 @@
           {
             "title": "Library of Congress · Strikes and work stoppages",
             "url": "https://guides.loc.gov/organized-labor/strikes-lockouts"
+          },
+          {
+            "title": "U.S. Strike Commission, Chicago strike report, wages and rents",
+            "url": "https://librarycollections.law.umn.edu/documents/darrow/Report_Chicago_Strike_1894__Library_University_Illinois_Urbana_Champaign.pdf#page=37"
+          },
+          {
+            "title": "National Park Service, The Strike of 1894",
+            "url": "https://www.nps.gov/pull/learn/historyculture/the-strike-of-1894.htm"
           }
+        ],
+        "readingTitle": "Wages and rents in the Pullman dispute",
+        "reading": [
+          "The federal Strike Commission described wage reductions and reported that Pullman did not reduce rents accordingly. The National Park Service traces how a local walkout expanded into a railroad boycott and drew federal intervention. Distinguish the commission’s findings about company housing from the later account of the strike’s wider course."
         ]
       }
     },
@@ -583,10 +606,7 @@
           "summary": "Shows an earlier federal attempt to address railroad practices. Compare the act's authority with the remedies demanded in the 1892 platform."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.1.1.b",
-        "page": 9,
-        "kind": "content",
+      "historicalInquiry": {
         "objective": "Assess the effectiveness of the Populist movement using its demands and their political results.",
         "prompt": "Select one economic demand and one political reform in the 1892 Omaha Platform. Compare each with later federal policy, such as the Seventeenth Amendment or Congress’s approach to coinage. Decide whether the movement had more impact on what people debated or on the policies they secured.",
         "criteria": "Uses two actual platform demands and at least one later outcome. Distinguishes policy change from influence on debate.",
@@ -698,10 +718,7 @@
           "summary": "A structural reform requiring direct popular election of U.S. senators. Compare political reform with workplace reform rather than describing all Progressive goals as identical."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.1.1.c",
-        "page": 9,
-        "kind": "content",
+      "historicalInquiry": {
         "objective": "Evaluate the impact and limits of Progressive reforms addressing urban working conditions and political representation.",
         "prompt": "Compare the Seventeenth Amendment’s change to Senate elections with one workplace safety reform that followed the Triangle fire. For each, explain what changed. Then identify what additional evidence would show whether the reform improved political participation or safety in practice.",
         "criteria": "Explains direct election of senators and one specific safety reform. Distinguishes a change in law from evidence of its effects.",
@@ -714,6 +731,10 @@
             "title": "Cornell University · Triangle Fire and its legacy",
             "url": "https://trianglefire.ilr.cornell.edu/legacy/index.html"
           }
+        ],
+        "readingTitle": "Different reforms, different powers",
+        "reading": [
+          "The Seventeenth Amendment changed Senate selection from state legislatures to direct election. New York’s factory reforms after the Triangle fire addressed a different problem: workplace conditions. Compare the constitutional rule with Cornell’s history of factory reform. Each source establishes a specific result from one part of a broader movement."
         ]
       }
     },
@@ -809,10 +830,7 @@
           "summary": "Historical novel available in complete text. Its fictional characters are not witnesses; verify claims about conditions and law against separate contemporary records."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.1.1.c",
-        "page": 9,
-        "kind": "content",
+      "historicalInquiry": {
         "objective": "Evaluate the contribution of public reporting and advocacy to Progressive-era regulation of the food industry.",
         "prompt": "Compare a detail from The Jungle with the FDA account of food and drug regulation. Explain one way public attention shaped regulation and one reason the novel alone cannot establish what caused the law. Identify a group whose concerns the new law served and one whose concerns need other evidence.",
         "criteria": "Uses a specific detail from each source, distinguishes fiction from an agency history, and connects public pressure to a documented regulatory change.",
@@ -920,10 +938,7 @@
           "summary": "Specific opposition petition linked from the National Archives' Woman's Place in America document list. Compare the petition's stated argument with the 1920 amendment and with the records of suffrage supporters."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.1.1.d",
-        "page": 9,
-        "kind": "content",
+      "historicalInquiry": {
         "objective": "Evaluate the role of suffrage organizations in securing the Nineteenth Amendment and identify barriers that remained.",
         "prompt": "Choose one tactic used by the National American Woman Suffrage Association. Compare that tactic with an argument in the anti-suffrage petition. Cite the Nineteenth Amendment and explain a limit on voting access that persisted for some women after ratification.",
         "criteria": "Connects a specific NAWSA tactic to the campaign, accurately states what the amendment forbids, and identifies a documented barrier that persisted.",
@@ -1039,10 +1054,7 @@
           "summary": "Ratified April 8, 1913; changed the selection of senators. It did not itself create the Federal Reserve or Federal Trade Commission."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.1.1.e",
-        "page": 9,
-        "kind": "content",
+      "historicalInquiry": {
         "objective": "Compare how Theodore Roosevelt and Woodrow Wilson used presidential authority and federal institutions to pursue domestic reforms.",
         "prompt": "Compare Roosevelt’s use of presidential authority in conservation with Wilson’s support for the Federal Trade Commission. Identify who exercised authority under each approach and explain one change it made possible. Cite one documented action from each administration.",
         "criteria": "Names a dated action by each administration and distinguishes presidential action from authority that Congress granted to an agency.",
@@ -1158,10 +1170,7 @@
           "summary": "Dominican national-archives catalog record for Cuban revolutionary manifesto; Spanish original and the archive's bibliographic description require guided translation for English-language readers."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.1.2.a",
-        "kind": "content",
-        "page": 10,
+      "historicalInquiry": {
         "objective": "Weigh racial, economic, political, and strategic motives for U.S. overseas expansion.",
         "prompt": "Identify a racial, economic, political, and strategic motive for overseas expansion. Decide which two best explain the U.S. push to annex Hawaiʻi. Use the sources to explain why, and identify whose interests one author left out.",
         "criteria": "Distinguish the four motives, use specific evidence from two sources, and explain how the authors’ positions affect what their evidence can establish.",
@@ -1303,10 +1312,7 @@
         "QfsfoFqsFk4",
         0
       ],
-      "marylandAlignment": {
-        "code": "USH.1.2.b and USH.1.2.c",
-        "kind": "content",
-        "page": 10,
+      "historicalInquiry": {
         "objective": "Trace the origins and territorial effects of the Spanish–American War and compare the consequences of annexation in Hawaiʻi with those of the Philippine–American War.",
         "prompt": "Explain one condition and one event that pushed the United States toward war with Spain. Use Articles I–III to identify two territorial outcomes. Then compare how Native Hawaiians and Filipinos resisted U.S. control, and explain one consequence for each.",
         "criteria": "Distinguish a longer-term cause from an immediate event. Cite the treaty and evidence for both cases. Explain a consequence of each and keep the two wars in sequence.",
@@ -1439,10 +1445,7 @@
           "summary": "NARA's exhibition heading uses 1905 while the corollary was articulated in the 1904 annual message. Preserve this distinction rather than silently changing the date."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.1.2.d",
-        "kind": "content",
-        "page": 10,
+      "historicalInquiry": {
         "objective": "Explain a cause and a consequence of U.S. involvement in Latin America, China, and Japan.",
         "prompt": "For Panama, China, and Japan, name the policy or agreement and explain why U.S. officials pursued it and what followed. Cite a detail for each case. Compare two cases and identify one perspective missing from the records.",
         "criteria": "Give a historically accurate cause and consequence for all three cases. Distinguish a policy’s stated goal from an observed outcome and identify a perspective useful for checking that outcome.",
@@ -1681,10 +1684,7 @@
           "summary": "The Senate exhibits the April 2 proposal and dates congressional approval to April 6. Distinguish the introduction date on the record from the date Congress acted."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.1.a and USH.2.1.e",
-        "kind": "content",
-        "page": 11,
+      "historicalInquiry": {
         "objective": "Explain how German submarine warfare and the Zimmermann Telegram weakened U.S. neutrality, then assess the American military contribution to the Allied victory.",
         "prompt": "Write two short responses. First, use the telegram and Wilson’s message to weigh two pressures on neutrality. Then explain how the American Expeditionary Forces contributed to the Allied offensive in 1918 and name one reason the outcome depended on more than U.S. forces.",
         "criteria": "Distinguish the conditional German proposal from submarine attacks. Name the 1918 campaign, explain a specific U.S. contribution, and place it within the wider Allied effort.",
@@ -1813,10 +1813,7 @@
           "summary": "Supplementary collection containing multiple authors and dates; the collection page itself is not a singular period document."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.1.b and USH.2.1.c and USH.2.1.d",
-        "kind": "content",
-        "page": 11,
+      "historicalInquiry": {
         "objective": "Explain how mobilization and Black migration supported the war effort, evaluate restrictions on dissent, and trace wartime arguments for the Eighteenth and Nineteenth Amendments.",
         "prompt": "Make three evidence notes. Explain how draft registration and Black migration helped meet different wartime needs. Explain the purpose and one consequence of restricting dissent. Then compare one wartime argument used for each of the two amendments, naming one reason each reform also had roots before the war.",
         "criteria": "Connect one record to each wartime need, name who was affected by a speech restriction, and distinguish grain conservation and women’s war service as arguments for different reforms.",
@@ -1962,10 +1959,7 @@
           "summary": "Official retrospective Senate history documenting debates and votes; institutional secondary source, not an original 1919 floor transcript."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.1.f and USH.2.1.g",
-        "kind": "content",
-        "page": 11,
+      "historicalInquiry": {
         "objective": "Compare arguments over U.S. membership in the League of Nations and explain how the First Red Scare led to immigration enforcement and repression at home.",
         "prompt": "Explain why Wilson supported collective security and why Lodge sought limits on U.S. obligations under Article X. In a separate paragraph, use the 1918 law and one Red Scare case to trace how fear of radicalism led to a raid, detention, or deportation. Identify who was affected and what evidence would show whether others had similar experiences.",
         "criteria": "Explain one argument for League membership and one case for limiting it. For the Red Scare, distinguish the fears officials voiced, the legal authority they used, and the effect on a person or group.",
@@ -2094,10 +2088,7 @@
           "type": "Primary advertisement"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.2.b and USH.2.2.g",
-        "kind": "content",
-        "page": 12,
+      "historicalInquiry": {
         "objective": "Evaluate gains and limits in women’s public and working lives and explain how the Scopes trial exposed a dispute over public education.",
         "prompt": "Use the Women’s Bureau report and the suffrage overview to explain one gain and one limit for women in the 1920s. Then use the Butler Act and the trial overview to explain what supporters wanted schools to teach and why opponents challenged the law.",
         "criteria": "Name a documented gain and a continuing barrier. Explain the competing views about what public schools should teach and identify the Tennessee law that brought the dispute to court.",
@@ -2218,10 +2209,7 @@
           "type": "Primary-source exhibition collection"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.2.c and USH.2.2.d and USH.2.2.e",
-        "kind": "content",
-        "page": 12,
+      "historicalInquiry": {
         "objective": "Explain how Black cultural and political organizing advanced freedom, compare responses to citizenship discrimination, and examine how violence, laws, and eugenics restricted opportunity.",
         "prompt": "Make three evidence notes. Connect the Great Migration, Harlem Renaissance, and Garvey’s UNIA to Black community power. Compare one Asian naturalization case with the Indian Citizenship Act or LULAC’s organizing. Then choose two examples of exclusion or intimidation from the reading and explain how their effects differed.",
         "criteria": "Show how migration, art, and organizing worked in different ways. Distinguish citizenship eligibility from admission to the country. Support two consequences of discrimination with named sources and avoid generalizing one community’s experience to others.",
@@ -2389,10 +2377,7 @@
           "type": "Primary constitutional text"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.2.f",
-        "kind": "content",
-        "page": 12,
+      "historicalInquiry": {
         "objective": "Judge how effectively national Prohibition reduced alcohol consumption and how consistently governments enforced it.",
         "prompt": "Give two judgments about Prohibition, one about drinking and one about enforcement. Use the research estimates, the federal enforcement review, and the Eighteenth Amendment. Explain one limit of the evidence used to estimate drinking.",
         "criteria": "Distinguish what the amendment prohibited from what researchers measured. Explain the early decline and later rebound in estimated consumption and give an evidence-based judgment about enforcement.",
@@ -2509,10 +2494,7 @@
           "type": "Contemporary industry publication"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.2.a",
-        "kind": "content",
-        "page": 12,
+      "historicalInquiry": {
         "objective": "Explain how federal road policy, mass production, and credit changed what firms produced and what households could buy.",
         "prompt": "Build a three-step explanation linking the 1921 Federal Highway Act, auto production, and consumer demand. Contrast the effects of assembly-line production and installment credit. Use an advertisement to explain what companies promised and identify the extra evidence needed to know who could afford a car.",
         "criteria": "Identify a public policy and explain its connection to driving. Distinguish lower production costs from spreading household payments over time. Explain one limit of advertising as evidence about prosperity.",
@@ -2633,10 +2615,7 @@
           "type": "Secondary institutional economic history"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.3.a",
-        "kind": "content",
-        "page": 12,
+      "historicalInquiry": {
         "objective": "Distinguish causes of the 1929 stock market crash from factors that deepened and prolonged the Great Depression.",
         "prompt": "Explain how buying stocks with borrowed money made losses worse when prices fell. Then use the banking history and FDIC’s bank-suspension table to explain how later panics affected lending and spending. Identify what a date or a bank count alone cannot prove.",
         "criteria": "Separate the 1929 crash from the 1930–31 banking panics. Explain one mechanism for each and use a dated detail without treating a sequence as proof of a single cause.",
@@ -2753,10 +2732,7 @@
           "type": "Primary photographs in modern research guide"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.3.b",
-        "kind": "content",
-        "page": 12,
+      "historicalInquiry": {
         "objective": "Explain how economic collapse, the Dust Bowl, and discrimination affected different workers, families, and businesses.",
         "prompt": "Use Lange’s photo and two contextual readings to compare hardship in three settings: drought-stricken farm communities, workers or businesses facing falling demand, and Mexican-origin families facing pressure to leave. Add one example of employment or relief discrimination and explain one thing the photo cannot tell you.",
         "criteria": "Distinguish economic distress, environmental damage, and discriminatory action. Explain a concrete consequence in each setting. Identify one limit of using a single photograph as evidence for an entire group.",
@@ -2877,10 +2853,7 @@
           "type": "Primary speech transcript"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.3.c",
-        "kind": "content",
-        "page": 12,
+      "historicalInquiry": {
         "objective": "Evaluate how New Deal banking, regional development, labor, and social-insurance policies changed the economy and expanded government responsibility unevenly.",
         "prompt": "Create a four-row evidence chart for banking, the TVA, labor bargaining, and old-age insurance. Name the problem and the response in each row. Use at least one implementation record to show who benefited or bore a cost. Explain how one program changed what federal, state, or private actors were expected to do.",
         "criteria": "Distinguish the four policy mechanisms. Explain when one program reached people or changed their risks, and use a specific cost or coverage rule to qualify the result.",
@@ -3021,10 +2994,7 @@
           "type": "Secondary institutional legislative history"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.3.d",
-        "kind": "content",
-        "page": 12,
+      "historicalInquiry": {
         "objective": "Evaluate a near-term result and a lasting institutional change while identifying limits of New Deal coverage.",
         "prompt": "Build a timeline with the 1935 Social Security Act, the first monthly benefits in 1940, and the 1950 coverage amendments. Use the Wagner Act or the Fair Labor Standards Act for a second example. Explain what changed quickly, what took longer, and one way a law’s reach could fall short of its promise.",
         "criteria": "Use dated evidence for a near-term result and a lasting change. Distinguish enactment, implementation, and later expansion. Name an initial coverage limit.",
@@ -3149,10 +3119,7 @@
           "type": "Secondary institutional history"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.4.a",
-        "kind": "content",
-        "page": 13,
+      "historicalInquiry": {
         "objective": "Explain how dictatorship, imperial expansion, and appeasement contributed to war in Europe and Asia.",
         "prompt": "Build a two-region timeline. Compare Japan’s expansion in China with one example of German or Italian expansion. Then explain what Britain and France hoped to avoid at Munich and what happened by March 1939. Use the agreement and one dated event as evidence.",
         "criteria": "Connect leaders’ goals to a documented action in each region. Explain why concessions at Munich failed to prevent further expansion.",
@@ -3269,10 +3236,7 @@
           "type": "Secondary institutional history"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.4.b",
-        "kind": "content",
-        "page": 13,
+      "historicalInquiry": {
         "objective": "Evaluate how the Neutrality Acts, Lend-Lease, and Pearl Harbor changed the U.S. role in the war.",
         "prompt": "Compare three stages: a restriction under the Neutrality Acts, the aid authorized by Lend-Lease, and the decision Congress made after Pearl Harbor. Which stage ended formal neutrality toward Japan? Name the document that establishes the change.",
         "criteria": "Explain what each action changed. Distinguish sending material aid from a formal declaration of war and cite the date Congress acted.",
@@ -3393,10 +3357,7 @@
           "type": "Perpetrator primary document with museum interpretation"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.4.c",
-        "kind": "content",
-        "page": 13,
+      "historicalInquiry": {
         "objective": "Explain how Nazi antisemitism escalated into genocide and evaluate the pressures that shaped U.S. refugee and rescue decisions.",
         "prompt": "Use the Nuremberg Laws and the Wannsee Protocol to explain two stages in persecution. Then compare U.S. refugee policy before entry into the war with the creation of the War Refugee Board. Identify one pressure that limited the response and one way Gerda Schild Haas’s testimony adds a perspective absent from official records.",
         "criteria": "Connect anti-Jewish laws and wartime decisions to the escalation of genocide. Use dated evidence for the U.S. response and distinguish a family’s experience from what an official record can establish.",
@@ -3521,10 +3482,7 @@
           "type": "Primary historical record"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.5.a and USH.2.5.b and USH.2.5.c",
-        "kind": "content",
-        "page": 13,
+      "historicalInquiry": {
         "objective": "Compare the effects of wartime mobilization on employment, migration, and civil liberties for five communities.",
         "prompt": "Use two short evidence notes. First, explain how Black migration and the Bracero Program filled different labor needs. Compare opportunities and limits for women, Black workers, Mexican-origin workers, Japanese Americans, and Native Americans using the examples. Second, explain what Executive Order 9066 authorized and how the Korematsu and Endo decisions differed.",
         "criteria": "Distinguish contract labor from internal migration and identify a documented consequence for each community. Explain the legal difference between upholding an exclusion order and rejecting continued detention in Endo’s case.",
@@ -3661,10 +3619,7 @@
           "type": "Primary-source collection with modern catalog"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.2.4.d and USH.2.4.e and USH.2.4.f",
-        "kind": "content",
-        "page": 13,
+      "historicalInquiry": {
         "objective": "Compare turning points in Europe and the Pacific, weigh factors behind the U.S. decision to use atomic bombs, and assess how postwar institutions pursued security and economic stability.",
         "prompt": "Make three short evidence notes. Compare what Normandy and Midway changed. Then weigh two considerations in the U.S. atomic bomb decision and explain why the August timeline allows more than one explanation for Japan’s surrender. Finally, assign the UN, IMF, or World Bank to each problem: monitoring a ceasefire, a shortage of foreign currency for international payments, and financing reconstruction. Explain the choice for each.",
         "criteria": "Explain what each military turning point enabled, distinguish U.S. officials’ reasons from evidence of Japan’s surrender, and give a distinct purpose for each postwar institution.",
@@ -3814,10 +3769,7 @@
           "type": "Secondary institutional history"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.3.2.a and USH.3.2.b and USH.3.2.d",
-        "kind": "content",
-        "page": 15,
+      "historicalInquiry": {
         "objective": "Explain why the wartime alliance broke down, compare how containment was pursued in three regions, and connect Cold War fears to U.S. domestic politics.",
         "prompt": "Make three evidence notes. Compare one U.S. concern in Kennan’s telegram with one Soviet concern in Novikov’s. Then contrast a European alliance, military intervention in Korea, and covert intervention in Guatemala. Finally, explain one effect of Cold War fears on U.S. federal workers or congressional politics.",
         "criteria": "Distinguish ideology and economic interests from security claims. Identify what each intervention did and cite a specific domestic policy or event.",
@@ -3955,10 +3907,7 @@
           "type": "Secondary institutional history"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.3.2.c",
-        "kind": "content",
-        "page": 15,
+      "historicalInquiry": {
         "objective": "Trace the causes and course of the Korean War and distinguish an armistice from a permanent settlement.",
         "prompt": "Build a dated sequence from the division of Korea to the 1953 armistice. Explain how UN and Chinese intervention changed the war. Use the actual agreement to identify what it established and what it left unresolved. Give one consequence for Korean civilians.",
         "criteria": "Explain why rival governments and outside powers mattered. Cite an armistice provision, distinguish the ceasefire from a peace treaty, and identify a civilian consequence.",
@@ -4079,10 +4028,7 @@
           "type": "Primary historical record"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.3.2.e and USH.3.2.f",
-        "kind": "content",
-        "page": 15,
+      "historicalInquiry": {
         "objective": "Evaluate the purposes and limits of civil defense measures and explain the deterioration and consequences of U.S. relations with Cuba.",
         "prompt": "Compare the government’s intended use of the Interstate Highway System and the school drills shown in Duck and Cover. Give one plausible benefit and one limit for each. Then trace the Cuban Revolution, Bay of Pigs, and missile crisis. Use the embargo proclamation or Castro’s letter to explain a perspective or consequence that the reconnaissance photograph cannot show.",
         "criteria": "Distinguish a preparedness claim from evidence of effectiveness. Explain why Cuba and the United States reacted differently and identify one lasting consequence of the confrontation.",
@@ -4216,10 +4162,7 @@
           "type": "Archival research collection"
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.3.4.a and USH.3.4.b and USH.3.4.d",
-        "kind": "content",
-        "page": 17,
+      "historicalInquiry": {
         "objective": "Explain U.S. escalation, assess how different forms of antiwar protest mattered, and distinguish U.S. withdrawal from the fall of South Vietnam.",
         "prompt": "Use the Tonkin resolution, the Tet account, and the Paris agreement history to explain how U.S. policy changed. Compare the students’ armbands with a 1969 Moratorium demonstration, giving one documented effect of dissent and one limit of the evidence. Finally, explain why the U.S. withdrawal in 1973 did not settle the outcome in Vietnam.",
         "criteria": "Use dated evidence for escalation, a turning point, and withdrawal. Distinguish a court outcome from proof that protest directly changed war policy. Explain why South Vietnam remained vulnerable after U.S. combat forces left.",
@@ -4358,10 +4301,7 @@
           "summary": "Curated archival exhibition includes original organizational documents; select and cite a specific item for any documentary claim."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.3.3.l",
-        "kind": "content",
-        "page": 16,
+      "historicalInquiry": {
         "objective": "Explain how state and local officials used public policy to resist desegregation and how courts responded.",
         "prompt": "Use Plessy and Griffin to distinguish a state law requiring segregation from a county decision that resisted desegregation. Explain what Prince Edward County did to school funding and who could use the private alternative. Identify one action the Supreme Court ruled a federal court could take.",
         "criteria": "Identify the state and local actions, explain their effects on school access, and distinguish the county’s actions from the federal court response.",
@@ -4478,10 +4418,7 @@
           "summary": "Federal action in the Little Rock integration crisis; compare enforcement action with the prior court ruling."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.3.3.a",
-        "page": 16,
-        "kind": "content",
+      "historicalInquiry": {
         "objective": "Assess short- and long-term effects of Mendez and Brown on access to public education.",
         "prompt": "Compare Mendez and Brown. For each case, explain what the court decided, one near-term change or obstacle, and one longer-term effect on educational access. Use the court or archive records to support the comparison. Explain why a ruling can change the law before students see the change in their school.",
         "criteria": "Uses evidence from both cases, accurately distinguishes regional and nationwide legal reach, and assesses immediate and later effects.",
@@ -4610,10 +4547,7 @@
           "summary": "King's own argument for civil disobedience and direct action. Stanford provides scholarly context; quote or reproduce only within applicable permissions."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.3.3.b",
-        "kind": "content",
-        "page": 16,
+      "historicalInquiry": {
         "objective": "Evaluate how local leadership and collective action challenged unequal access to transportation, voting, and work.",
         "prompt": "Compare the Montgomery boycott, Selma voting rights campaign, and Memphis sanitation strike. Name a local organizer or group and describe what each campaign asked people to do. Choose one campaign and explain a documented effect and a limit.",
         "criteria": "Distinguish a boycott, voting rights march, and labor strike. Use the sources to connect each action with a goal and evaluate an outcome without treating one leader as the whole movement.",
@@ -4738,10 +4672,7 @@
           "summary": "Attributed presentation of Malcolm X's speech. Compare language and editorial context with original NYPL notes; avoid reproducing lengthy copyrighted text."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.3.3.d",
-        "kind": "content",
-        "page": 16,
+      "historicalInquiry": {
         "objective": "Compare Malcolm X’s call for political power with a later Black Power community program and evaluate evidence of its results.",
         "prompt": "Explain the political problem Malcolm X identified in his 1964 speech. Then use a photograph and its archive description to evaluate what the Black Panther Party’s Oakland breakfast program accomplished and what evidence would be needed to judge its reach. Distinguish the speaker from the later organization.",
         "criteria": "Identify a goal and method for each example. Use the Oakland record to explain a documented outcome and a limit without treating one program as the entire Black Power movement.",
@@ -4858,10 +4789,7 @@
           "summary": "Statute targeted racial restrictions in voting and instituted important federal enforcement powers; passage is not sufficient proof of local compliance."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.3.3.c and USH.3.3.e and USH.3.3.i",
-        "kind": "content",
-        "page": 16,
+      "historicalInquiry": {
         "objective": "Evaluate how federal laws, court decisions, and executive action changed access to voting, employment, public accommodations, health coverage, and immigration.",
         "prompt": "Write three evidence notes. First, compare two civil rights protections and use a court case or voter registration data to test an effect. Second, use Medicare or Medicaid to explain how the Great Society expanded the New Deal’s social protections. Third, compare what the 1965 immigration law changed with later census evidence. Explain why a law or a speech cannot by itself prove how people experienced the change.",
         "criteria": "Distinguish the legal tools and identify whom they covered. Cite an implementation measure or a documented outcome. Separate what immigration law changed, what the census measured, and what evidence would establish public attitudes.",
@@ -5016,10 +4944,7 @@
           "summary": "A dated transcript of Nixon and Haldeman’s Oval Office conversation. The conversation provides evidence about the proposed response to the investigation."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.3.4.c and USH.3.4.e",
-        "kind": "content",
-        "page": 17,
+      "historicalInquiry": {
         "objective": "Explain how Watergate became a constitutional crisis and compare reforms associated with Vietnam and Watergate.",
         "prompt": "Build a short chain linking the break-in, the dispute over the tapes, the Supreme Court ruling, and Nixon’s resignation. Compare one reform connected to Vietnam with one connected to Watergate-era accountability. Use the trust survey to explain what declined and why the survey alone cannot identify a single cause.",
         "criteria": "Distinguish a recording from the ruling that required its release. Identify what each reform tried to change. Use a dated survey comparison without turning it into proof of causation.",
@@ -5144,10 +5069,7 @@
           "summary": "Enacted tax-law text in Statutes at Large; distinguish legal changes from later employment, inflation and deficit outcomes."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.4.4.a and USH.4.4.b",
-        "kind": "content",
-        "page": 20,
+      "historicalInquiry": {
         "objective": "Explain how tax and social issues helped build the New Right, and evaluate Reagan-era economic policy using historical data.",
         "prompt": "Explain how a tax revolt and one issue important to religious conservatives brought people into the New Right. Then compare the 1981 tax law’s stated strategy with two budget or employment figures from different years. Use the Federal Reserve history to explain why tax policy cannot explain the whole economic record.",
         "criteria": "Use named evidence for two strands of the coalition, distinguish tax and spending decisions from monetary policy, and explain what budget or labor data can and cannot establish.",
@@ -5281,10 +5203,7 @@
           "summary": "Secondary synthesis of late Soviet reforms, nationalist movements and dissolution; students still need independently dated original East European and Soviet records."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.4.5.a and USH.4.5.b and USH.4.5.c",
-        "kind": "content",
-        "page": 20,
+      "historicalInquiry": {
         "objective": "Compare congressional oversight of U.S. intervention in Nicaragua, U.S.–Soviet arms diplomacy, and the coalition response to Iraq’s invasion of Kuwait.",
         "prompt": "Make three evidence notes. Explain what Iran-Contra investigators examined about aid to the Nicaraguan Contras. Compare what the INF Treaty accomplished with why the Berlin Wall opened. Then identify why the 1991 coalition intervened in Kuwait and what its military campaign achieved.",
         "criteria": "Distinguish covert action, a negotiated treaty, and a coalition response. Cite one record for each and explain a limit of using a U.S. document to explain decisions overseas.",
@@ -5418,10 +5337,7 @@
           "summary": "Independent federal economic evaluation using model-based estimates and data; method and scope must be stated."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.5.1.a and USH.5.1.b and USH.5.1.c",
-        "kind": "content",
-        "page": 21,
+      "historicalInquiry": {
         "objective": "Distinguish trade agreements, changes in production, and Internet access as factors shaping the late-twentieth-century economy and public life.",
         "prompt": "Explain what the NAFTA implementation act changed. Use the trade or productivity study to describe why different workers or sectors could experience different effects. Then compare the household Internet survey with the 2000 election survey. Explain what each measured and whose experience a national average can hide.",
         "criteria": "Distinguish an enacted trade policy, an economic estimate, and survey evidence. Connect one production change and one communications change to a specific outcome or limitation.",
@@ -5547,10 +5463,7 @@
           "summary": "Curated path to firsthand accounts. Select age-appropriate dated item; the museum resource page is not a single eyewitness report."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.5.3.b and USH.5.3.c and USH.5.3.d",
-        "kind": "content",
-        "page": 23,
+      "historicalInquiry": {
         "objective": "Trace al-Qaeda’s development, evaluate a civil-liberties tradeoff, and compare the U.S. wars in Afghanistan and Iraq.",
         "prompt": "Explain one step in al-Qaeda’s development, compare the stated grounds for force in the two authorizations, and evaluate the security and privacy tradeoff in one post-9/11 policy. Cite a dated source for each part.",
         "criteria": "Distinguish al-Qaeda from the Taliban and from communities targeted by backlash. Explain one difference between the authorizations and what later evidence adds to the debate over a domestic policy.",
@@ -5688,10 +5601,7 @@
           "summary": "Dated survey-based study of changing mobile connectivity. Compare the same subgroup and definitions before asserting growth."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.5.2.a",
-        "kind": "content",
-        "page": 22,
+      "historicalInquiry": {
         "objective": "Analyze what research on digital news habits can show about political divisions and what it leaves unresolved.",
         "prompt": "Explain one difference between the NTIA measures. Use a Pew survey finding to explain how digital news can contribute to separate information environments, and identify what the survey cannot establish about cause and effect.",
         "criteria": "Name the year, population, and behavior for each NTIA statistic you cite. Distinguish differences in news habits from evidence that media use caused political divisions.",
@@ -5816,10 +5726,7 @@
           "summary": "Retrospective participant oral history about earlier civil-rights struggles. First-person testimony is original to the interview date; memories of earlier events need corroboration."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.5.2.d",
-        "kind": "content",
-        "page": 22,
+      "historicalInquiry": {
         "objective": "Compare advocacy and litigation at selected turning points in LGBTQ+ rights and distinguish legal change from implementation.",
         "prompt": "Compare Milk’s letter and Obergefell. Identify who acted, the action each record sought or required, and one difference in legal effect. Use the ADA to identify another route to a legal protection and name evidence that could show how one protection worked in practice.",
         "criteria": "Identify advocacy, a court holding, and a statute as distinct tools. Attribute the records to the people or institutions that created them and give a specific example of evidence about implementation.",
@@ -5944,10 +5851,7 @@
           "summary": "Enacted domestic regulatory law useful for comparing global economic crises and national policy responses; it is not an international treaty."
         }
       ],
-      "marylandAlignment": {
-        "code": "USH.5.2.b",
-        "kind": "content",
-        "page": 22,
+      "historicalInquiry": {
         "objective": "Explain how the Paris Agreement framed U.S. climate policy and distinguish an international commitment, a national target, and an actual outcome.",
         "prompt": "Use Article 4 and the first U.S. climate submission to explain who sets the target, identify its baseline and deadline, and describe how to test whether it was reached. Then give one difference between the agreement and a domestic law such as Dodd-Frank.",
         "criteria": "Separate the collective process from the U.S. target. Name the baseline and target years and describe a fair comparison of actual emissions.",
