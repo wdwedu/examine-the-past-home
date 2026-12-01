@@ -218,6 +218,7 @@
       ],
       "activity": "Resource council",
       "task": "Decide how a fictional community might share a limited resource, then compare your reasoning with nation-specific evidence.",
+      "exitPrompt": "Name one decision a real Indigenous community made about a shared resource. Cite the source you used. Explain one way the decision was similar to or different from your fictional council’s decision.",
       "options": [
         "Political decisions and environmental knowledge interacted in diverse ways.",
         "No community had rules for shared resources.",
