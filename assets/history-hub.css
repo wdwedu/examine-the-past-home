@@ -252,3 +252,10 @@ html body.etp-curriculum .etp-unit-lessons>.etp-lesson-link:hover::before,
 html body.etp-curriculum .etp-unit-lessons>.etp-lesson-link:focus-visible::before{
  background-position:0 0;
 }
+
+/* Course outlines are readable while their optional catalog details load. */
+html body.etp-curriculum main[data-lesson-course][data-lesson-outline]:has(.etp-preview-label:not(.etp-load-error)) {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}

@@ -5972,7 +5972,7 @@
       "grade": null,
       "title": "Black History",
       "subtitle": "Africa, African America, and Historical Legacy",
-      "description": "A full-year sequence of two semester courses, plus illustrated Black History Heroes lessons.",
+      "description": "Explore African American History, African History, and the Black History Heroes lesson collection.",
       "essentialQuestion": "How can historical inquiry help us evaluate evidence, context, change, and diverse perspectives?",
       "section": "EXTENDED",
       "image": "assets/halls/hall-chapter-10-black-women-leaders.webp",
@@ -5987,17 +5987,17 @@
         {
           "id": "african-american-history",
           "title": "African American History",
-          "subtitle": "Semester 1 · African American History"
+          "subtitle": "Part 1 · African American History"
         },
         {
           "id": "african-history",
           "title": "African History",
-          "subtitle": "Semester 2 · African History"
+          "subtitle": "Part 2 · African History"
         },
         {
           "id": "black-history-heroes",
           "title": "Black History Heroes Lessons",
-          "subtitle": "141 illustrated historical-figure learning experiences",
+          "subtitle": "140 illustrated historical figure learning experiences",
           "url": "../black-history-heroes/"
         }
       ]
@@ -7215,8 +7215,8 @@
     {
       "id": "african-history",
       "title": "African History",
-      "subtitle": "Semester 2 of the Black History sequence",
-      "description": "Four units with a suggested 18-week schedule, including time for a longer inquiry.",
+      "subtitle": "Part 2 of the Black History sequence",
+      "description": "Four units for teachers to use with flexible pacing.",
       "grade": null,
       "section": "BLACK HISTORY PATHWAY",
       "essentialQuestion": "How can evidence reveal historical change, continuity and the diversity of Black historical experiences?",
@@ -7261,18 +7261,27 @@
               "id": "african-history-AF1-2",
               "title": "Nubian Leadership and the Twenty-Fifth Dynasty",
               "slug": "nubian-leadership-and-the-twenty-fifth-dynasty",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af1",
               "unitNumber": "AF1",
-              "overview": "Planned inquiry into Nubian Leadership and the Twenty-Fifth Dynasty within Ancient African Civilizations.",
+              "overview": "In the eighth century BCE, Kushite rulers extended their power into Egypt. Pharaohs of the Twenty-Fifth Dynasty governed from within an Egyptian political tradition while remaining connected to older centers in Nubia. Their monuments and burials offer different clues about how that relationship worked.",
               "objectives": [
-                "Identify a historically supportable claim about Nubian Leadership and the Twenty-Fifth Dynasty.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate nubian leadership and the twenty-fifth dynasty?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did Kushite rulers express authority in Egypt while maintaining ties to Nubia?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "The Met · Shabti of Taharqo",
+                  "url": "https://www.metmuseum.org/art/collection/search/544883"
+                },
+                {
+                  "title": "UNESCO · Sites of the Napatan region",
+                  "url": "https://whc.unesco.org/en/list/1073/"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/nubian-leadership-and-the-twenty-fifth-dynasty/"
             },
@@ -7280,18 +7289,27 @@
               "id": "african-history-AF1-3",
               "title": "Ancient Aksum and African Trade",
               "slug": "ancient-aksum-and-african-trade",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af1",
               "unitNumber": "AF1",
-              "overview": "Planned inquiry into Ancient Aksum and African Trade within Ancient African Civilizations.",
+              "overview": "Aksum developed in the northern Horn of Africa, where highland centers could connect with Red Sea trade routes. Its rulers built monuments and issued coins. Different kinds of evidence help separate the kingdom’s political organization from the routes used by merchants.",
               "objectives": [
-                "Identify a historically supportable claim about Ancient Aksum and African Trade.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate ancient aksum and african trade?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did Aksum’s location and institutions connect its rulers to long-distance exchange?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "UNESCO · Aksum",
+                  "url": "https://whc.unesco.org/en/list/15/"
+                },
+                {
+                  "title": "The Met · Africa and Byzantium exhibition objects",
+                  "url": "https://www.metmuseum.org/exhibitions/africa-byzantium/exhibition-objects"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/ancient-aksum-and-african-trade/"
             },
@@ -7299,18 +7317,27 @@
               "id": "african-history-AF1-4",
               "title": "African Civilizations Beyond Egypt",
               "slug": "african-civilizations-beyond-egypt",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af1",
               "unitNumber": "AF1",
-              "overview": "Planned inquiry into African Civilizations Beyond Egypt within Ancient African Civilizations.",
+              "overview": "Aksum and Great Zimbabwe developed in different regions and reached their major phases in different centuries. Their archaeological records make them useful for comparison. Monument size alone cannot tell us how either society governed or how its inhabitants spent their days.",
               "objectives": [
-                "Identify a historically supportable claim about African Civilizations Beyond Egypt.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate african civilizations beyond egypt?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "What can comparing cities in different African regions reveal about political organization?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "UNESCO · Aksum",
+                  "url": "https://whc.unesco.org/en/list/15/"
+                },
+                {
+                  "title": "UNESCO · Great Zimbabwe",
+                  "url": "https://whc.unesco.org/en/list/364/"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/african-civilizations-beyond-egypt/"
             }
@@ -7338,18 +7365,27 @@
               "id": "african-history-AF2-1",
               "title": "The Ghana Empire and West African Trade",
               "slug": "the-ghana-empire-and-west-african-trade",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af2",
               "unitNumber": "AF2",
-              "overview": "Planned inquiry into The Ghana Empire and West African Trade within Medieval African Kingdoms.",
+              "overview": "Ancient Ghana was a Soninke-led state in the western Sahel. Its name should not be confused with the location of the present-day Republic of Ghana. Trade connected producing regions, caravan merchants, and political centers. A ruler could benefit by influencing markets and routes even when production happened elsewhere.",
               "objectives": [
-                "Identify a historically supportable claim about The Ghana Empire and West African Trade.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate the ghana empire and west african trade?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did control over trade routes contribute to the power of ancient Ghana?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "The Met · The Trans-Saharan Gold Trade",
+                  "url": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century"
+                },
+                {
+                  "title": "OECD · Atlas of the Sahara–Sahel",
+                  "url": "https://www.oecd.org/en/publications/an-atlas-of-the-sahara-sahel_9789264222359-en.html"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/the-ghana-empire-and-west-african-trade/"
             },
@@ -7357,18 +7393,27 @@
               "id": "african-history-AF2-2",
               "title": "Sundiata Keita and the Mali Empire",
               "slug": "sundiata-keita-and-the-mali-empire",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af2",
               "unitNumber": "AF2",
-              "overview": "Planned inquiry into Sundiata Keita and the Mali Empire within Medieval African Kingdoms.",
+              "overview": "Sundiata, also written Sunjata, is remembered as a founder of the Mali Empire in the thirteenth century. Oral versions of his story are evidence about historical memory as well as possible clues about the past. Comparing a recorded version with a historical account makes the strengths and limits of both more visible.",
               "objectives": [
-                "Identify a historically supportable claim about Sundiata Keita and the Mali Empire.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate sundiata keita and the mali empire?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How can oral tradition and other sources help explain the rise of Mali?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "University of Birmingham · A study of the Sunjata tradition",
+                  "url": "https://etheses.bham.ac.uk/id/eprint/12573/1/Bulman1990PhD.pdf#page=46"
+                },
+                {
+                  "title": "The Met · Mali and the gold trade",
+                  "url": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/sundiata-keita-and-the-mali-empire/",
               "relatedExistingUrl": "/lessons/black-history-heroes/sundiata/"
@@ -7377,18 +7422,27 @@
               "id": "african-history-AF2-3",
               "title": "Mansa Musa and the Global Significance of Mali",
               "slug": "mansa-musa-and-the-global-significance-of-mali",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af2",
               "unitNumber": "AF2",
-              "overview": "Planned inquiry into Mansa Musa and the Global Significance of Mali within Medieval African Kingdoms.",
+              "overview": "Mansa Musa ruled Mali in the fourteenth century and made a pilgrimage to Mecca in the 1320s. Mali was already part of long-distance commercial networks. A journey through places such as Cairo could make the ruler and his wealth better known to audiences outside Mali.",
               "objectives": [
-                "Identify a historically supportable claim about Mansa Musa and the Global Significance of Mali.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate mansa musa and the global significance of mali?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "Why did Mansa Musa’s pilgrimage make Mali more visible abroad, and what can outside depictions tell us?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "The Met · Gold trade and Mali",
+                  "url": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century"
+                },
+                {
+                  "title": "Bibliothèque nationale de France · Catalan Atlas (detail)",
+                  "url": "https://commons.wikimedia.org/wiki/File:African_king_from_Catalan_Atlas_(1375).jpg"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/mansa-musa-and-the-global-significance-of-mali/"
             },
@@ -7396,18 +7450,27 @@
               "id": "african-history-AF2-4",
               "title": "Great Zimbabwe and Southern African Development",
               "slug": "great-zimbabwe-and-southern-african-development",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af2",
               "unitNumber": "AF2",
-              "overview": "Planned inquiry into Great Zimbabwe and Southern African Development within Medieval African Kingdoms.",
+              "overview": "Great Zimbabwe was a major southern African center linked to Shona civilization. Its impressive dry-stone structures and evidence of imported goods speak to different parts of its history. A community can participate in distant exchange while drawing on local expertise for construction.",
               "objectives": [
-                "Identify a historically supportable claim about Great Zimbabwe and Southern African Development.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate great zimbabwe and southern african development?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "What evidence connects Great Zimbabwe’s local builders and rulers to regional and international exchange?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "UNESCO · Great Zimbabwe National Monument",
+                  "url": "https://whc.unesco.org/en/list/364/"
+                },
+                {
+                  "title": "UNESCO · Aksum",
+                  "url": "https://whc.unesco.org/en/list/15/"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/great-zimbabwe-and-southern-african-development/"
             }
@@ -7435,18 +7498,27 @@
               "id": "african-history-AF3-1",
               "title": "Trans-Saharan Trade Networks",
               "slug": "trans-saharan-trade-networks",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af3",
               "unitNumber": "AF3",
-              "overview": "Planned inquiry into Trans-Saharan Trade Networks within African Culture, Commerce, and Society.",
+              "overview": "Trade across the Sahara depended on people who financed, guided, protected, and supplied caravans. The routes connected towns and changing markets over centuries. Exchange moved goods and could help connect communities through ideas, learning, and religious practice.",
               "objectives": [
-                "Identify a historically supportable claim about Trans-Saharan Trade Networks.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate trans-saharan trade networks?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did people make exchange across the Sahara possible, and how did shifting routes affect trading towns?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "OECD · Atlas of the Sahara–Sahel",
+                  "url": "https://www.oecd.org/en/publications/an-atlas-of-the-sahara-sahel_9789264222359-en.html"
+                },
+                {
+                  "title": "The Met · The Trans-Saharan Gold Trade",
+                  "url": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/trans-saharan-trade-networks/"
             },
@@ -7454,18 +7526,27 @@
               "id": "african-history-AF3-2",
               "title": "African Intellectual Traditions and Timbuktu",
               "slug": "african-intellectual-traditions-and-timbuktu",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af3",
               "unitNumber": "AF3",
-              "overview": "Planned inquiry into African Intellectual Traditions and Timbuktu within African Culture, Commerce, and Society.",
+              "overview": "Timbuktu developed as a center of exchange, scholarship, and religious life. Manuscripts preserved in collections show that intellectual work covered a range of subjects. Buildings document institutions and public places, while manuscripts provide more direct evidence of what writers and readers considered.",
               "objectives": [
-                "Identify a historically supportable claim about African Intellectual Traditions and Timbuktu.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate african intellectual traditions and timbuktu?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How do manuscripts and buildings help explain Timbuktu’s role as a place of learning?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "Library of Congress · Ancient Manuscripts from the Desert Libraries of Timbuktu",
+                  "url": "https://www.loc.gov/exhibits/mali/mali-overview.html"
+                },
+                {
+                  "title": "UNESCO · Timbuktu",
+                  "url": "https://whc.unesco.org/en/list/119/"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/african-intellectual-traditions-and-timbuktu/"
             },
@@ -7473,18 +7554,27 @@
               "id": "african-history-AF3-3",
               "title": "Women and Leadership in African History",
               "slug": "women-and-leadership-in-african-history",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af3",
               "unitNumber": "AF3",
-              "overview": "Planned inquiry into Women and Leadership in African History within African Culture, Commerce, and Society.",
+              "overview": "Women’s authority took different forms across African societies. Compare the early sixteenth-century Edo court figure Idia with Taytu Betul, who appears in Ethiopian depictions of the 1896 Battle of Adwa. These examples are separated by centuries and tell us about particular political settings.",
               "objectives": [
-                "Identify a historically supportable claim about Women and Leadership in African History.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate women and leadership in african history?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did two women exercise power in distinct political and cultural settings?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "The Met · Pendant mask of Ìyọ́bà Idià",
+                  "url": "https://www.metmuseum.org/art/collection/search/318622"
+                },
+                {
+                  "title": "Smithsonian · Painting of the Battle of Adwa",
+                  "url": "https://www.si.edu/object/nmnhanthropology_8378154"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/women-and-leadership-in-african-history/"
             },
@@ -7492,18 +7582,27 @@
               "id": "african-history-AF3-4",
               "title": "African Art, Religion, and Cultural Systems",
               "slug": "african-art-religion-and-cultural-systems",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af3",
               "unitNumber": "AF3",
-              "overview": "Planned inquiry into African Art, Religion, and Cultural Systems within African Culture, Commerce, and Society.",
+              "overview": "Art objects and buildings were made for particular audiences and uses. An Edo court pendant and Timbuktu’s religious architecture help us ask different questions about authority, belief, and public memory. The comparison starts with specific contexts before making broader claims.",
               "objectives": [
-                "Identify a historically supportable claim about African Art, Religion, and Cultural Systems.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate african art, religion, and cultural systems?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How can an object reveal a community’s beliefs, institutions, or public memory?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "The Met · Pendant mask of Ìyọ́bà Idià",
+                  "url": "https://www.metmuseum.org/art/collection/search/318622"
+                },
+                {
+                  "title": "UNESCO · Timbuktu",
+                  "url": "https://whc.unesco.org/en/list/119/"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/african-art-religion-and-cultural-systems/"
             }
@@ -7531,18 +7630,27 @@
               "id": "african-history-AF4-1",
               "title": "The Scramble for Africa",
               "slug": "the-scramble-for-africa",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af4",
               "unitNumber": "AF4",
-              "overview": "Planned inquiry into The Scramble for Africa within Colonialism and Modern Africa.",
+              "overview": "European competition for control of African territories intensified in the late nineteenth century. The Berlin Conference was one part of a longer process. European powers created rules for recognizing certain claims, while African governments faced these pressures with different strategies and outcomes.",
               "objectives": [
-                "Identify a historically supportable claim about The Scramble for Africa.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate the scramble for africa?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did international agreements shape European colonial expansion, and whose authority did those agreements overlook?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "German Federal Foreign Office · General Act of the Berlin Conference",
+                  "url": "https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414"
+                },
+                {
+                  "title": "Smithsonian · Battle of Adwa painting",
+                  "url": "https://www.si.edu/object/battle-adwa%3Anmafa_2003-19-1"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/the-scramble-for-africa/"
             },
@@ -7550,18 +7658,27 @@
               "id": "african-history-AF4-2",
               "title": "African Resistance to Colonial Rule",
               "slug": "african-resistance-to-colonial-rule",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af4",
               "unitNumber": "AF4",
-              "overview": "Planned inquiry into African Resistance to Colonial Rule within Colonialism and Modern Africa.",
+              "overview": "At Adwa in 1896, Ethiopian forces defeated an Italian invasion. Preserving political independence in that struggle was significant, but one victory does not represent every African response to colonization. Artworks and later historical studies can show how the event’s meaning changed in public memory.",
               "objectives": [
-                "Identify a historically supportable claim about African Resistance to Colonial Rule.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate african resistance to colonial rule?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How can sources help us distinguish the event of resistance from the way it is remembered?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "Smithsonian · Ethiopian painting of Adwa",
+                  "url": "https://www.si.edu/object/nmnhanthropology_8378154"
+                },
+                {
+                  "title": "Smithsonian Libraries · Pankhurst’s study of Adwa paintings",
+                  "url": "https://www.si.edu/object/battle-adwa-1896-depicted-traditional-ethiopian-artists%3Asiris_sil_547825"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/african-resistance-to-colonial-rule/"
             },
@@ -7569,18 +7686,27 @@
               "id": "african-history-AF4-3",
               "title": "Independence and Decolonization",
               "slug": "independence-and-decolonization",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af4",
               "unitNumber": "AF4",
-              "overview": "Planned inquiry into Independence and Decolonization within Colonialism and Modern Africa.",
+              "overview": "Independence happened at different times and through different political processes across Africa. In 1957 Ghana sought admission to the United Nations. In 1960 the UN General Assembly adopted a broader declaration on colonial independence. The documents help separate a specific national milestone from changing international expectations.",
               "objectives": [
-                "Identify a historically supportable claim about Independence and Decolonization.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate independence and decolonization?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How can we distinguish a country gaining sovereignty from the wider international process of decolonization?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "United Nations Treaty Series · Ghana’s membership application",
+                  "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20261/v261.pdf#page=125"
+                },
+                {
+                  "title": "United Nations · Declaration on granting independence to colonial countries and peoples",
+                  "url": "https://legal.un.org/avl/ha/dicc/dicc.html"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/independence-and-decolonization/"
             },
@@ -7588,18 +7714,27 @@
               "id": "african-history-AF4-4",
               "title": "Modern African Nations and Global Influence",
               "slug": "modern-african-nations-and-global-influence",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-history-unit-af4",
               "unitNumber": "AF4",
-              "overview": "Planned inquiry into Modern African Nations and Global Influence within Colonialism and Modern Africa.",
+              "overview": "Independent African governments have pursued cooperation through institutions including the Organization of African Unity and its successor, the African Union. Specific policies, such as a continental free trade area, provide examples of how governments try to act together while retaining their different priorities.",
               "objectives": [
-                "Identify a historically supportable claim about Modern African Nations and Global Influence.",
-                "Compare historical evidence and perspectives.",
-                "Explain the significance and limitations of a historical interpretation."
+                "Use evidence to answer the lesson inquiry.",
+                "Compare what two sources can show.",
+                "Write a supported response and identify a limit of the evidence."
               ],
-              "inquiryQuestion": "How can sources help us investigate modern african nations and global influence?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How have African governments used regional cooperation to shape their choices and influence?",
+              "assessmentPlan": "Two-question self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "African Union · Institutional overview",
+                  "url": "https://au.int/en/overview"
+                },
+                {
+                  "title": "African Union · African Continental Free Trade Area",
+                  "url": "https://au.int/en/african-continental-free-trade-area"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-history/modern-african-nations-and-global-influence/"
             }
@@ -7618,8 +7753,8 @@
     {
       "id": "african-american-history",
       "title": "African American History",
-      "subtitle": "Semester 1 of the Black History sequence",
-      "description": "Four units with a suggested 18-week schedule, including time for a longer inquiry.",
+      "subtitle": "Part 1 of the Black History sequence",
+      "description": "Four units for teachers to use with flexible pacing.",
       "grade": null,
       "section": "BLACK HISTORY PATHWAY",
       "essentialQuestion": "How can evidence reveal historical change, continuity and the diversity of Black historical experiences?",
