@@ -7780,18 +7780,27 @@
               "id": "african-american-history-AA1-1",
               "title": "African Societies Before the Atlantic Slave Trade",
               "slug": "african-societies-before-the-atlantic-slave-trade",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa1",
               "unitNumber": "AA1",
-              "overview": "Planned inquiry into African Societies Before the Atlantic Slave Trade within African Origins and the Atlantic World.",
+              "overview": "Before and during the rise of Atlantic trafficking, African societies had their own political systems, cities, commercial networks, and cultural traditions. The Mali Empire drew power from West African networks, while Great Zimbabwe developed in southern Africa. These examples represent particular places and times. They help establish a historical starting point for the course and support questions about the diverse origins of people forcibly moved across the Atlantic.",
               "objectives": [
                 "Identify a historically supportable claim about African Societies Before the Atlantic Slave Trade.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate african societies before the atlantic slave trade?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How does evidence of African societies before large-scale Atlantic trafficking change the way we tell African American history?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "The Met · Gold trade in Ghana and Mali",
+                  "url": "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century"
+                },
+                {
+                  "title": "UNESCO · Great Zimbabwe",
+                  "url": "https://whc.unesco.org/en/list/364/"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/african-societies-before-the-atlantic-slave-trade/"
             },
@@ -7799,18 +7808,27 @@
               "id": "african-american-history-AA1-2",
               "title": "The Transatlantic Slave Trade",
               "slug": "the-transatlantic-slave-trade",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa1",
               "unitNumber": "AA1",
-              "overview": "Planned inquiry into The Transatlantic Slave Trade within African Origins and the Atlantic World.",
+              "overview": "European and American merchants organized voyages that forcibly transported enslaved Africans to the Americas. The Middle Passage was the Atlantic crossing within this system. Researchers reconstruct patterns of departures and arrivals from surviving records and use estimates to account for gaps. Personal accounts can document experiences that are largely absent from commercial records.",
               "objectives": [
                 "Identify a historically supportable claim about The Transatlantic Slave Trade.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate the transatlantic slave trade?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "What can voyage records and a first-person narrative reveal about forced movement across the Atlantic?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "SlaveVoyages · Trans-Atlantic estimates",
+                  "url": "https://www.slavevoyages.org/assessment/estimates"
+                },
+                {
+                  "title": "Olaudah Equiano’s narrative · Documenting the American South",
+                  "url": "https://docsouth.unc.edu/neh/equiano1/equiano1.html"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/the-transatlantic-slave-trade/"
             },
@@ -7818,18 +7836,27 @@
               "id": "african-american-history-AA1-3",
               "title": "Enslavement and Resistance in Colonial America",
               "slug": "enslavement-and-resistance-in-colonial-america",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa1",
               "unitNumber": "AA1",
-              "overview": "Planned inquiry into Enslavement and Resistance in Colonial America within African Origins and the Atlantic World.",
+              "overview": "Enslavement supplied coerced labor in different colonial economies. Lawmakers worked to make slavery enforceable and hereditary. Enslaved people resisted in many ways, including escape, preservation of kinship, and collective action. The 1739 Stono uprising in South Carolina is one documented example.",
               "objectives": [
                 "Identify a historically supportable claim about Enslavement and Resistance in Colonial America.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate enslavement and resistance in colonial america?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How do laws and accounts of resistance reveal how slavery worked in colonial America?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "Encyclopedia Virginia · Virginia’s 1662 law on the status of children",
+                  "url": "https://encyclopediavirginia.org/primary-documents/negro-womens-children-to-serve-according-to-the-condition-of-the-mother-1662/"
+                },
+                {
+                  "title": "National Register of Historic Places · Stono River Slave Rebellion Site",
+                  "url": "https://npgallery.nps.gov/AssetDetail/NRIS/74001840"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/enslavement-and-resistance-in-colonial-america/"
             },
@@ -7837,18 +7864,27 @@
               "id": "african-american-history-AA1-4",
               "title": "African Cultural Survival and Transformation",
               "slug": "african-cultural-survival-and-transformation",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa1",
               "unitNumber": "AA1",
-              "overview": "Planned inquiry into African Cultural Survival and Transformation within African Origins and the Atlantic World.",
+              "overview": "Forced migration and enslavement disrupted families and communities. African-descended people also created and shared knowledge in new settings. The Gullah Geechee Cultural Heritage Corridor preserves examples of continuity and transformation in communities along the southeastern Atlantic coast.",
               "objectives": [
                 "Identify a historically supportable claim about African Cultural Survival and Transformation.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate african cultural survival and transformation?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did African-descended communities preserve and reshape cultural practices under changing conditions?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "National Park Service · Gullah Geechee Cultural Heritage Corridor",
+                  "url": "https://home.nps.gov/places/gullah-geechee-cultural-heritage-corridor.htm"
+                },
+                {
+                  "title": "Smithsonian · South Carolina Gullah sweetgrass work basket",
+                  "url": "https://americanhistory.si.edu/collections/object/nmah_1890693"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/african-cultural-survival-and-transformation/"
             }
@@ -7876,18 +7912,27 @@
               "id": "african-american-history-AA2-1",
               "title": "Free and Enslaved Black Americans in the Early Republic",
               "slug": "free-and-enslaved-black-americans-in-the-early-republic",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa2",
               "unitNumber": "AA2",
-              "overview": "Planned inquiry into Free and Enslaved Black Americans in the Early Republic within Slavery, Freedom, and Reconstruction.",
+              "overview": "The early republic included both free and enslaved Black Americans. Free people built institutions and pressed public officials to confront inequality. Enslavement remained protected in law and policy. Benjamin Banneker’s correspondence and the 1793 Fugitive Slave Act expose different parts of this contradiction.",
               "objectives": [
                 "Identify a historically supportable claim about Free and Enslaved Black Americans in the Early Republic.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate free and enslaved black americans in the early republic?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did Black Americans challenge the limits of freedom in the early United States?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "National Park Service · Benjamin Banneker and Thomas Jefferson’s letters",
+                  "url": "https://www.nps.gov/articles/000/inde-bbanneker-letters-tjefferson-1791.htm"
+                },
+                {
+                  "title": "United States Statutes at Large · Fugitive Slave Act of 1793",
+                  "url": "https://www.govinfo.gov/content/pkg/STATUTE-1/pdf/STATUTE-1-Pg302.pdf#page=2"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/free-and-enslaved-black-americans-in-the-early-republic/"
             },
@@ -7895,18 +7940,27 @@
               "id": "african-american-history-AA2-2",
               "title": "Abolitionism and the Underground Railroad",
               "slug": "abolitionism-and-the-underground-railroad",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa2",
               "unitNumber": "AA2",
-              "overview": "Planned inquiry into Abolitionism and the Underground Railroad within Slavery, Freedom, and Reconstruction.",
+              "overview": "Abolitionists used publications, public meetings, and political organizing to oppose slavery. The Underground Railroad was a varied network of people, routes, and places rather than a single fixed line. People escaping enslavement made decisions about when and where to travel, with help from others in some cases.",
               "objectives": [
                 "Identify a historically supportable claim about Abolitionism and the Underground Railroad.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate abolitionism and the underground railroad?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did people seeking freedom and their allies build networks against enslavement?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "National Park Service · Harriet Tubman",
+                  "url": "https://www.nps.gov/people/harriet-tubman.htm"
+                },
+                {
+                  "title": "William Still’s The Underground Rail Road · Internet Archive",
+                  "url": "https://archive.org/details/undergroundrailr00stil"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/abolitionism-and-the-underground-railroad/"
             },
@@ -7914,18 +7968,27 @@
               "id": "african-american-history-AA2-3",
               "title": "African Americans in the Civil War",
               "slug": "african-americans-in-the-civil-war",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa2",
               "unitNumber": "AA2",
-              "overview": "Planned inquiry into African Americans in the Civil War within Slavery, Freedom, and Reconstruction.",
+              "overview": "Black people worked, organized, escaped to Union lines, and pressed the federal government to change its policies. The Emancipation Proclamation, effective January 1, 1863, applied to designated places in rebellion and provided for receiving Black men into federal service. Military records document service and disparities that continued even as the policy changed.",
               "objectives": [
                 "Identify a historically supportable claim about African Americans in the Civil War.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate african americans in the civil war?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did Black military service connect wartime emancipation with claims to citizenship?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "National Archives · The Emancipation Proclamation",
+                  "url": "https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation"
+                },
+                {
+                  "title": "National Archives · Black Soldiers in the U.S. Military During the Civil War",
+                  "url": "https://www.archives.gov/education/lessons/blacks-civil-war"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/african-americans-in-the-civil-war/"
             },
@@ -7933,18 +7996,27 @@
               "id": "african-american-history-AA2-4",
               "title": "Reconstruction and the Struggle for Citizenship",
               "slug": "reconstruction-and-the-struggle-for-citizenship",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa2",
               "unitNumber": "AA2",
-              "overview": "Planned inquiry into Reconstruction and the Struggle for Citizenship within Slavery, Freedom, and Reconstruction.",
+              "overview": "After slavery’s abolition, Black Americans acted to reunite families, establish schools, negotiate work, and participate in politics. Reconstruction brought constitutional changes alongside contested enforcement. Federal records help connect everyday demands with the broader fight over citizenship.",
               "objectives": [
                 "Identify a historically supportable claim about Reconstruction and the Struggle for Citizenship.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate reconstruction and the struggle for citizenship?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How can legal documents and local records help us evaluate freedom during Reconstruction?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "National Archives · Fourteenth Amendment",
+                  "url": "https://www.archives.gov/milestone-documents/14th-amendment"
+                },
+                {
+                  "title": "National Archives · Freedmen’s Bureau records",
+                  "url": "https://www.archives.gov/research/african-americans/freedmens-bureau"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/reconstruction-and-the-struggle-for-citizenship/"
             }
@@ -7972,18 +8044,27 @@
               "id": "african-american-history-AA3-1",
               "title": "Black Institutions and Community Leadership",
               "slug": "black-institutions-and-community-leadership",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa3",
               "unitNumber": "AA3",
-              "overview": "Planned inquiry into Black Institutions and Community Leadership within Building Communities and Demanding Equality.",
+              "overview": "Black churches, schools, mutual aid groups, and civic organizations provided ways to organize resources and respond to unequal access. Institutions varied by place and time. A school archive and a community event flyer reveal different kinds of organizing and leave different gaps.",
               "objectives": [
                 "Identify a historically supportable claim about Black Institutions and Community Leadership.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate black institutions and community leadership?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did Black communities build institutions to meet local needs and expand opportunity?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "NYU Libraries · New-York African Free-School records",
+                  "url": "https://findingaids.library.nyu.edu/nyhs/ms747_african_free_school/"
+                },
+                {
+                  "title": "Smithsonian · Black Panther community event flyer",
+                  "url": "https://nmaahc.si.edu/object/nmaahc_2021.16.5"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/black-institutions-and-community-leadership/"
             },
@@ -7991,18 +8072,27 @@
               "id": "african-american-history-AA3-2",
               "title": "The Great Migration",
               "slug": "the-great-migration",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa3",
               "unitNumber": "AA3",
-              "overview": "Planned inquiry into The Great Migration within Building Communities and Demanding Equality.",
+              "overview": "During the Great Migration, millions of Black people moved from the U.S. South to cities and towns in the North, Midwest, and West. Motives and experiences varied. Discrimination and violence in the South, job opportunities, and family networks could affect where and when people moved.",
               "objectives": [
                 "Identify a historically supportable claim about The Great Migration.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate the great migration?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did decisions by Black migrants transform places in the South and the communities they moved to?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "National Archives · The Great Migration",
+                  "url": "https://www.archives.gov/research/african-americans/migrations/great-migration"
+                },
+                {
+                  "title": "National Gallery of Art · Harlem Renaissance",
+                  "url": "https://www.nga.gov/educational-resources/uncovering-america/harlem-renaissance"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/the-great-migration/",
               "relatedExistingUrl": "/lessons/master-template/"
@@ -8011,18 +8101,27 @@
               "id": "african-american-history-AA3-3",
               "title": "The Harlem Renaissance",
               "slug": "the-harlem-renaissance",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa3",
               "unitNumber": "AA3",
-              "overview": "Planned inquiry into The Harlem Renaissance within Building Communities and Demanding Equality.",
+              "overview": "The Harlem Renaissance brought writers, artists, musicians, and publishers into conversation about Black identity, creativity, and social change. Harlem became a prominent center, with connections to migration and wider networks. Participants disagreed about artistic purpose, representation, and audience.",
               "objectives": [
                 "Identify a historically supportable claim about The Harlem Renaissance.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate the harlem renaissance?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did artists and writers use cultural work to shape public conversations about Black life?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "National Gallery of Art · Harlem Renaissance",
+                  "url": "https://www.nga.gov/educational-resources/uncovering-america/harlem-renaissance"
+                },
+                {
+                  "title": "National Archives · The Great Migration",
+                  "url": "https://www.archives.gov/research/african-americans/migrations/great-migration"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/the-harlem-renaissance/",
               "existingCanonicalUrl": "/lessons/black-history/harlem-renaissance/"
@@ -8031,18 +8130,27 @@
               "id": "african-american-history-AA3-4",
               "title": "The Civil Rights Movement",
               "slug": "the-civil-rights-movement",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa3",
               "unitNumber": "AA3",
-              "overview": "Planned inquiry into The Civil Rights Movement within Building Communities and Demanding Equality.",
+              "overview": "Civil rights activism involved local organizations, student organizers, legal challenges, marches, and sustained voter registration work. Federal legislation altered important rules. The Civil Rights Act of 1964 addressed discrimination in specified settings, while local efforts continued to shape enforcement and political participation.",
               "objectives": [
                 "Identify a historically supportable claim about The Civil Rights Movement.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate the civil rights movement?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did grassroots organizing and federal action shape the struggle for civil rights?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "National Archives · Student Nonviolent Coordinating Committee",
+                  "url": "https://www.archives.gov/research/african-americans/black-power/sncc"
+                },
+                {
+                  "title": "National Archives · Civil Rights Act of 1964",
+                  "url": "https://www.archives.gov/milestone-documents/civil-rights-act"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/the-civil-rights-movement/"
             }
@@ -8070,18 +8178,27 @@
               "id": "african-american-history-AA4-1",
               "title": "African American Political Leadership",
               "slug": "african-american-political-leadership",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa4",
               "unitNumber": "AA4",
-              "overview": "Planned inquiry into African American Political Leadership within African American Influence and Contemporary History.",
+              "overview": "Hiram Revels entered the U.S. Senate during Reconstruction. Almost a century later Shirley Chisholm became the first Black woman elected to Congress. Compare how each reached office, the circumstances of representation, and what further evidence is needed to assess each career.",
               "objectives": [
                 "Identify a historically supportable claim about African American Political Leadership.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate african american political leadership?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "What can the careers of Hiram Revels and Shirley Chisholm reveal about representation and access to power?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "U.S. Senate · Hiram Revels",
+                  "url": "https://www.senate.gov/artandhistory/senate-stories/First-African-American-Senator.htm"
+                },
+                {
+                  "title": "U.S. House of Representatives · Shirley Chisholm",
+                  "url": "https://history.house.gov/People/Detail/10918"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/african-american-political-leadership/"
             },
@@ -8089,18 +8206,27 @@
               "id": "african-american-history-AA4-2",
               "title": "Black Innovation, Education, and Entrepreneurship",
               "slug": "black-innovation-education-and-entrepreneurship",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa4",
               "unitNumber": "AA4",
-              "overview": "Planned inquiry into Black Innovation, Education, and Entrepreneurship within African American Influence and Contemporary History.",
+              "overview": "Innovation can include developing new devices, designing ways to market goods, and training people to supply services. Garrett Morgan and Madam C. J. Walker offer examples of different forms of enterprise. Records about inventions and historic business sites provide distinct evidence.",
               "objectives": [
                 "Identify a historically supportable claim about Black Innovation, Education, and Entrepreneurship.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate black innovation, education, and entrepreneurship?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How did Black innovators turn ideas and skills into goods, services, or business opportunities?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "Smithsonian Lemelson Center · Garrett Morgan",
+                  "url": "https://invention.si.edu/invention-stories/diverse-voices-inventor-garrett-morgan"
+                },
+                {
+                  "title": "National Park Service · Madam C. J. Walker and entrepreneurship",
+                  "url": "https://www.nps.gov/articles/two-american-entrepreneurs-madam-c-j-walker-and-j-c-penney-teaching-with-historic-places.htm"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/black-innovation-education-and-entrepreneurship/"
             },
@@ -8108,18 +8234,27 @@
               "id": "african-american-history-AA4-3",
               "title": "Black Arts, Music, and Cultural Movements",
               "slug": "black-arts-music-and-cultural-movements",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa4",
               "unitNumber": "AA4",
-              "overview": "Planned inquiry into Black Arts, Music, and Cultural Movements within African American Influence and Contemporary History.",
+              "overview": "Black artists have developed work in dialogue with political movements, community institutions, and commercial audiences. The Black Arts Movement fostered new literary and performance institutions during the 1960s and 1970s. Comparing an institutional perspective with a music collection helps connect cultural production to audiences and settings.",
               "objectives": [
                 "Identify a historically supportable claim about Black Arts, Music, and Cultural Movements.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate black arts, music, and cultural movements?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "How have Black artists used different media to express ideas and organize cultural communities?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "National Archives · Black Arts Movement",
+                  "url": "https://www.archives.gov/research/african-americans/black-power/arts"
+                },
+                {
+                  "title": "Smithsonian · African American Music",
+                  "url": "https://www.si.edu/spotlight/african-american-music"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/black-arts-music-and-cultural-movements/"
             },
@@ -8127,18 +8262,27 @@
               "id": "african-american-history-AA4-4",
               "title": "Modern Movements for Equality and Justice",
               "slug": "modern-movements-for-equality-and-justice",
-              "status": "In Development",
+              "status": "Ready for Review",
               "unitId": "african-american-history-unit-aa4",
               "unitNumber": "AA4",
-              "overview": "Planned inquiry into Modern Movements for Equality and Justice within African American Influence and Contemporary History.",
+              "overview": "Campaigns for racial justice have used public demonstrations, education, coalition building, and demands for policy change. The goals and organizations of particular movements vary. Comparing archival records with a museum’s contemporary collecting statement helps establish what evidence survives and how it is selected.",
               "objectives": [
                 "Identify a historically supportable claim about Modern Movements for Equality and Justice.",
                 "Compare historical evidence and perspectives.",
                 "Explain the significance and limitations of a historical interpretation."
               ],
-              "inquiryQuestion": "How can sources help us investigate modern movements for equality and justice?",
-              "assessmentPlan": "Formative evidence analysis and a short supported historical performance task.",
-              "sourceReferences": [],
+              "inquiryQuestion": "What can records from different eras tell us about continuity and change in organizing for racial justice?",
+              "assessmentPlan": "Short self-check and an individual evidence-based exit ticket.",
+              "sourceReferences": [
+                {
+                  "title": "National Archives · Student Nonviolent Coordinating Committee",
+                  "url": "https://www.archives.gov/research/african-americans/black-power/sncc"
+                },
+                {
+                  "title": "Smithsonian · Collecting objects at Lafayette Square",
+                  "url": "https://nmaahc.si.edu/about/news/statement-efforts-collect-objects-lafayette-square"
+                }
+              ],
               "relatedCourses": [],
               "canonicalUrl": "/lessons/curriculum/african-american-history/modern-movements-for-equality-and-justice/"
             }
