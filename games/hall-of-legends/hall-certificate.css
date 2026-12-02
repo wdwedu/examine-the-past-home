@@ -10,7 +10,7 @@
   position: absolute; inset: 26% auto auto 23%; width: 54%; height: 7%;
   box-sizing: border-box; padding: 0 5px; border: 0; border-radius: 3px;
   background: transparent; color: #173925; text-align: center;
-  font-family: Rye, Georgia, serif; line-height: 1; min-width: 0;
+  font-family: Rye, Georgia, serif !important; line-height: 1; min-width: 0;
 }
 #hv-certificate-name:disabled { opacity: 1; }
 #hv-certificate-name:focus-visible {
