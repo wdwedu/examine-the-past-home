@@ -5972,7 +5972,7 @@
       "grade": null,
       "title": "Black History",
       "subtitle": "Africa, African America, and Historical Legacy",
-      "description": "Explore African American History, African History, and the Black History Heroes lesson collection.",
+      "description": "Explore African History, African American History, and the Black History Heroes lesson collection.",
       "essentialQuestion": "How can historical inquiry help us evaluate evidence, context, change, and diverse perspectives?",
       "section": "EXTENDED",
       "image": "assets/halls/hall-chapter-10-black-women-leaders.webp",
@@ -5985,19 +5985,19 @@
       "units": [],
       "pathways": [
         {
-          "id": "african-american-history",
-          "title": "African American History",
-          "subtitle": "Part 1 · African American History"
-        },
-        {
           "id": "african-history",
           "title": "African History",
-          "subtitle": "Part 2 · African History"
+          "subtitle": "Part 1 · African History"
+        },
+        {
+          "id": "african-american-history",
+          "title": "African American History",
+          "subtitle": "Part 2 · African American History"
         },
         {
           "id": "black-history-heroes",
           "title": "Black History Heroes Lessons",
-          "subtitle": "140 illustrated historical figure learning experiences",
+          "subtitle": "140 illustrated learning experiences about historical figures and their legacies",
           "url": "../black-history-heroes/"
         }
       ]
@@ -7215,7 +7215,7 @@
     {
       "id": "african-history",
       "title": "African History",
-      "subtitle": "Part 2 of the Black History sequence",
+      "subtitle": "Part 1 of the Black History sequence",
       "description": "Four units for teachers to use with flexible pacing.",
       "grade": null,
       "section": "BLACK HISTORY PATHWAY",
@@ -7753,7 +7753,7 @@
     {
       "id": "african-american-history",
       "title": "African American History",
-      "subtitle": "Part 1 of the Black History sequence",
+      "subtitle": "Part 2 of the Black History sequence",
       "description": "Four units for teachers to use with flexible pacing.",
       "grade": null,
       "section": "BLACK HISTORY PATHWAY",
