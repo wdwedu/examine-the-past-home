@@ -1,31 +1,4 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore the Hall of Legends: 141 Black history figures ascending chronologically by passing date, with interactive portraits, Bio Activities and Era Challenges."><title>Black History Heroes: Hall of Legends | Examine the Past</title><meta property="og:type" content="website"><meta property="og:site_name" content="Examine the Past"><meta property="og:title" content="Hall of Legends | Examine the Past"><meta property="og:description" content="Explore 141 historical figures in an immersive Black History Hall."><meta property="og:image" content="https://www.examinethepast.com/app-assets/icon-512.png"><meta property="og:image:alt" content="Examine the Past Earth icon"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://www.examinethepast.com/app-assets/icon-512.png"><link rel="stylesheet" href="../../assets/home-visual-v52.css?v=52"><link rel="stylesheet" href="../../assets/hall-scene-blueprint.css?v=20261104-menu-plain-home-player-v4"><link rel="stylesheet" href="../../assets/hall-frameless.css?v=20261104-ledger-arrows-v3"><link rel="stylesheet" href="../../assets/hall-certificate-navy.css?v=20261104-navy-v1"><link rel="stylesheet" href="../../assets/hall-biography-reader.css?v=20261104-colors-harriet-v1"><link rel="stylesheet" href="../../assets/black-history-poster-popup.css?v=20261104-hall-only-v2"><link rel="manifest" href="../../manifest.webmanifest"><link rel="apple-touch-icon" href="../../app-assets/icon-180.png"><style id="hv-ledger-chapter-arrows-final-v3">/* Final Hall arrow layout — intentionally in page head, independent of cached theme CSS */
-body.hall-visual-demo #hv-scorebar .hv-scorebar-inner{
- position:relative!important;display:flex!important;align-items:center!important;
- justify-content:center!important;flex-wrap:nowrap!important;
- width:100%!important;max-width:none!important;min-height:46px!important;
- padding:4px 65px!important;gap:0!important;box-sizing:border-box!important;
-}
-body.hall-visual-demo #hv-scorebar .hv-ledger-values{
- display:flex!important;flex-flow:row nowrap!important;align-items:center!important;
- justify-content:center!important;gap:clamp(9px,2.8vw,38px)!important;
- width:auto!important;max-width:100%!important;margin:0 auto!important;
-}
-body.hall-visual-demo #hv-scorebar .hv-score-jumps{
- position:absolute!important;right:clamp(8px,2vw,25px)!important;left:auto!important;
- top:50%!important;transform:translateY(-50%)!important;
- display:flex!important;flex-direction:row!important;justify-content:flex-end!important;
- align-items:center!important;gap:3px!important;padding:0!important;margin:0!important;
- border:0!important;background:transparent!important;box-shadow:none!important;
-}
-body.hall-visual-demo #hv-scorebar .hv-score-jump{
- all:unset!important;box-sizing:border-box!important;display:inline-flex!important;
- align-items:center!important;justify-content:center!important;vertical-align:middle!important;
- width:20px!important;height:30px!important;margin:0!important;padding:0!important;
- color:#fff200!important;font:700 16px/1 Georgia,serif!important;
- text-shadow:none!important;text-decoration:none!important;cursor:pointer!important;
-}
-body.hall-visual-demo #hv-scorebar .hv-score-jump:hover{color:#d9ff9c!important}
-body.hall-visual-demo #hv-scorebar .hv-score-jump:focus-visible{outline:1px solid #fff200!important;outline-offset:1px!important}
 body.hall-visual-demo .hv-chronology .hv-head{
  display:flex!important;align-items:center!important;justify-content:center!important;
  gap:clamp(7px,1.1vw,15px)!important;
@@ -44,65 +17,11 @@ body.hall-visual-demo .hv-chronology .hv-head .hv-chapter-up{
  pointer-events:none!important;
 }
 @media(max-width:650px){
- body.hall-visual-demo #hv-scorebar .hv-scorebar-inner{padding:4px 48px!important}
- body.hall-visual-demo #hv-scorebar .hv-ledger-values{gap:clamp(4px,1.1vw,9px)!important}
- body.hall-visual-demo #hv-scorebar .hv-score-jumps{right:5px!important;gap:0!important}
- body.hall-visual-demo #hv-scorebar .hv-score-jump{width:19px!important;height:28px!important;font-size:15px!important}
  body.hall-visual-demo .hv-chronology .hv-head{gap:7px!important;padding:16px 10px 19px!important}
  body.hall-visual-demo .hv-chronology .hv-head .hv-chapter-up{font-size:clamp(21px,3.2vw,35px)!important}
 }
 
-/* Text labels float ABOVE Hall travel arrows, not under the pointer. */
-body.hall-visual-demo #hv-scorebar .hv-score-jumps{overflow:visible!important}
-body.hall-visual-demo #hv-scorebar .hv-score-jump{position:relative!important}
-body.hall-visual-demo #hv-scorebar .hv-score-jump::after{
-  content:attr(data-tooltip)!important;
-  position:absolute!important;
-  z-index:2147483600!important;
-  left:50%!important;
-  bottom:calc(100% + 9px)!important;
-  top:auto!important;
-  transform:translateX(-50%)!important;
-  display:block!important;
-  width:max-content!important;
-  max-width:180px!important;
-  padding:6px 9px!important;
-  border:1px solid rgba(148,255,83,.45)!important;
-  border-radius:6px!important;
-  background:#101910!important;
-  box-shadow:0 5px 16px #000c!important;
-  color:#fff200!important;
-  font:700 12px/1.2 Georgia,serif!important;
-  text-shadow:none!important;
-  white-space:nowrap!important;
-  pointer-events:none!important;
-  opacity:0!important;
-  visibility:hidden!important;
-  transition:opacity .12s ease!important;
-}
-body.hall-visual-demo #hv-scorebar .hv-score-jump:hover::after,
-body.hall-visual-demo #hv-scorebar .hv-score-jump:focus-visible::after{
-  opacity:1!important;
-  visibility:visible!important;
-}
-body.hall-visual-demo #hv-scorebar:has(.hv-score-jump:hover),
-body.hall-visual-demo #hv-scorebar:has(.hv-score-jump:focus-visible){
-  z-index:2147483200!important;
-  overflow:visible!important;
-}
 </style><style id="hv-compact-ledger-tour-v4">
-/* Ledger is intentionally one compact yellow-headed line; overrides generic .hv-ledger-values span. */
-body.hall-visual-demo #hv-scorebar{background:linear-gradient(90deg,#080f09f7,#132316f7,#080f09f7)!important;box-shadow:0 2px 8px #0007!important;border-bottom:1px solid #94ff535c!important}
-body.hall-visual-demo #hv-scorebar .hv-scorebar-inner{height:38px!important;min-height:38px!important;max-height:38px!important;padding:2px 48px 2px 6px!important;display:flex!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:center!important;overflow:visible!important}
-body.hall-visual-demo #hv-scorebar .hv-ledger-values{display:flex!important;align-items:center!important;justify-content:center!important;flex-wrap:nowrap!important;gap:clamp(6px,1.7vw,23px)!important;min-width:0!important;max-width:100%!important;width:auto!important;margin:0!important}
-body.hall-visual-demo #hv-scorebar .hv-ledger-values>span{min-width:0!important;width:auto!important;max-width:none!important;flex:0 0 auto!important;display:inline-flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;gap:4px!important;margin:0!important;padding:0!important;background:none!important;border:0!important;line-height:1!important;white-space:nowrap!important}
-body.hall-visual-demo #hv-scorebar .hv-score-title{display:inline-flex!important;font:700 clamp(10px,1.6vw,14px)/1 Georgia,serif!important;color:#fff200!important;letter-spacing:.075em!important;text-shadow:none!important}
-body.hall-visual-demo #hv-scorebar .hv-score-item{font:400 clamp(10px,1.35vw,13px)/1 Georgia,serif!important;color:#f6f5ed!important}
-body.hall-visual-demo #hv-scorebar .hv-score-item>b{font:700 clamp(12px,1.7vw,18px)/1 Georgia,serif!important;color:#fff200!important;white-space:nowrap!important}
-body.hall-visual-demo #hv-scorebar .hv-score-item>b>span{font:400 clamp(9px,1.1vw,11px)/1 Georgia,serif!important;color:#eee!important}
-body.hall-visual-demo #hv-scorebar .hv-score-item>small{font:400 clamp(9px,1.15vw,12px)/1 Georgia,serif!important;color:#f5f5ec!important;white-space:nowrap!important}
-body.hall-visual-demo #hv-scorebar .hv-score-jumps{right:5px!important;gap:2px!important}
-body.hall-visual-demo #hv-scorebar .hv-score-jump{width:18px!important;height:30px!important;font-size:15px!important}
 body.hall-visual-demo #hv-entrance{margin:0 auto!important;max-width:900px!important;min-height:0!important;padding:15px 12px 22px!important;background:#050a08!important;border:1px solid #94ff5330!important;border-radius:10px!important;box-shadow:none!important}
 body.hall-visual-demo #hv-entrance>.hv-tag,
 body.hall-visual-demo #hv-entrance>.hv-entrance-title,
@@ -125,30 +44,7 @@ body.hall-visual-demo .hv-guide-launch{margin:5px auto 9px;padding:8px 15px;bord
 #hv-guide-layer .hv-guide-actions{display:flex;justify-content:space-between;gap:8px}
 #hv-guide-layer button{padding:8px 12px;background:#203829;color:#fff200;border:1px solid #94ff53;border-radius:8px;font:bold 12px Georgia,serif;cursor:pointer}
 #hv-guide-layer button:focus-visible{outline:2px solid #fff200;outline-offset:2px}
-@media(max-width:600px){
- body.hall-visual-demo #hv-scorebar .hv-scorebar-inner{height:34px!important;min-height:34px!important;max-height:34px!important;padding:2px 39px 2px 3px!important}
- body.hall-visual-demo #hv-scorebar .hv-ledger-values{gap:clamp(2px,1vw,7px)!important}
- body.hall-visual-demo #hv-scorebar .hv-score-title{font-size:clamp(7px,2.05vw,10px)!important;letter-spacing:0!important}
- body.hall-visual-demo #hv-scorebar .hv-score-item{gap:2px!important}
- body.hall-visual-demo #hv-scorebar .hv-score-item>b{font-size:clamp(9px,2.3vw,12px)!important}
- body.hall-visual-demo #hv-scorebar .hv-score-item>b>span{font-size:8px!important}
- body.hall-visual-demo #hv-scorebar .hv-score-item>small{font-size:clamp(7px,1.75vw,9px)!important}
- body.hall-visual-demo #hv-scorebar .hv-score-jumps{right:2px!important;gap:0!important}
- body.hall-visual-demo #hv-scorebar .hv-score-jump{width:17px!important}
-}
 </style><style id="hv-final-scene-and-ledger-v5">
-/* The slim Legacy Ledger is one row at every breakpoint. */
-body.hall-visual-demo #hv-scorebar{background:#070d0af5!important;border-bottom:1px solid #94ff5359!important;box-shadow:0 1px 5px #0009!important}
-body.hall-visual-demo #hv-scorebar .hv-scorebar-inner{height:29px!important;min-height:29px!important;max-height:29px!important;padding:0 40px 0 4px!important;margin:0 auto!important;display:flex!important;align-items:center!important;justify-content:center!important;flex-wrap:nowrap!important;box-sizing:border-box!important;overflow:visible!important}
-body.hall-visual-demo #hv-scorebar .hv-ledger-values{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:center!important;gap:clamp(4px,1.4vw,21px)!important;width:max-content!important;max-width:100%!important;min-width:0!important;height:29px!important;white-space:nowrap!important}
-body.hall-visual-demo #hv-scorebar .hv-ledger-values>span{display:inline-flex!important;flex:0 0 auto!important;flex-flow:row nowrap!important;align-items:baseline!important;justify-content:center!important;gap:3px!important;min-width:0!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;white-space:nowrap!important;line-height:1!important}
-body.hall-visual-demo #hv-scorebar .hv-score-title{color:#fff200!important;font:700 clamp(9px,1.6vw,13px)/1 Georgia,serif!important;letter-spacing:.04em!important;white-space:nowrap!important}
-body.hall-visual-demo #hv-scorebar .hv-score-item{color:#f7f7f3!important;font:400 clamp(9px,1.3vw,12px)/1 Georgia,serif!important}
-body.hall-visual-demo #hv-scorebar .hv-score-item>b{display:inline!important;flex:none!important;width:auto!important;min-width:0!important;height:auto!important;margin:0!important;color:#fff200!important;font:700 clamp(11px,1.65vw,16px)/1 Georgia,serif!important;white-space:nowrap!important}
-body.hall-visual-demo #hv-scorebar .hv-score-item>b>span{display:inline!important;flex:none!important;min-width:0!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;color:#fff200!important;font:700 clamp(9px,1.15vw,11px)/1 Georgia,serif!important;white-space:nowrap!important}
-body.hall-visual-demo #hv-scorebar .hv-score-item>small{display:inline!important;flex:none!important;min-width:0!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;font:400 clamp(9px,1.15vw,11px)/1 Georgia,serif!important;white-space:nowrap!important;color:#f1f2ec!important}
-body.hall-visual-demo #hv-scorebar .hv-score-jumps{top:50%!important;right:4px!important;gap:0!important}
-body.hall-visual-demo #hv-scorebar .hv-score-jump{width:17px!important;height:27px!important;font-size:14px!important}
 /* The chapter heading is attached to the image; the guide link is a whisper of text above it. */
 body.hall-visual-demo .hv-scene[data-chapter="1"] .hv-head{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:2px!important;padding:4px 10px 12px!important;background:transparent!important;border:0!important}
 body.hall-visual-demo .hv-scene[data-chapter="1"] .hv-title-row{display:flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;width:100%!important}
@@ -172,16 +68,6 @@ body.hall-visual-demo #hv-entrance>.hv-back{margin:4px auto!important}
 #hv-guide-layer .hv-guide-controls{display:flex!important;gap:8px!important;justify-content:space-between!important}
 #hv-guide-layer .hv-guide-controls button{background:transparent!important;box-shadow:none!important;border:1px solid #94ff5390!important;border-radius:6px!important;color:#fff200!important;padding:6px 10px!important;cursor:pointer!important;font:700 12px Georgia,serif!important}
 #hv-guide-layer .hv-guide-controls button:hover,#hv-guide-layer .hv-guide-controls button:focus-visible{background:#94ff5320!important;outline:1px solid #fff200!important}
-@media(max-width:650px){
- body.hall-visual-demo #hv-scorebar .hv-scorebar-inner{height:26px!important;min-height:26px!important;max-height:26px!important;padding:0 34px 0 2px!important}
- body.hall-visual-demo #hv-scorebar .hv-ledger-values{height:26px!important;gap:clamp(2px,.8vw,6px)!important}
- body.hall-visual-demo #hv-scorebar .hv-ledger-values>span{gap:1px!important}
- body.hall-visual-demo #hv-scorebar .hv-score-title{font-size:clamp(7px,1.65vw,9px)!important;letter-spacing:0!important}
- body.hall-visual-demo #hv-scorebar .hv-score-item>b{font-size:clamp(9px,2.2vw,12px)!important}
- body.hall-visual-demo #hv-scorebar .hv-score-item>b>span{font-size:clamp(7px,1.55vw,9px)!important}
- body.hall-visual-demo #hv-scorebar .hv-score-item>small{font-size:clamp(7px,1.55vw,9px)!important}
- body.hall-visual-demo #hv-scorebar .hv-score-jump{width:15px!important;font-size:13px!important}
-}
 </style><style id="hv-guide-nav-final-v6">
 /* Small unobtrusive close X; Next button aligned to right. Preserve fully visible Hall behind the guide. */
 #hv-guide-layer,#hv-guide-layer::before,#hv-guide-layer::after{background:transparent!important;backdrop-filter:none!important;box-shadow:none!important}
@@ -191,6 +77,301 @@ body.hall-visual-demo #hv-entrance>.hv-back{margin:4px auto!important}
 #hv-guide-layer .hv-guide-controls{display:flex!important;justify-content:flex-end!important;margin-top:9px!important}
 #hv-guide-layer .hv-guide-next{min-width:59px!important;min-height:29px!important;padding:5px 10px!important;border-radius:6px!important;border:1px solid #94ff53!important;background:#102b20!important;color:#fff200!important;font:700 12px Georgia,serif!important}
 #hv-guide-layer .hv-guide-title{padding-right:23px!important}
-body.hall-visual-demo #hv-scorebar .hv-ledger-values{gap:clamp(8px,2.4vw,30px)!important}
 @media(max-width:650px){body.hall-visual-demo #hv-scorebar .hv-ledger-values{gap:clamp(3px,1vw,9px)!important}}
-</style><script defer src="../../app-assets/install.js?v=20261108-native-menu-v17"></script></head><body class="hall-visual-demo" data-site-root="../../" data-hall-data="./data/"><aside class="hv-scorebar" id="hv-scorebar" aria-label="Hall of Legends Legacy Ledger"><div class="hv-scorebar-inner"><div class="hv-ledger-values"><span class="hv-score-title">LEGACY LEDGER</span><span class="hv-score-item"><b>0<span>/141</span></b><small>Alliances</small></span><span class="hv-score-item"><b>0<span>/100</span></b><small>Legacy Credits</small></span><span class="hv-score-item"><b>0<span>/8</span></b><small>Era Seals</small></span></div><div class="hv-score-jumps" role="group" aria-label="Hall quick navigation"><button type="button" id="hv-jump-top" class="hv-score-jump" aria-label="Jump to top of Hall" data-tooltip="Top of Hall">↑</button><button type="button" id="hv-jump-bottom" class="hv-score-jump" aria-label="Jump to bottom of Hall" data-tooltip="Bottom of Hall">↓</button></div></div></aside><main class="hv-shell"><section class="hv-summit" id="hv-summit"><a class="hv-back hv-back--top" href="../../lessons/black-history/" data-etp-transition="page">← Black History</a><h1 class="hv-summit-title">Hall of Legends</h1><div class="hv-tag">The Summit · James Earl Jones (2024)</div><h2>The Legacy Certificate</h2><div class="hv-certificate" role="group" aria-label="Certificate of Historical Legacy, locked until challenges can be completed"><div class="hv-cert-lock" aria-label="Certificate locked">Locked</div><div class="hv-cert-brand">Examine the Past</div><div class="hv-cert-title">Certificate of Historical Legacy</div><div class="hv-cert-subtitle">Hall of Legends · Black History Heroes</div><div class="hv-cert-stats"><span><b>0 / 141</b>Alliances</span><span><b>0 / 100</b>Legacy Credits</span><span><b>0 / 8</b>Era Seals</span></div><div class="hv-cert-seals" aria-label="Eight era seals, not yet earned"><span class="hv-cert-seal" aria-label="Era seal 1 not yet earned">1</span><span class="hv-cert-seal" aria-label="Era seal 2 not yet earned">2</span><span class="hv-cert-seal" aria-label="Era seal 3 not yet earned">3</span><span class="hv-cert-seal" aria-label="Era seal 4 not yet earned">4</span><span class="hv-cert-seal" aria-label="Era seal 5 not yet earned">5</span><span class="hv-cert-seal" aria-label="Era seal 6 not yet earned">6</span><span class="hv-cert-seal" aria-label="Era seal 7 not yet earned">7</span><span class="hv-cert-seal" aria-label="Era seal 8 not yet earned">8</span></div><div class="hv-cert-bottom"><span>Examine the Past</span><span>Historical Discovery · Achievement · Legacy</span></div></div><p class="hv-cert-note">Explore the Hall and return as new challenges open. Complete activities to earn Alliances, Legacy Credits, and the eight Era Seals.</p><a class="hv-back" href="#hv-entrance">Return to the Entrance ↓</a></section><div id="hv-journey" aria-label="Twelve historical museum galleries"><div class="hv-explainer">Opening the Hall of Legends…</div></div><section class="hv-entrance hv-entrance-compact" id="hv-entrance"><details class="hv-research-details"><summary>Historical Sources &amp; Further Reading</summary><section class="hv-explainer" id="hv-references"><ul id="hv-references-list"></ul></section></details><a class="hv-back" href="../../lessons/black-history/" data-etp-transition="page">← Black History</a></section></main><div class="hv-demo-overlay" id="hv-demo-overlay" hidden><section class="hv-demo-dialog" role="dialog" aria-modal="true" aria-labelledby="hv-demo-name"><button class="hv-demo-close" id="hv-demo-close" type="button" aria-label="Close">×</button><div class="hv-tag">Historical Biography</div><img id="hv-demo-image" class="hv-demo-image" alt="" hidden><h2 id="hv-demo-name"></h2><p id="hv-demo-dates"></p><p id="hv-demo-desc"></p><div class="hv-demo-activity" id="hv-demo-activity" aria-live="polite"></div><button class="hv-btn" type="button" id="hv-demo-back">Return to Hall</button></section></div><script defer src="../../assets/hall-chronology.js?v=20261106-all141-lessons-v1"></script><script defer src="../../assets/hall-onboarding.js?v=20261104-guide-v6"></script><script defer src="../../assets/black-history-poster-popup.js?v=20261104-guide-delay-v3"></script><script src="../../assets/site-shell.js?v=20261115-names-1" data-etp-root="../../"></script></body></html>
+</style>
+<style id="hv-sticky-legacy-ledger">
+body.hall-visual-demo {
+  --hv-navigation-height: calc(var(--etp-header-height, 60px) + var(--etp-page-nav-height, 48px));
+  --hv-scroll-offset: calc(var(--hv-navigation-height) + var(--hv-ledger-height, 86px) + 10px);
+}
+body.hall-visual-demo.etp-has-page-nav .etp-page-nav {
+  position: sticky !important;
+  top: var(--etp-header-height, 60px) !important;
+  z-index: 2147482000 !important;
+}
+body.hall-visual-demo :is(#hv-summit, #hv-entrance, #hv-certificate-title, #hv-journey :focus) {
+  scroll-margin-top: var(--hv-scroll-offset);
+}
+body.hall-visual-demo #hv-scorebar {
+  position: sticky;
+  top: var(--hv-navigation-height);
+  z-index: 2147481999;
+  padding-block: 4px;
+  margin-bottom: 6px;
+  background: linear-gradient(110deg, #0b1912, #14291e 55%, #101a23);
+  border-bottom: 1px solid #88be68;
+  box-shadow: 0 4px 12px #0008;
+}
+body.hall-visual-demo #hv-scorebar .hv-scorebar-inner {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center;
+  box-sizing: border-box;
+  width: min(1160px, 100%) !important;
+  padding: 0 clamp(6px, 2vw, 24px) !important;
+  gap: clamp(4px, 1vw, 14px) !important;
+  margin-inline: auto;
+}
+body.hall-visual-demo #hv-scorebar .hv-ledger-values {
+  flex: 1;
+  display: grid !important;
+  grid-template-columns: auto repeat(3, minmax(0, 1fr)) auto;
+  align-items: center;
+  min-width: 0;
+  gap: clamp(4px, 1vw, 14px) !important;
+}
+body.hall-visual-demo #hv-scorebar .hv-score-title {
+  display: block;
+  min-width: 0;
+  margin-inline: 4px;
+  color: #fff27a;
+  font: 700 clamp(.74rem, 1.55vw, 1rem)/1.1 Georgia, serif;
+  letter-spacing: .055em;
+  white-space: nowrap;
+}
+body.hall-visual-demo #hv-scorebar .hv-score-item {
+  display: grid !important;
+  justify-items: center;
+  gap: 3px;
+  min-width: 0;
+  padding: 5px 3px;
+  border: 1px solid #8ac76650;
+  border-radius: 8px;
+  background: #070f0eb8;
+  color: #f5f8ef;
+  line-height: 1.1;
+  text-align: center;
+  white-space: normal;
+}
+body.hall-visual-demo #hv-scorebar .hv-score-item > b {
+  color: #fff27a !important;
+  font: 700 clamp(1.15rem, 2vw, 1.55rem)/1 Georgia, serif !important;
+  font-variant-numeric: tabular-nums !important;
+  white-space: nowrap;
+}
+body.hall-visual-demo #hv-scorebar .hv-score-item > b > span {
+  display: inline;
+  min-width: 0;
+  color: #ddeaca !important;
+  font-size: .68em !important;
+}
+body.hall-visual-demo #hv-scorebar .hv-score-item > small {
+  font: 700 clamp(.75rem, 1.55vw, .95rem)/1.1 Georgia, serif !important;
+  color: #f5f8ef !important;
+}
+body.hall-visual-demo #hv-scorebar .hv-score-item progress {
+  width: 77%;
+  height: 3px;
+  margin-top: 1px;
+  border: 0;
+  border-radius: 3px;
+  overflow: hidden;
+  appearance: none;
+  background: #375044;
+  accent-color: #b9f68c;
+}
+#hv-scorebar progress::-webkit-progress-bar { background: #375044; }
+#hv-scorebar progress::-webkit-progress-value { background: #b9f68c; }
+#hv-scorebar progress::-moz-progress-bar { background: #b9f68c; }
+body.hall-visual-demo #hv-scorebar .hv-ledger-seals {
+  display: flex;
+  justify-content: center;
+  gap: clamp(2px, .35vw, 5px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+body.hall-visual-demo #hv-scorebar .hv-ledger-seals li {
+  display: grid;
+  place-items: center;
+  width: clamp(15px, 2vw, 24px);
+  aspect-ratio: 1;
+  box-sizing: border-box;
+  border: 1px dashed #9fb5a2;
+  border-radius: 50%;
+  background: #101e19;
+  color: #e4eee1;
+  font: 700 clamp(.65rem, 1.45vw, .85rem)/1 Georgia, serif;
+}
+body.hall-visual-demo #hv-scorebar .hv-ledger-seals .is-earned {
+  border-style: solid;
+  border-color: #fff27a;
+  background: #fff27a;
+  color: #18231b;
+}
+body.hall-visual-demo #hv-scorebar .hv-score-jumps {
+  position: static !important;
+  display: flex !important;
+  transform: none !important;
+  gap: 4px !important;
+  margin: 0 !important;
+}
+body.hall-visual-demo #hv-scorebar .hv-score-jump {
+  position: relative !important;
+  min-width: 34px !important;
+  min-height: 34px !important;
+  color: #fff27a !important;
+  border: 1px solid #88be68 !important;
+  border-radius: 7px !important;
+  background: #0a1710 !important;
+  font: 700 1.1rem/1 Georgia, serif !important;
+}
+body.hall-visual-demo #hv-scorebar .hv-score-jump:hover,
+body.hall-visual-demo #hv-scorebar .hv-score-jump:focus-visible {
+  background: #294833 !important;
+}
+body.hall-visual-demo #hv-scorebar .hv-score-jump::after {
+  content: attr(data-tooltip);
+  position: absolute;
+  top: calc(100% + 7px);
+  right: 0;
+  width: max-content;
+  padding: 5px 8px;
+  border: 1px solid #88be68;
+  border-radius: 6px;
+  background: #101910;
+  color: #fff27a;
+  font: 700 .75rem/1.2 Georgia, serif;
+  pointer-events: none;
+  visibility: hidden;
+}
+body.hall-visual-demo #hv-scorebar .hv-score-jump:is(:hover, :focus-visible)::after {
+  visibility: visible;
+}
+body.hall-visual-demo #hv-certificate-float {
+  position: fixed;
+  z-index: 2147479900;
+  right: max(10px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 2px 8px;
+  padding: 8px 10px;
+  border: 1px solid #e7c56e;
+  border-radius: 9px;
+  background: linear-gradient(145deg, #23384f, #0b1420);
+  color: #fff1bd;
+  box-shadow: 0 4px 15px #0009;
+  cursor: pointer;
+  text-align: left;
+  font: 700 .82rem/1.15 Georgia, serif;
+}
+body.hall-visual-demo #hv-certificate-float[hidden] { display: none; }
+body.hall-visual-demo #hv-certificate-float:hover,
+body.hall-visual-demo #hv-certificate-float:focus-visible {
+  background: #29455f;
+  outline: 2px solid #fff1bd;
+  outline-offset: 2px;
+}
+.hv-certificate-icon {
+  grid-row: span 2;
+  display: grid;
+  place-items: center;
+  width: 21px;
+  height: 26px;
+  border: 1px solid currentColor;
+  border-radius: 3px;
+}
+.hv-certificate-icon::before {
+  content: "";
+  width: 11px;
+  height: 7px;
+  border-block: 1px solid currentColor;
+  box-shadow: 0 6px 0 -3px currentColor;
+}
+.hv-certificate-totals {
+  display: flex;
+  gap: 6px;
+  color: #f2f4eb;
+  font: 400 .7rem/1.15 Georgia, serif;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 720px) {
+  body.hall-visual-demo #hv-scorebar .hv-ledger-values {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  body.hall-visual-demo #hv-scorebar .hv-score-title {
+    grid-area: 2 / 1;
+    margin: 0;
+    text-align: center;
+    letter-spacing: 0;
+    white-space: normal;
+  }
+  body.hall-visual-demo #hv-scorebar .hv-ledger-seals {
+    grid-area: 2 / 2 / 3 / 4;
+  }
+  body.hall-visual-demo #hv-scorebar .hv-score-jumps {
+    flex-direction: column !important;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #hv-scorebar .hv-score-item.is-updated { animation: hv-ledger-earned .55s ease-out; }
+  @keyframes hv-ledger-earned {
+    from { background-color: #43633a; border-color: #d7ff9d; }
+  }
+}
+</style><script defer src="../../app-assets/install.js?v=20261108-native-menu-v17"></script></head><body class="hall-visual-demo" data-site-root="../../" data-hall-data="./data/"><aside class="hv-scorebar" id="hv-scorebar" aria-label="Hall of Legends Legacy Ledger"><div class="hv-scorebar-inner"><div class="hv-ledger-values"><span class="hv-score-title">LEGACY LEDGER</span><span class="hv-score-item"><b>0<span>/141</span></b><small>Alliances</small><progress max="141" value="0" aria-hidden="true"></progress></span><span class="hv-score-item"><b>0<span>/100</span></b><small>Legacy Credits</small><progress max="100" value="0" aria-hidden="true"></progress></span><span class="hv-score-item"><b>0<span>/8</span></b><small>Era Seals</small><progress max="8" value="0" aria-hidden="true"></progress></span><ol class="hv-ledger-seals" aria-label="Era seal progress" role="list"><li aria-label="Era seal 1 not yet earned">1</li><li aria-label="Era seal 2 not yet earned">2</li><li aria-label="Era seal 3 not yet earned">3</li><li aria-label="Era seal 4 not yet earned">4</li><li aria-label="Era seal 5 not yet earned">5</li><li aria-label="Era seal 6 not yet earned">6</li><li aria-label="Era seal 7 not yet earned">7</li><li aria-label="Era seal 8 not yet earned">8</li></ol></div><div class="hv-score-jumps" role="group" aria-label="Hall quick navigation"><button type="button" id="hv-jump-top" class="hv-score-jump" aria-label="Jump to top of Hall" data-tooltip="Top of Hall">↑</button><button type="button" id="hv-jump-bottom" class="hv-score-jump" aria-label="Jump to bottom of Hall" data-tooltip="Bottom of Hall">↓</button></div></div></aside>
+<button type="button" id="hv-certificate-float" aria-controls="hv-certificate-title" hidden>
+  <span class="hv-certificate-icon" aria-hidden="true"></span>
+  <span>Legacy Certificate</span>
+  <span class="hv-certificate-totals" aria-hidden="true"><span>0/141</span><span>0/100</span><span>0/8</span></span>
+</button>
+<main class="hv-shell"><section class="hv-summit" id="hv-summit"><a class="hv-back hv-back--top" href="../../lessons/black-history/" data-etp-transition="page">← Black History</a><h1 class="hv-summit-title">Hall of Legends</h1><div class="hv-tag">The Summit · James Earl Jones (2024)</div><h2 id="hv-certificate-title" tabindex="-1">The Legacy Certificate</h2><div class="hv-certificate" role="group" aria-label="Certificate of Historical Legacy, locked until challenges can be completed"><div class="hv-cert-lock" aria-label="Certificate locked">Locked</div><div class="hv-cert-brand">Examine the Past</div><div class="hv-cert-title">Certificate of Historical Legacy</div><div class="hv-cert-subtitle">Hall of Legends · Black History Heroes</div><div class="hv-cert-stats"><span><b>0 / 141</b>Alliances</span><span><b>0 / 100</b>Legacy Credits</span><span><b>0 / 8</b>Era Seals</span></div><div class="hv-cert-seals" aria-label="Eight era seals, not yet earned"><span class="hv-cert-seal" aria-label="Era seal 1 not yet earned">1</span><span class="hv-cert-seal" aria-label="Era seal 2 not yet earned">2</span><span class="hv-cert-seal" aria-label="Era seal 3 not yet earned">3</span><span class="hv-cert-seal" aria-label="Era seal 4 not yet earned">4</span><span class="hv-cert-seal" aria-label="Era seal 5 not yet earned">5</span><span class="hv-cert-seal" aria-label="Era seal 6 not yet earned">6</span><span class="hv-cert-seal" aria-label="Era seal 7 not yet earned">7</span><span class="hv-cert-seal" aria-label="Era seal 8 not yet earned">8</span></div><div class="hv-cert-bottom"><span>Examine the Past</span><span>Historical Discovery · Achievement · Legacy</span></div></div><p class="hv-cert-note">Explore the Hall and return as new challenges open. Complete activities to earn Alliances, Legacy Credits, and the eight Era Seals.</p><a class="hv-back" href="#hv-entrance">Return to the Entrance ↓</a></section><div id="hv-journey" aria-label="Twelve historical museum galleries"><div class="hv-explainer">Opening the Hall of Legends…</div></div><section class="hv-entrance hv-entrance-compact" id="hv-entrance"><details class="hv-research-details"><summary>Historical Sources &amp; Further Reading</summary><section class="hv-explainer" id="hv-references"><ul id="hv-references-list"></ul></section></details><a class="hv-back" href="../../lessons/black-history/" data-etp-transition="page">← Black History</a></section></main><div class="hv-demo-overlay" id="hv-demo-overlay" hidden><section class="hv-demo-dialog" role="dialog" aria-modal="true" aria-labelledby="hv-demo-name"><button class="hv-demo-close" id="hv-demo-close" type="button" aria-label="Close">×</button><div class="hv-tag">Historical Biography</div><img id="hv-demo-image" class="hv-demo-image" alt="" hidden><h2 id="hv-demo-name"></h2><p id="hv-demo-dates"></p><p id="hv-demo-desc"></p><div class="hv-demo-activity" id="hv-demo-activity" aria-live="polite"></div><button class="hv-btn" type="button" id="hv-demo-back">Return to Hall</button></section></div><script defer src="../../assets/hall-chronology.js?v=20261106-all141-lessons-v1"></script><script defer src="../../assets/hall-onboarding.js?v=20261104-guide-v6"></script><script defer src="../../assets/black-history-poster-popup.js?v=20261104-guide-delay-v3"></script><script src="../../assets/site-shell.js?v=20261115-names-1" data-etp-root="../../"></script>
+<script>
+(() => {
+  const ledger = document.getElementById('hv-scorebar');
+  const certificate = document.querySelector('.hv-certificate');
+  const title = document.getElementById('hv-certificate-title');
+  const shortcut = document.getElementById('hv-certificate-float');
+  const items = [...ledger.querySelectorAll('.hv-score-item')];
+  const totals = [...shortcut.querySelector('.hv-certificate-totals').children];
+  const seals = [...ledger.querySelectorAll('.hv-ledger-seals li')];
+
+  function synchronize() {
+    const scores = items.map((item, index) => {
+      const count = item.querySelector('b').textContent.trim();
+      const meter = item.querySelector('progress');
+      const value = Number(count.split('/')[0]);
+      if (meter.value !== value) {
+        meter.value = value;
+        item.classList.remove('is-updated');
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          requestAnimationFrame(() => requestAnimationFrame(() => item.classList.add('is-updated')));
+        }
+      }
+      totals[index].textContent = count;
+      return count + ' ' + item.querySelector('small').textContent;
+    });
+    shortcut.setAttribute('aria-label', 'View Legacy Certificate. ' + scores.join(', '));
+
+    certificate.querySelectorAll('.hv-cert-seal').forEach((seal, index) => {
+      const label = seal.getAttribute('aria-label');
+      seals[index].setAttribute('aria-label', label);
+      seals[index].classList.toggle('is-earned', label === 'Era seal ' + (index + 1) + ' earned');
+    });
+  }
+
+  const progressObserver = new MutationObserver(synchronize);
+  items.forEach(item => {
+    progressObserver.observe(item.querySelector('b'), { childList: true, characterData: true, subtree: true });
+  });
+  progressObserver.observe(certificate, { attributes: true, attributeFilter: ['aria-label'], subtree: true });
+  synchronize();
+
+  function measureLedger() {
+    document.body.style.setProperty('--hv-ledger-height', ledger.getBoundingClientRect().height + 'px');
+  }
+  new ResizeObserver(measureLedger).observe(ledger);
+  measureLedger();
+  shortcut.addEventListener('click', () => {
+    title.focus({ preventScroll: true });
+    title.scrollIntoView({
+      block: 'start',
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+    });
+  });
+  shortcut.hidden = false;
+})();
+</script>
+</body></html>
