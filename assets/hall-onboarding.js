@@ -4,8 +4,8 @@ const reduced=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
 const steps=[
  {selector:'.hv-scene[data-chapter="1"] .hv-title-row',title:"Begin at Ancient Courts",message:"Start here with Queen Makeda, Piye and Shabaka. Follow the green arrow upward."},
  {selector:'.hv-scene[data-chapter="1"] #hv-queen-start .hv-bio-link',title:"Open Bio Activity",message:"Select Bio Activity to discover a person's story and explore their historical choices."},
- {selector:'.hv-scene[data-chapter="1"] [data-challenge-id="legacy-01"]',title:"Legacy Reflection",message:"Look for activities along the center of the floor. New challenges will appear here."},
- {selector:'#hv-scorebar .hv-score-title',title:"Your Legacy Ledger",message:"Track Alliances, Credits and Seals in the thin bar above the Hall. Use the arrows to move around."}
+ {selector:'.hv-scene[data-chapter="1"] [data-challenge-id="legacy-01"]',title:"Legacy Reflection",message:"Look for activities along the center of the floor. Answer the question to earn five Legacy Credits."},
+ {selector:'#hv-scorebar .hv-score-title',title:"Your Legacy Ledger",message:"Track Alliances, Credits and Seals in the Legacy Ledger above the Hall. Use the arrows to move around."}
 ];
 let current=-1,open=false;
 const layer=document.createElement("div");layer.id="hv-guide-layer";layer.hidden=true;

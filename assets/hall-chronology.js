@@ -8,6 +8,8 @@ function jumpTo(id){const el=$(id);if(el)el.scrollIntoView({behavior:reduceMotio
 for(const [button,target] of [["hv-jump-top","hv-summit"],["hv-jump-bottom","hv-entrance"]]){const b=$(button);if(b)b.addEventListener("click",()=>jumpTo(target));}
 let lastFocus=null,closeTimer=null,profileMap=new Map(),sourceMap=new Map();
 let allianceMap=new Map(), earnedAlliances=new Set(), allianceStorageAvailable=true;
+let completedChallenges = new Set(), challengeCatalog = new Map();
+const CHALLENGE_STORE = "etp.hall.challenges.v1";
 const ALLIANCE_STORE="etp.hall.alliances.v1";
 function restoreAlliances(allowed){
  try{
@@ -19,12 +21,9 @@ function restoreAlliances(allowed){
 }
 function updateAllianceDisplays(){
  const score=earnedAlliances.size;
- const ledger=document.querySelector("#hv-scorebar .hv-score-item b");
- if(ledger){if(ledger.firstChild&&ledger.firstChild.nodeType===3)ledger.firstChild.nodeValue=String(score);else ledger.textContent=score+" / 141";}
- const cert=document.querySelector(".hv-cert-stats span:first-child b");
- if(cert)cert.textContent=score+" / 141";
  const entrance=document.querySelector(".hv-entrance-ledger .hv-ledger-values span:first-child strong");
  if(entrance)entrance.textContent=score+" / 141";
+ updateRewards();
  document.querySelectorAll(".hv-person[data-figure-id]").forEach(card=>{
   const done=earnedAlliances.has(card.dataset.figureId);
   card.classList.toggle("hv-person--allied",done);
@@ -38,6 +37,75 @@ function awardAlliance(id){
  if(allianceStorageAvailable)try{localStorage.setItem(ALLIANCE_STORE,JSON.stringify([...earnedAlliances]));}
  catch(err){allianceStorageAvailable=false;}
  updateAllianceDisplays();return true;
+}
+function restoreChallenges(){
+ try {
+  const saved=JSON.parse(localStorage.getItem(CHALLENGE_STORE)||"[]");
+  completedChallenges=new Set(Array.isArray(saved)?saved.filter(id=>challengeCatalog.has(id)):[]);
+ }catch{completedChallenges=new Set();}
+}
+function updateRewards(){
+ let credits=0,seals=0;
+ for(const id of completedChallenges){
+  const item=challengeCatalog.get(id);
+  if(item.type==="era")seals++;
+  else credits+=item.credits;
+ }
+ const items=[...document.querySelectorAll("#hv-scorebar .hv-score-item")];
+ [earnedAlliances.size,credits,seals].forEach((value,index)=>{
+  const item=items[index];
+  item.querySelector("b").firstChild.nodeValue=String(value);
+  item.querySelector("progress").value=value;
+ });
+ document.dispatchEvent(new CustomEvent("etp-hall-progress",{detail:{alliances:earnedAlliances.size,credits,seals}}));
+}
+function awardChallenge(item){
+ if(completedChallenges.has(item.id))return false;
+ completedChallenges.add(item.id);
+ try{localStorage.setItem(CHALLENGE_STORE,JSON.stringify([...completedChallenges]));}catch{}
+ updateRewards();
+ return true;
+}
+function renderChallenge(target, activity, questions){
+ const wrap=mk("section","hv-alliance-activity");
+ target.append(wrap);
+ let index=0;
+ function show(){
+  const q=questions[index];
+  const progress=mk("p","",questions.length===1?"Evidence and reasoning":"Question "+(index+1)+" of "+questions.length);
+  const prompt=mk("h3","",q.prompt);
+  prompt.tabIndex=-1;
+  const choices=mk("div","hv-alliance-choices");
+  const feedback=mk("p","hv-alliance-feedback");
+  feedback.setAttribute("role","status");
+  wrap.replaceChildren(progress,prompt,choices,feedback);
+  q.options.forEach((option,i)=>{
+   const button=mk("button","hv-btn",option);
+   button.type="button";
+   button.addEventListener("click",()=>{
+    if(i!==q.correct){
+     feedback.textContent="Try again. Consider what the evidence supports.";
+     return;
+    }
+    choices.querySelectorAll("button").forEach(choice=>{choice.disabled=true;});
+    feedback.textContent=q.explanation;
+    if(index+1===questions.length){
+     const fresh=awardChallenge(activity);
+     feedback.append(mk("strong","",fresh?(activity.type==="era"?" Era Seal earned.":" 5 Legacy Credits earned."):" You already earned this reward."));
+     $("hv-demo-back").focus();
+     return;
+    }
+    const next=mk("button","hv-btn","Next question");
+    next.type="button";
+    next.addEventListener("click",()=>{index++;show().focus();});
+    wrap.append(next);
+    next.focus();
+   });
+   choices.append(button);
+  });
+  return prompt;
+ }
+ show();
 }
 let featuredProfiles=new Map();
 function phaseVisual(target,phase,tone){
@@ -313,7 +381,7 @@ function closePreview(){
  overlay.classList.add("hv-overlay-leaving");
  closeTimer=setTimeout(finishClose,260);
 }
-function openPreview({title,dates,description,file,kind="bio",reward="",profile=null}){
+function openPreview({title,dates,description,file,kind="bio",profile=null,activity=null,questions=[]}){
  clearTimeout(closeTimer);closeTimer=null;
  lastFocus=document.activeElement;
  overlay.classList.remove("hv-overlay-leaving");
@@ -329,12 +397,8 @@ function openPreview({title,dates,description,file,kind="bio",reward="",profile=
  if(info){
   info.replaceChildren();
   if(kind==="bio"&&profile){renderBiography(info,profile,title);}
-  else{
-  info.append(mk("h3","",kind==="bio"?"Biography Under Review":kind==="era"?"Your Era Seal":"Your Legacy Credits"));
-  info.append(mk("p","",kind==="bio"?"A branching scenario will invite you to weigh evidence, make choices, and explore their consequences.":kind==="era"?"Complete a chapter review to earn this Era Seal.":"Complete this historical challenge to earn five Legacy Credits."));
-  if(reward)info.append(mk("strong","hv-reward-note",reward));
-  info.append(mk("small","hv-reward-pending","Coming soon · No achievements awarded yet"));
-  }
+  else if(activity){renderChallenge(info,activity,questions);}
+  else{info.append(mk("p","","This biography is under review."));}
  }
  overlay.hidden=false;
  document.body.classList.add("hv-demo-modal-open");
@@ -402,12 +466,12 @@ function makeMarker(sc,slot,meta){
  b.type="button";b.style.bottom=slot.bottom_px+"px";b.dataset.challengeId=slot.id;
  b.append(mk("span","hv-marker-title",isEra?"Era Challenge":slot.title));
  b.append(mk("span","hv-marker-reward",isEra?"Era Seal "+slot.seal_number:"+5 Legacy Credits"));
- b.setAttribute("aria-label",(isEra?"Era Challenge, Seal "+slot.seal_number:slot.title+", five Legacy Credits")+" — coming soon");
+ b.setAttribute("aria-label",isEra?"Era Challenge, Seal "+slot.seal_number:slot.title+", five Legacy Credits");
  b.addEventListener("click",()=>openPreview({
   title:isEra?"Era Challenge — "+sc.title:slot.title,
   dates:isEra?"Chapter "+sc.id+" · Era Seal "+slot.seal_number:"Chapter "+sc.id+" · 5 Legacy Credits",
-  description:isEra?"Review the people, evidence, and turning points of this chapter. The chapter challenge will be available soon.":meta?.description||"Explore this historical activity when it opens.",
-  kind,reward:isEra?"1 Era Seal upon successful completion":"5 Legacy Credits upon successful completion"
+  description:isEra?"Review the people and turning points you encountered on the way to this marker. Answer all three questions to earn the Era Seal.":meta.description,
+  kind,activity:meta,questions:meta.questions
  }));
  return b;
 }
@@ -417,7 +481,9 @@ function scene(sc,geo,activityMap){
  for(const [prop,val] of [["--h-sky",sc.palette.sky],["--h-wall",sc.palette.walls],["--h-ground",sc.palette.ground]])s.style.setProperty(prop,val);
  const light=mk("div","hv-vignette");light.setAttribute("aria-hidden","true");s.append(light);
  const head=mk("header","hv-head");
- if(sc.id===1){const tour=mk("button","hv-guide-launch","How to Explore the Hall");tour.id="hv-guide-launch";tour.type="button";tour.setAttribute("aria-label","Show the Hall of Legends guided tour");head.append(tour);}
+ if(sc.id===1){
+  head.append(mk("p","hv-earn-directions","Start here and work your way up. Finish every Hall activity to unlock your certificate. Your progress is saved in this browser when storage is available."));
+  const tour=mk("button","hv-guide-launch","How to Explore the Hall");tour.id="hv-guide-launch";tour.type="button";tour.setAttribute("aria-label","Show the Hall of Legends guided tour");head.append(tour);}
  const line=mk("div","hv-title-row");line.append(mk("h2","",sc.title));
  const direction=mk("span","hv-chapter-up","↑");direction.setAttribute("aria-hidden","true");line.append(direction);head.append(line);
  const stops=mk("div","hv-stops");stops.style.height=geo.scene_height_px+"px";
@@ -494,7 +560,20 @@ Promise.all([
  const slots=gs.flatMap(g=>g.slots);
  if(slots.filter(x=>x.type==="portrait").length!==141||slots.filter(x=>x.type==="legacy").length!==20||
     slots.filter(x=>x.type==="era").length!==8)throw Error("Hall placement geometry incomplete");
- const map=new Map([...activities.legacy_activities,...activities.era_challenges].map(x=>[x.id,x]));
+ const legacyQuestions=window.ETPHallLegacyQuestions;
+ if(legacyQuestions?.length!==activities.legacy_activities.length)throw Error("Legacy question bank incomplete");
+ let previousEraChapter=0;
+ const eraActivities=activities.era_challenges.map(activity=>{
+  const covered=alliances.entries.filter(q=>q.chapter>previousEraChapter&&q.chapter<=activity.chapter);
+  previousEraChapter=activity.chapter;
+  return {...activity,questions:[covered[0],covered[Math.floor(covered.length/2)],covered.at(-1)]};
+ });
+ challengeCatalog=new Map([
+  ...activities.legacy_activities.map((activity,i)=>[activity.id,{...activity,questions:[legacyQuestions[i]]}]),
+  ...eraActivities.map(activity=>[activity.id,activity])
+ ]);
+ restoreChallenges();
+ const map=challengeCatalog;
  const refs=$("hv-references-list");refs.replaceChildren();
  for(const item of data.reference_sources){
   const li=mk("li",""),link=mk("a","hv-source",item.label);

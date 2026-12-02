@@ -1,0 +1,56 @@
+@font-face {
+  font-family: Rye;
+  src: url("./Rye-Regular.ttf") format("truetype");
+  font-display: swap;
+}
+#hv-certificate-form { margin: 22px auto 12px; width: min(100%, 1000px); }
+.hv-certificate-artwork { position: relative; margin: 0 auto; }
+#hv-certificate-art { display: block; width: 100%; height: auto; }
+#hv-certificate-name {
+  position: absolute; inset: 26% auto auto 23%; width: 54%; height: 7%;
+  box-sizing: border-box; padding: 0 5px; border: 0; border-radius: 3px;
+  background: transparent; color: #173925; text-align: center;
+  font-family: Rye, Georgia, serif; line-height: 1; min-width: 0;
+}
+#hv-certificate-name:disabled { opacity: 1; }
+#hv-certificate-name:focus-visible {
+  outline: 2px solid #35634a; outline-offset: -3px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #hv-certificate-name:focus { animation: hv-name-focus .65s ease-out; }
+  @keyframes hv-name-focus { from { box-shadow: inset 0 0 12px #569266; } }
+}
+.hv-certificate-artwork { container-type: inline-size; }
+#hv-certificate-date {
+  position: absolute; inset: 62.3% auto auto 31.45%; width: 15.5%; height: 2.8%;
+  display: grid; place-items: center; color: #173925;
+  font: 400 1.7cqw/1 Georgia, serif; font-variant-numeric: tabular-nums;
+  white-space: pre;
+}
+#hv-certificate-message, #hv-certificate-status,
+#hv-entrance .hv-earn-directions {
+  color: #e8eddb; line-height: 1.5; max-width: 620px; margin: 10px auto;
+}
+#hv-certificate-download { margin: 12px auto 0; }
+#hv-certificate-download:disabled { opacity: .56; cursor: default; }
+.hv-earn-directions { font-size: .92rem; text-align: center; }
+#hv-entrance .hv-earn-directions { display: block !important; }
+#hv-celebration { position: fixed; inset: 0; pointer-events: none; z-index: 2147481800; overflow: hidden; }
+#hv-celebration i {
+  position: absolute; bottom: 10%; width: 9px; height: 12px;
+  animation: hv-celebrate 2.3s ease-out both;
+}
+@keyframes hv-celebrate {
+  0% { transform: translate(0,0); opacity: 0; }
+  15% { opacity: 1; }
+  52% { transform: translate(var(--x),calc(-1 * var(--rise))) rotate(var(--spin)); }
+  100% { transform: translate(var(--x),20vh) rotate(var(--spin)); opacity: 0; }
+}
+
+body.hall-visual-demo .hv-chronology .hv-head .hv-earn-directions {
+  color: #edf0df; line-height: 1.4; max-width: 640px; margin: 5px auto;
+  padding-inline: 8px;
+}
+#hv-demo-activity .hv-alliance-choices > .hv-btn {
+  display: block; width: 100%; margin: 0; text-align: left; white-space: normal;
+}
