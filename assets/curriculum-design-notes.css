@@ -1,10 +1,7 @@
 .etp-design-notes {
   margin: 24px 0;
-  padding: clamp(16px, 3vw, 28px);
   background: #0c1513;
   color: #f4f7ef;
-  border: 1px solid #628376;
-  border-radius: 16px;
   font: 1rem/1.6 Georgia, serif;
   scroll-margin-top: 100px;
 }
@@ -16,7 +13,7 @@
   margin: 0 0 10px;
 }
 
-.etp-design-notes h3 { font-size: 1.18rem; }
+.etp-design-notes h3 { font-size: 1.18rem; margin-top: 18px; }
 .etp-design-notes p { color: #f4f7ef; margin: 0 0 12px; }
 .etp-design-notes a,
 .etp-design-notes a:visited { color: #fff200; text-decoration: underline; }
@@ -37,6 +34,24 @@
 }
 
 .etp-design-notes summary::marker { color: #baff80; }
+.etp-design-notes > .etp-design-disclosure {
+  background: #0c1513;
+  border-color: #628376;
+  border-radius: 16px;
+}
+.etp-design-notes .etp-design-disclosure > summary {
+  padding: 16px clamp(16px, 3vw, 28px);
+}
+.etp-design-notes .etp-design-disclosure > summary:hover { background: #172821; border-radius: 15px; }
+.etp-design-notes .etp-design-disclosure > summary h2 { display: inline; margin: 0; }
+.etp-design-notes .etp-design-rationale > p { padding: 0 14px; }
+
+/* Keep the reader still while opening notes near the footer. Leave enough room
+   at the end of the page to scroll footer links above the fixed toolbar. */
+body:has(.etp-design-notes) #page-tools { --tools-footer-offset: 0px !important; }
+body:has(.etp-design-notes):has(#page-tools) { padding-bottom: var(--etp-reader-height, 44px); }
+.bh-hub-nav a, .bh-hub-nav a:visited { color: #fff200; }
+
 .etp-design-notes .etp-design-body { padding: 6px clamp(10px, 2vw, 18px) 18px; }
 .etp-design-notes .etp-design-steps {
   display: grid;
