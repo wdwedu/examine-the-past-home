@@ -105,3 +105,25 @@ body:has(.etp-design-notes):has(#page-tools) { padding-bottom: var(--etp-reader-
   .etp-design-notes th,
   .etp-design-notes td { padding: 8px 10px; }
 }
+
+.etp-unit > .etp-unit-design-notes,
+.etp-unit-body > .etp-unit-design-notes {
+  margin: 8px 18px 16px;
+  border: 1px solid #769587;
+  border-radius: 10px;
+  background: #172821;
+  color: #f4f7ef;
+}
+
+.etp-unit-body > .etp-unit-design-notes { margin-inline: 0; }
+
+.etp-unit-design-notes > summary {
+  padding: 10px 14px;
+  color: #fff200;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.etp-unit-design-notes > summary::marker { color: #baff80; }
+.etp-unit-design-notes > summary:focus-visible { outline: 2px solid #fff200; outline-offset: 3px; }
+.etp-unit-design-notes > p { margin: 0; padding: 0 14px 14px; color: #f4f7ef; }
