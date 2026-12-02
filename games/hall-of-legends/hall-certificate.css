@@ -22,7 +22,7 @@
 }
 .hv-certificate-artwork { container-type: inline-size; }
 #hv-certificate-date {
-  position: absolute; inset: 62.3% auto auto 31.45%; width: 15.5%; height: 2.8%;
+  position: absolute; inset: 62.7% auto auto 31.45%; width: 15.5%; height: 2.8%;
   display: grid; place-items: center; color: #173925;
   font: 400 1.7cqw/1 Georgia, serif; font-variant-numeric: tabular-nums;
   white-space: pre;

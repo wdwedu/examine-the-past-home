@@ -157,7 +157,7 @@
       ctx.font=width*.022+'px Rye, Georgia, serif';
       ctx.fillText(name,width*.5,height*.295,width*.53);
       ctx.font=width*.017+'px Georgia, serif';
-      ctx.fillText(date.textContent,width*.392,height*.637,width*.155);
+      ctx.fillText(date.textContent,width*.392,height*.641,width*.155);
       const image = await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.98));
       if (!image) throw Error('Certificate could not be rendered');
       const url = URL.createObjectURL(imagePdf(new Uint8Array(await image.arrayBuffer()),width,height));
