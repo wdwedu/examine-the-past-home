@@ -23,3 +23,71 @@
   border-left: 4px solid #c1ef8d;
   line-height: 1.5;
 }
+
+/* Shared curriculum palette for matching section panels and their navigation links. */
+.mk-sequence-panel[data-tone="green"], .mk-sequence-nav [data-tone="green"] {
+  --section-top:#153c27; --section-mid:#0b2116; --section-deep:#030b07; --section-line:#6d997a; --section-active:#315941;
+}
+.mk-sequence-panel[data-tone="blue"], .mk-sequence-nav [data-tone="blue"] {
+  --section-top:#152e50; --section-mid:#0a1b32; --section-deep:#030911; --section-line:#6c8db7; --section-active:#2e4d79;
+}
+.mk-sequence-panel[data-tone="red"], .mk-sequence-nav [data-tone="red"] {
+  --section-top:#461d29; --section-mid:#250e17; --section-deep:#0b0407; --section-line:#ad6478; --section-active:#75394a;
+}
+.mk-sequence-panel[data-tone="purple"], .mk-sequence-nav [data-tone="purple"] {
+  --section-top:#34204f; --section-mid:#1b102b; --section-deep:#08040f; --section-line:#9a7eb8; --section-active:#624980;
+}
+.mk-sequence-panel[data-tone="gold"], .mk-sequence-nav [data-tone="gold"] {
+  --section-top:#493714; --section-mid:#281d09; --section-deep:#0d0902; --section-line:#b39752; --section-active:#755a23;
+}
+.mk-sequence-panel[data-tone="gray"], .mk-sequence-nav [data-tone="gray"] {
+  --section-top:#303236; --section-mid:#181a1d; --section-deep:#070809; --section-line:#91969c; --section-active:#52565c;
+}
+.mk-sequence-nav {
+  display:flex; flex-wrap:nowrap; gap:6px; overflow-x:auto;
+  padding:8px 4px 6px; scroll-padding-inline:4px; scrollbar-width:thin;
+}
+.mk-sequence-dock .mk-sequence-nav { margin-top:6px; border-top:1px solid #51765c; }
+.mk-sequence-nav a {
+  flex:0 0 auto; padding:7px 10px; border:1px solid var(--section-line); border-radius:8px;
+  background:var(--section-top); color:#fff; font:700 .91rem/1.2 Georgia,serif;
+  white-space:nowrap; text-decoration:none;
+}
+.mk-sequence-nav a:is([aria-current="step"], :hover, :focus-visible) {
+  color:#fff200; background:var(--section-active); border-color:#fff200;
+}
+.mk-sequence-nav a:focus-visible { outline:2px solid #fff200; outline-offset:2px; }
+.mk-wrap.mk-sequence .mk-sequence-panel {
+  box-sizing:border-box; margin:18px 0; padding:clamp(14px,2.4vw,25px); border:1px solid var(--section-line);
+  border-radius:16px; color:#fff; background:linear-gradient(115deg,var(--section-top),var(--section-mid) 62%,var(--section-deep));
+}
+.mk-sequence :is(.mk-sequence-panel,.mk-step[id]) { scroll-margin-top:var(--mk-sequence-offset,180px) !important; }
+.mk-wrap.mk-sequence .mk-sequence-panel > h2 { margin:0 0 13px; color:#fff200; font:700 clamp(1.35rem,3vw,1.8rem)/1.2 Georgia,serif; }
+.mk-wrap.mk-sequence .mk-sequence-panel .mk-step {
+  background:var(--section-deep) !important; border-color:var(--section-line) !important;
+  width:auto; margin:10px 0;
+}
+.mk-wrap.mk-sequence .mk-sequence-panel :is(.mk-note,.mk-panels details,.mk-sequence-media,.mk-sequence-pacing,.mk-sequence-standards) {
+  background:var(--section-deep); border:1px solid var(--section-line); border-radius:10px; box-sizing:border-box;
+}
+.mk-sequence :is(.mk-sequence-media,.mk-sequence-pacing,.mk-sequence-standards) { padding:12px 15px; margin:10px 0; }
+.mk-sequence :is(.mk-sequence-media,.mk-sequence-pacing,.mk-sequence-standards) summary {
+  color:#fff200; font-weight:700; cursor:pointer;
+}
+.mk-sequence .mk-pacing-table { overflow-x:auto; }
+.mk-sequence .mk-pacing-table table { width:100%; text-align:left; border-collapse:collapse; }
+.mk-sequence .mk-pacing-table caption { text-align:left; color:#fff; margin-bottom:6px; }
+.mk-sequence .mk-pacing-table :is(td,th) { padding:7px; border-bottom:1px solid var(--section-line); }
+.mk-sequence .mk-sequence-player { margin:10px 0; }
+.mk-sequence .mk-sequence-player iframe { display:block; width:min(100%,760px); aspect-ratio:16/9; height:auto; border:0; background:#060507; }
+.mk-sequence .mk-sequence-media a { color:#fff200; }
+.mk-sequence #closure label { display:block; font-weight:700; color:#fff200; }
+.mk-sequence .mk-sequence-panel textarea {
+  box-sizing:border-box; width:100%; margin-top:6px; padding:12px; border:1px solid #9ea59e; border-radius:7px;
+  background:#fff !important; color:#111 !important; font:400 1rem/1.5 Georgia,serif !important;
+}
+.mk-sequence .mk-sequence-panel textarea::placeholder { color:#535953; }
+@media (max-width:600px) {
+  .mk-sequence-nav a { padding:6px 8px; font-size:.82rem; }
+  .mk-sequence-dock { padding-inline:8px; }
+}

@@ -25,12 +25,15 @@
     date.textContent = parts.map(value => String(value).padStart(2,'0')).join(' · ');
     date.dateTime = now.getFullYear() + '-' + String(parts[0]).padStart(2,'0') + '-' + String(parts[1]).padStart(2,'0');
   }
-  function sizeName() {
-    const max = artwork.clientWidth * .022;
+  function fittedNameSize(text, artworkWidth, lineWidth) {
+    const max = artworkWidth * .042;
     ctx.font = max + 'px Rye, Georgia, serif';
+    const scale = Math.min(1,lineWidth / Math.max(1,ctx.measureText(text).width));
+    return Math.max(1,max * scale);
+  }
+  function sizeName() {
     const text = input.value || input.placeholder;
-    const scale = Math.min(1, (input.clientWidth - 10) / Math.max(1,ctx.measureText(text).width));
-    input.style.fontSize = Math.max(1,max * scale) + 'px';
+    input.style.fontSize = fittedNameSize(text,artwork.clientWidth,input.clientWidth - 10) + 'px';
   }
   function updateDownload() {
     download.disabled = !unlocked || !input.value.trim() || exporting;
@@ -156,8 +159,8 @@
       ctx.fillStyle=ink;
       ctx.textAlign='center';
       ctx.textBaseline='middle';
-      ctx.font=width*.022+'px Rye, Georgia, serif';
-      ctx.fillText(name,width*.5,height*.295,width*.53);
+      ctx.font=fittedNameSize(name,width,width*.53)+'px Rye, Georgia, serif';
+      ctx.fillText(name,width*.5,height*.295);
       ctx.font=width*.025+'px Rye, Georgia, serif';
       ctx.fillText(date.textContent,width*.392,height*.633,width*.155);
       const image = await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.98));

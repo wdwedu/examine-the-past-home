@@ -1,13 +1,36 @@
 (()=>{"use strict";
-const wrap=document.querySelector(".mk-wrap"),sections=[...document.querySelectorAll(".mk-step[id]")];if(!wrap||!sections.length)return;
+const wrap=document.querySelector(".mk-wrap");
+if(!wrap)return;
+const navigation=wrap.querySelector(".mk-sequence-nav");
+const sections=[...wrap.querySelectorAll(navigation?".mk-sequence-panel[id]":".mk-step[id]")];
+if(!sections.length)return;
 document.body.classList.add("mk-interactive");
 const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const dock=document.createElement("div");dock.id="mk-progress-dock";dock.className="mk-progress-dock";
 dock.innerHTML='<div class="mk-unified-row"><div class="mk-progress-group"><span id="mk-progress-label">Lesson progress</span><div id="mk-progress-track" class="mk-progress-track" role="progressbar" aria-label="Lesson reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="mk-progress-fill" class="mk-progress-fill"></span></div><strong id="mk-progress-percent">0%</strong></div><div class="mk-unified-timer"><label for="mk-timer-duration">Timer</label><select id="mk-timer-duration" aria-label="Set countdown duration"></select><output id="mk-timer-clock" aria-label="Time remaining" role="timer">01:00</output><button type="button" id="mk-timer-start">Start</button><button type="button" id="mk-timer-reset">Reset</button><button id="mk-audio-toggle" type="button" aria-label="Toggle lesson and timer sounds">Sound: On</button></div></div><p id="mk-timer-status" class="mk-timer-status" aria-live="polite"></p>';
 const siteHeader=document.getElementById("etpSiteHeader");
 if(siteHeader){siteHeader.insertAdjacentElement("afterend",dock)}else{document.body.prepend(dock)}
-const positionDock=()=>{document.documentElement.style.setProperty("--mk-dock-top",(document.getElementById("etpSiteHeader")?.getBoundingClientRect().height||0)+"px")};
-positionDock();addEventListener("resize",positionDock);if(window.ResizeObserver&&siteHeader)new ResizeObserver(positionDock).observe(siteHeader);
+if(navigation){
+ dock.classList.add("mk-sequence-dock");
+ dock.append(navigation);
+}
+const positionDock=()=>{
+ const header=document.getElementById("etpSiteHeader");
+ const height=header?.getBoundingClientRect().height||0;
+ document.documentElement.style.setProperty("--mk-dock-top",height+"px");
+ document.documentElement.style.setProperty("--mk-sequence-offset",(height+dock.offsetHeight+12)+"px");
+};
+positionDock();
+addEventListener("resize",positionDock);
+addEventListener("load",()=>{
+ positionDock();
+ if(window.ResizeObserver){
+  const observer=new ResizeObserver(positionDock);
+  observer.observe(dock);
+  const header=document.getElementById("etpSiteHeader");
+  if(header)observer.observe(header);
+ }
+},{once:true});
 let sound=true;try{sound=localStorage.getItem("etp-sfx")!=="off"}catch{}
 const toggle=document.getElementById("mk-audio-toggle");function audioLabel(){toggle.textContent=sound?"Sound: On":"Sound: Off";toggle.setAttribute("aria-pressed",String(sound))}audioLabel();
 toggle.onclick=()=>{sound=!sound;audioLabel();try{localStorage.setItem("etp-sfx",sound?"on":"off")}catch{}};
@@ -62,14 +85,59 @@ for(const q of document.querySelectorAll(".mk-question")){
  }));
  q.querySelectorAll("input").forEach(i=>i.addEventListener("change",()=>{q.classList.remove("mk-success","mk-incorrect");f.classList.remove("mk-positive","mk-negative");q.dataset.checked="false";q.dataset.passed="false";f.textContent="Answer changed. Check again to confirm your choice.";awarded=false}));
 }
+const sectionLinks=navigation?[...navigation.querySelectorAll("a")]:[];
+let activeSection=-1;
+function markSection(index){
+ if(index===activeSection||!sectionLinks.length)return;
+ activeSection=index;
+ sectionLinks.forEach((link,i)=>{
+  if(i===index)link.setAttribute("aria-current","step");
+  else link.removeAttribute("aria-current");
+ });
+ const link=sectionLinks[index], linkBox=link.getBoundingClientRect(), navBox=navigation.getBoundingClientRect();
+ if(linkBox.left<navBox.left||linkBox.right>navBox.right){
+  navigation.scrollLeft+=(linkBox.left+linkBox.right-navBox.left-navBox.right)/2;
+ }
+}
+function jumpToSection(target){
+ target.scrollIntoView({block:"start",behavior:"instant"});
+}
+if(navigation){
+ sectionLinks.forEach((link,index)=>link.addEventListener("click",event=>{
+  if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  history.replaceState(history.state,"",link.hash);
+  jumpToSection(sections[index]);
+  markSection(index);
+ }));
+ if(location.hash){
+  addEventListener("load",()=>{
+   const target=document.getElementById(location.hash.slice(1));
+   if(target&&wrap.contains(target))jumpToSection(target);
+  },{once:true});
+ }
+ const exitResponse=document.getElementById("mk-sequence-exit");
+ const exitStatus=document.getElementById("mk-sequence-exit-status");
+ const exitKey="etp.hero.exit.v1."+heroSlug;
+ try{exitResponse.value=localStorage.getItem(exitKey)||"";}
+ catch{exitStatus.textContent="This browser is blocking storage for the exit response.";}
+ exitResponse.addEventListener("input",()=>{
+  try{
+   if(exitResponse.value)localStorage.setItem(exitKey,exitResponse.value);
+   else localStorage.removeItem(exitKey);
+   exitStatus.textContent="Your response saves in this browser.";
+  }catch{exitStatus.textContent="This browser could not save your exit response.";}
+ });
+}
 let maxProgress=0;
-function updateProgress(){const at=scrollY+Math.min(innerHeight*.4,300);let current=0;for(let i=0;i<sections.length;i++)if(sections[i].getBoundingClientRect().top+scrollY<=at)current=i;
+function updateProgress(){const at=scrollY+(navigation?Math.max(0,dock.getBoundingClientRect().bottom)+24:Math.min(innerHeight*.4,300));let current=0;for(let i=0;i<sections.length;i++)if(sections[i].getBoundingClientRect().top+scrollY<=at)current=i;
+ markSection(current);
  const a=sections[current].getBoundingClientRect().top+scrollY,b=sections[current+1]?.getBoundingClientRect().top+scrollY||document.documentElement.scrollHeight;
  const fraction=Math.max(0,Math.min(1,(at-a)/Math.max(1,b-a)));maxProgress=Math.max(maxProgress,Math.min(100,Math.floor(100*(current+fraction)/sections.length)));
  document.getElementById("mk-progress-label").textContent="Section "+(current+1)+" of "+sections.length;
  document.getElementById("mk-progress-percent").textContent=maxProgress+"%";document.getElementById("mk-progress-fill").style.width=maxProgress+"%";document.getElementById("mk-progress-track").setAttribute("aria-valuenow",String(maxProgress))}
 addEventListener("scroll",updateProgress,{passive:true});addEventListener("resize",updateProgress);updateProgress();
-const choices=[15,20,...Array.from({length:10},(_,i)=>(i+1)*60),12*60,15*60,20*60,25*60,30*60,35*60,40*60,45*60];
+const choices=[15,20,...Array.from({length:10},(_,i)=>(i+1)*60),12*60,15*60,20*60,25*60,30*60,35*60,40*60,45*60,60*60,90*60];
 const duration=document.getElementById("mk-timer-duration"),clock=document.getElementById("mk-timer-clock"),startButton=document.getElementById("mk-timer-start"),resetButton=document.getElementById("mk-timer-reset"),timerStatus=document.getElementById("mk-timer-status");
 for(const seconds of choices){const opt=document.createElement("option");opt.value=String(seconds);opt.textContent=seconds<60?seconds+" sec":seconds/60+" min";duration.append(opt)}
 duration.value="60";
@@ -78,13 +146,13 @@ const renderClock=()=>{clock.textContent=String(Math.floor(remaining/60)).padSta
 function stop(){if(interval!==null)clearInterval(interval);interval=null;timerRunning=false;startButton.textContent="Start";startButton.setAttribute("aria-label","Start or resume countdown")}
 const clearFinish=()=>{if(finishEffectTimeout!==null)clearTimeout(finishEffectTimeout);finishEffectTimeout=null;dock.classList.remove("mk-time-expired","mk-finish-flash")};
 const reset=()=>{stop();clearFinish();remaining=Number(duration.value);lastCountdownBeep=4;renderClock();timerStatus.textContent=""};
-function timerDone(){stop();remaining=0;renderClock();timerStatus.textContent="";clearFinish();dock.classList.add("mk-time-expired");if(!reduced){void dock.offsetWidth;dock.classList.add("mk-finish-flash");finishEffectTimeout=setTimeout(()=>{dock.classList.remove("mk-time-expired","mk-finish-flash");finishEffectTimeout=null},2900)}else{finishEffectTimeout=setTimeout(()=>{dock.classList.remove("mk-time-expired");finishEffectTimeout=null},1900)}cue("timer")}
+function timerDone(){stop();remaining=0;renderClock();timerStatus.textContent="Time is up.";clearFinish();dock.classList.add("mk-time-expired");if(!reduced){void dock.offsetWidth;dock.classList.add("mk-finish-flash");finishEffectTimeout=setTimeout(()=>{dock.classList.remove("mk-time-expired","mk-finish-flash");finishEffectTimeout=null},2900)}else{finishEffectTimeout=setTimeout(()=>{dock.classList.remove("mk-time-expired");finishEffectTimeout=null},1900)}cue("timer")}
 function tick(){const next=Math.max(0,Math.ceil((deadline-performance.now())/1000));if(next>=1&&next<=3&&next<lastCountdownBeep){cue("countdown");lastCountdownBeep=next}remaining=next;renderClock();if(remaining===0)timerDone()}
 startButton.addEventListener("click",()=>{if(timerRunning){tick();if(timerRunning)stop();timerStatus.textContent="";return}if(remaining<=0)return;
 try{ctx=ctx||new(window.AudioContext||window.webkitAudioContext)();if(ctx.state==="suspended")ctx.resume()}catch{}
 deadline=performance.now()+remaining*1000;lastCountdownBeep=4;timerRunning=true;startButton.textContent="Pause";timerStatus.textContent="";clearFinish();interval=setInterval(tick,200);renderClock()});
 resetButton.addEventListener("click",reset);duration.addEventListener("change",reset);renderClock();
-for(const [id,seconds] of [["lesson-start",20],["reading-one",8*60],["reading-two",8*60],["branch-one",2*60],["branch-two",2*60],["synthesis",8*60],["finish",5*60]]){
+if(!navigation)for(const [id,seconds] of [["lesson-start",20],["reading-one",8*60],["reading-two",8*60],["branch-one",2*60],["branch-two",2*60],["synthesis",8*60],["finish",5*60]]){
  const section=document.getElementById(id);if(!section)continue;
  const target=section.querySelector(".mk-question,.mk-branch-controls,.mk-response,#mk-final-test");
  if(!target)continue;
