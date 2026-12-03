@@ -6,13 +6,17 @@ const sections=[...wrap.querySelectorAll(navigation?".mk-sequence-panel[id]":".m
 if(!sections.length)return;
 document.body.classList.add("mk-interactive");
 const reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
-const dock=document.createElement("div");dock.id="mk-progress-dock";dock.className="mk-progress-dock";
+const curriculumDock=wrap.querySelector(".mk-curriculum-dock");
+const dock=curriculumDock||document.createElement("div");
+if(!curriculumDock){
+dock.id="mk-progress-dock";dock.className="mk-progress-dock";
 dock.innerHTML='<div class="mk-unified-row"><div class="mk-progress-group"><span id="mk-progress-label">Lesson progress</span><div id="mk-progress-track" class="mk-progress-track" role="progressbar" aria-label="Lesson reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="mk-progress-fill" class="mk-progress-fill"></span></div><strong id="mk-progress-percent">0%</strong></div><div class="mk-unified-timer"><label for="mk-timer-duration">Timer</label><select id="mk-timer-duration" aria-label="Set countdown duration"></select><output id="mk-timer-clock" aria-label="Time remaining" role="timer">01:00</output><button type="button" id="mk-timer-start">Start</button><button type="button" id="mk-timer-reset">Reset</button><button id="mk-audio-toggle" type="button" aria-label="Toggle lesson and timer sounds">Sound: On</button></div></div><p id="mk-timer-status" class="mk-timer-status" aria-live="polite"></p>';
 const siteHeader=document.getElementById("etpSiteHeader");
 if(siteHeader){siteHeader.insertAdjacentElement("afterend",dock)}else{document.body.prepend(dock)}
 if(navigation){
  dock.classList.add("mk-sequence-dock");
  dock.append(navigation);
+}
 }
 const positionDock=()=>{
  const header=document.getElementById("etpSiteHeader");
@@ -25,7 +29,7 @@ const positionDock=()=>{
 };
 function placeDock(){
  const pageNav=navigation?document.querySelector(".etp-page-nav"):null;
- if(pageNav&&pageNav.nextElementSibling!==dock)pageNav.after(dock);
+ if(!curriculumDock&&pageNav&&pageNav.nextElementSibling!==dock)pageNav.after(dock);
  positionDock();
 }
 placeDock();
@@ -62,7 +66,8 @@ const creditNote=document.createElement("p");
 if(creditKey){
  creditNote.className="mk-hall-credit-note";
  creditNote.setAttribute("role","status");
- sections[0].before(creditNote);
+ if(curriculumDock)dock.append(creditNote);
+ else sections[0].before(creditNote);
  refreshHallCredit();
  addEventListener("storage",event=>{if(event.key===creditKey||event.key===null)refreshHallCredit();});
 }
@@ -145,14 +150,14 @@ function updateProgress(){const at=scrollY+(navigation?Math.max(0,dock.getBoundi
  markSection(current);
  const a=sections[current].getBoundingClientRect().top+scrollY,b=sections[current+1]?.getBoundingClientRect().top+scrollY||document.documentElement.scrollHeight;
  const fraction=Math.max(0,Math.min(1,(at-a)/Math.max(1,b-a)));maxProgress=Math.max(maxProgress,Math.min(100,Math.floor(100*(current+fraction)/sections.length)));
- document.getElementById("mk-progress-label").textContent="Section "+(current+1)+" of "+sections.length;
+ if(!curriculumDock)document.getElementById("mk-progress-label").textContent="Section "+(current+1)+" of "+sections.length;
  document.getElementById("mk-progress-percent").textContent=maxProgress+"%";document.getElementById("mk-progress-fill").style.width=maxProgress+"%";document.getElementById("mk-progress-track").setAttribute("aria-valuenow",String(maxProgress))}
 addEventListener("scroll",updateProgress,{passive:true});addEventListener("resize",updateProgress);updateProgress();
 const choices=[15,20,...Array.from({length:10},(_,i)=>(i+1)*60),12*60,15*60,20*60,25*60,30*60,35*60,40*60,45*60,60*60,90*60];
 const duration=document.getElementById("mk-timer-duration"),clock=document.getElementById("mk-timer-clock"),startButton=document.getElementById("mk-timer-start"),resetButton=document.getElementById("mk-timer-reset"),timerStatus=document.getElementById("mk-timer-status");
 for(const seconds of choices){const opt=document.createElement("option");opt.value=String(seconds);opt.textContent=seconds<60?seconds+" sec":seconds/60+" min";duration.append(opt)}
-duration.value="60";
-let remaining=60,deadline=0,timerRunning=false,interval=null,lastCountdownBeep=4,finishEffectTimeout=null;
+duration.value=curriculumDock?"300":"60";
+let remaining=Number(duration.value),deadline=0,timerRunning=false,interval=null,lastCountdownBeep=4,finishEffectTimeout=null;
 const renderClock=()=>{clock.textContent=String(Math.floor(remaining/60)).padStart(2,"0")+":"+String(remaining%60).padStart(2,"0")};
 function stop(){if(interval!==null)clearInterval(interval);interval=null;timerRunning=false;startButton.textContent="Start";startButton.setAttribute("aria-label","Start or resume countdown")}
 const clearFinish=()=>{if(finishEffectTimeout!==null)clearTimeout(finishEffectTimeout);finishEffectTimeout=null;dock.classList.remove("mk-time-expired","mk-finish-flash")};
