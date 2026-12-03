@@ -250,7 +250,10 @@ body.hall-visual-demo #hv-celebration:empty {
   <p id="hv-name-instructions"><label for="hv-certificate-name">Type your name under “Presented to” to preview your certificate.</label></p>
   <form id="hv-certificate-form">
     <div class="hv-certificate-artwork">
-    <img id="hv-certificate-art" src="./certificate-of-historical-legacy.webp" width="1604" height="1241" alt="Certificate of Historical Legacy. Hall of Legends recognizes the recipient as a Black History and Diaspora Scholar.">
+    <img id="hv-certificate-art" src="./certificate-enhanced-full.webp"
+           srcset="./certificate-enhanced-720.webp 720w, ./certificate-enhanced-1280.webp 1280w, ./certificate-enhanced-full.webp 2048w"
+           sizes="(max-width: 700px) calc(100vw - 40px), (max-width: 1530px) calc(100vw - 72px), 1458px"
+           width="2048" height="1584" fetchpriority="high" alt="Certificate of Historical Legacy. Hall of Legends recognizes the recipient as a Black History and Diaspora Scholar.">
       <input id="hv-certificate-name" aria-label="Recipient name" aria-describedby="hv-name-instructions" maxlength="90" autocomplete="off" placeholder=" ">
       <span class="hv-name-caret" aria-hidden="true"></span>
       <time id="hv-certificate-date"></time>
@@ -280,6 +283,6 @@ body.hall-visual-demo #hv-celebration:empty {
   <a class="hv-btn" href="../black-history-timeline-shuffle/">Timeline Shuffle</a>
   <a class="hv-btn" href="../black-history-connections/">Historical Connections</a>
 </nav>
-</main><div class="hv-demo-overlay" id="hv-demo-overlay" hidden><section class="hv-demo-dialog" role="dialog" aria-modal="true" aria-labelledby="hv-demo-name"><button class="hv-demo-close" id="hv-demo-close" type="button" aria-label="Close">×</button><div class="hv-tag">Historical Biography</div><img id="hv-demo-image" class="hv-demo-image" alt="" hidden><h2 id="hv-demo-name"></h2><p id="hv-demo-dates"></p><p id="hv-demo-desc"></p><div class="hv-demo-activity" id="hv-demo-activity" aria-live="polite"></div><button class="hv-btn" type="button" id="hv-demo-back">Return to Hall</button></section></div><script defer src="./hall-reward-questions.js"></script><script defer src="./hall-certificate.js?v=4"></script><script defer src="../../assets/hall-chronology.js?v=certificate-first-v1"></script><script defer src="../../assets/hall-onboarding.js?v=certificate-rewards-v1"></script><script defer src="../../assets/black-history-poster-popup.js?v=20261104-guide-delay-v3"></script><script src="../../assets/site-shell.js?v=20261115-names-1" data-etp-root="../../"></script>
+</main><div class="hv-demo-overlay" id="hv-demo-overlay" hidden><section class="hv-demo-dialog" role="dialog" aria-modal="true" aria-labelledby="hv-demo-name"><button class="hv-demo-close" id="hv-demo-close" type="button" aria-label="Close">×</button><div class="hv-tag">Historical Biography</div><img id="hv-demo-image" class="hv-demo-image" alt="" hidden><h2 id="hv-demo-name"></h2><p id="hv-demo-dates"></p><p id="hv-demo-desc"></p><div class="hv-demo-activity" id="hv-demo-activity" aria-live="polite"></div><button class="hv-btn" type="button" id="hv-demo-back">Return to Hall</button></section></div><script defer src="./hall-reward-questions.js"></script><script defer src="./hall-certificate.js?v=5"></script><script defer src="../../assets/hall-chronology.js?v=certificate-first-v1"></script><script defer src="../../assets/hall-onboarding.js?v=certificate-rewards-v1"></script><script defer src="../../assets/black-history-poster-popup.js?v=20261104-guide-delay-v3"></script><script src="../../assets/site-shell.js?v=20261115-names-1" data-etp-root="../../"></script>
 <div id="hv-celebration" aria-hidden="true"></div>
 </body></html>

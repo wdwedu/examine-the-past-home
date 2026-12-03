@@ -142,12 +142,17 @@
     status.textContent = '';
     try {
       refreshDate();
-      await Promise.all([artwork.decode(),document.fonts.load('31px Rye',name),document.fonts.load('41px Kalam Date',date.textContent)]);
-      const width = canvas.width = artwork.naturalWidth;
-      const height = canvas.height = artwork.naturalHeight;
+      let printArt = artwork;
+      if (artwork.currentSrc && artwork.currentSrc !== artwork.src) {
+        printArt = new Image();
+        printArt.src = artwork.src;
+      }
+      await Promise.all([printArt.decode(),document.fonts.load('31px Rye',name),document.fonts.load('41px Kalam Date',date.textContent)]);
+      const width = canvas.width = printArt.naturalWidth;
+      const height = canvas.height = printArt.naturalHeight;
       ctx.fillStyle='#fff';
       ctx.fillRect(0,0,width,height);
-      ctx.drawImage(artwork,0,0);
+      ctx.drawImage(printArt,0,0);
       ctx.fillStyle=ink;
       ctx.textAlign='center';
       ctx.textBaseline='middle';
