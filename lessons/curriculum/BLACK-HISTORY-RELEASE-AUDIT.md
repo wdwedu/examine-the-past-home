@@ -11,9 +11,9 @@
 | Eight core instructional headings | **PASS (32/32)** | Goals for Learning, Introduction, Guided Practice, Independent / Group Practice, Assessment, Closure, Extensions, Sources found in every file. |
 | Navigation section exists | **PASS (32/32)** | Each has `g5-bottom` lesson/course navigation. One mislabeled link corrected in `the-kingdom-of-kush-and-the-nile-valley`. |
 | External source links present | **PASS for presence (32/32)** | Every lesson has external source hyperlinks. This does **not** prove every link or claim correct. |
-| Historical source confirmation | **PARTIAL** | Checked Met Museum Taharqo object, UNESCO Gebel Barkal, and other pertinent institutional resources; site-wide source-to-claim verification remains. |
-| Lesson-specific standards crosswalk | **NOT CERTIFIED** | Course pages still say 'Standards mapping in development'; C3 references in lessons are not yet a complete standard-by-objective crosswalk. |
-| Assessment accuracy and scoring | **NOT CERTIFIED** | Section presence verified; every prompt, interaction, rubric and score must still be checked against cited evidence. |
+| Historical source confirmation | **AF1 source checks completed for main case claims; other units pending** | Confirmed Met Museum Taharqo Shabti, UNESCO Gebel Barkal/Meroe/Aksum/Great Zimbabwe and the Met's Apuilas coin in Africa & Byzantium. These support the four AF1 lesson comparisons. Exhaustive claim-by-claim review and source reliability beyond the named case claims remain open. |
+| Lesson-specific standards crosswalk | **AF1 improved; remaining units pending** | AF1 four lessons now map objectives to NCSS C3 D3.1.6-8, D3.2.6-8, and D2.His.16.6-8. These are inquiry competencies, not a complete content-standards crosswalk for school adoption. |
+| Assessment accuracy and scoring | **AF1 static answer-key inspection passed; browser testing pending** | In four AF1 lessons, 9 assessment items have valid answer keys in their radio-option sets; source-based answers were reviewed against lesson evidence; teacher rubrics added. Interactive submit/reset must still be tested in a real browser. |
 | Live browser desktop/mobile QA | **NOT TESTED** | No live end-to-end browser interaction evidence recorded in this pass. |
 | Accessible navigation, color contrast and keyboard interactions | **NOT CERTIFIED** | Static markup inspected, but accessibility audit not completed. |
 | Adoption-ready release approval | **NOT APPROVED** | Requires all mandatory rows above to pass. |
@@ -24,10 +24,10 @@ All rows below mean **structural PASS only**—not historically audited or class
 
 | Course | Lesson | Structure | Historical / sources | Standards | Live QA |
 |---|---|---|---|---|---|
-| African History | 01 · the kingdom of kush and the nile valley | PASS | Pending | Pending | Pending |
-| African History | 02 · nubian leadership and the twenty fifth dynasty | PASS | Pending | Pending | Pending |
-| African History | 03 · ancient aksum and african trade | PASS | Pending | Pending | Pending |
-| African History | 04 · african civilizations beyond egypt | PASS | Pending | Pending | Pending |
+| African History | 01 · the kingdom of kush and the nile valley | PASS | Main source claims checked | C3 inquiry mapped; content standards pending | Pending |
+| African History | 02 · nubian leadership and the twenty fifth dynasty | PASS | Main source claims checked | C3 inquiry mapped; content standards pending | Pending |
+| African History | 03 · ancient aksum and african trade | PASS | Main source claims checked | C3 inquiry mapped; content standards pending | Pending |
+| African History | 04 · african civilizations beyond egypt | PASS | Main source claims checked | C3 inquiry mapped; content standards pending | Pending |
 | African History | 05 · the ghana empire and west african trade | PASS | Pending | Pending | Pending |
 | African History | 06 · sundiata keita and the mali empire | PASS | Pending | Pending | Pending |
 | African History | 07 · mansa musa and the global significance of mali | PASS | Pending | Pending | Pending |
@@ -72,3 +72,17 @@ All rows below mean **structural PASS only**—not historically audited or class
 5. Record **PASS** or a concrete **FIX** ticket per lesson. Mark release ready only after all required checks.
 
 **Maintenance:** Do not rewrite passing lessons. Repair documented defects in their existing files and update this ledger.
+
+## AF1 focused build — December 3, 2026
+
+Four lessons updated in place; no new duplicate curriculum created:
+- **AF1.1 Kingdom of Kush and the Nile Valley:** measurable objectives, revised source/object description, C3 inquiry indicators, transparent assessment rubric; three multiple-choice keyed items inspected.
+- **AF1.2 Nubian Leadership and the Twenty-Fifth Dynasty:** distinct historical objectives and two-panel exhibit rubric; two keyed questions inspected.
+- **AF1.3 Ancient Aksum and African Trade:** precise Aksum/Red Sea, coin and monument objectives with source-evidence rubric; two keyed questions inspected.
+- **AF1.4 African Civilizations Beyond Egypt:** Aksum/Great Zimbabwe comparison objectives emphasizing differing locations and periods; evidence and limitation rubric; two keyed questions inspected.
+
+**Verified reference records:** [Met Taharqo Shabti](https://www.metmuseum.org/art/collection/search/544883), [UNESCO Gebel Barkal](https://whc.unesco.org/en/list/1073/), [UNESCO Meroe](https://whc.unesco.org/en/list/1336/), [UNESCO Aksum](https://whc.unesco.org/en/list/15), [UNESCO Great Zimbabwe](https://whc.unesco.org/en/list/364/), [Met Africa and Byzantium objects](https://www.metmuseum.org/exhibitions/africa-byzantium/exhibition-objects). [NCSS original C3 framework PDF](https://www.socialstudies.org/sites/default/files/c3/c3-framework-for-social-studies-rev0617.pdf).
+
+**Scope of these passes:** case-specific external evidence, presence of sources, valid static answer keys, linked objectives and C3 inquiry indicators. **Not yet passed:** exhaustive prose audit, content-specific curricular standards for a particular adopting system, live assessment submit/reset, mobile/desktop and keyboard acceptance. These distinctions are intentional; none of the four is yet marked release-certified.
+
+**Next priority:** AF2 (Medieval African Kingdoms) source and assessment verification, or live AF1 browser acceptance once test-browser access is available.
