@@ -199,8 +199,10 @@ body.hall-visual-demo #hv-entrance #hv-guide-launch {
 .hv-download-slot:is(:hover, :focus-within) button:disabled:not(.hv-certificate-earned) + .hv-locked-tip { visibility: visible; }
 
 body.hall-visual-demo #hv-ancient-courts {
-  position: absolute;
-  inset: auto 0 7px;
+  position: absolute !important;
+  inset: auto 0 7px !important;
+  min-height: 0 !important;
+  height: auto !important;
   margin: 0 auto;
   width: min(82%, 840px);
   padding: 4px 6px !important;
@@ -244,7 +246,7 @@ body.hall-visual-demo #hv-entrance :is(.hv-research-details summary, #hv-guide-l
 #hv-entrance-destination { scroll-margin-bottom: 12px; }
 body.hall-visual-demo .hv-shell:has(#hv-entrance-destination) { padding-bottom: 24px; }
 @media (max-width: 680px) {
-  body.hall-visual-demo #hv-ancient-courts { bottom: 5px; }
+  body.hall-visual-demo #hv-ancient-courts { bottom: 5px !important; }
 }
 #hv-hall-spiral[hidden] { display: none; }
 #hv-hall-spiral {
