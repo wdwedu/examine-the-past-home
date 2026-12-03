@@ -55,11 +55,6 @@ body.hall-visual-demo .hv-chronology .hv-head .hv-earn-directions {
   display: block; width: 100%; margin: 0; text-align: left; white-space: normal;
 }
 
-@font-face {
-  font-family: Kalam Date;
-  src: url("./Kalam-Date.woff") format("woff");
-  font-display: swap;
-}
 body.hall-visual-demo #hv-summit {
   background: transparent;
   border: 0;
@@ -88,7 +83,7 @@ body.hall-visual-demo #hv-summit {
 }
 #hv-certificate-name:not(:placeholder-shown) + .hv-name-caret,
 #hv-certificate-name:focus + .hv-name-caret { display: none; }
-#hv-certificate-date { font-family: Kalam Date, cursive; font-size: 2.5cqw; }
+#hv-certificate-date { font-family: Rye, Georgia, serif; font-size: 2.5cqw; }
 .hv-certificate-actions, .hv-related-games {
   display: flex;
   flex-wrap: wrap;
@@ -119,12 +114,8 @@ body.hall-visual-demo #hv-summit {
 #hv-certificate-status:empty { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   .hv-name-caret { animation: hv-caret-blink 1s steps(1) infinite; }
-  #hv-enter-hall { animation: hv-enter-pulse 1.9s ease-in-out infinite; }
-  #hv-enter-hall:is(:hover, :focus-visible) { animation-play-state: paused; }
   @keyframes hv-caret-blink { 50% { opacity: 0; } }
-  @keyframes hv-enter-pulse {
-    50% { transform: translateY(-2px); box-shadow: 0 0 16px #9ae85780; }
-  }
+
 }
 body.hall-visual-demo #hv-ancient-courts {
   position: relative; z-index: 4;
@@ -144,9 +135,6 @@ body.hall-visual-demo #hv-entrance {
   font: 700 .9rem Georgia, serif; text-decoration: none;
 }
 .hv-related-games { padding-block: 16px 0; }
-.hv-certificate-actions { flex-wrap: nowrap; }
-.hv-certificate-actions > * { min-width: 0; }
-.hv-certificate-actions .hv-btn { max-width: 100%; white-space: normal; }
 body.hall-visual-demo #hv-entrance #hv-guide-launch {
   min-height: 42px !important;
   padding: 8px 13px !important;
@@ -154,4 +142,102 @@ body.hall-visual-demo #hv-entrance #hv-guide-launch {
   border-radius: 8px !important;
   background: #0e291b !important;
   text-decoration: none !important;
+}
+
+.hv-doorway {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 550px);
+  height: clamp(295px, 65vw, 580px);
+  box-sizing: border-box;
+  margin: 18px auto 2px;
+  overflow: hidden;
+  perspective: 960px;
+  border: clamp(9px, 2vw, 18px) solid #43392d;
+  border-radius: 44% 44% 4px 4px / 23% 23% 4px 4px;
+  background: #16110e;
+  box-shadow: inset 0 0 0 2px #9f855c, 0 9px 25px #000b;
+}
+.hv-door-passage {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 66%, #d9b470 0%, #705036 32%, #17120e 80%);
+}
+.hv-door-leaf {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 50%;
+  box-sizing: border-box;
+  border: 2px solid #21170f;
+  background:
+    repeating-linear-gradient(90deg, #2d1b13 0 2px, #4d2d1d 2px 12%, #60402c 13%, #4a2b1b 14%),
+    #4d2d1d;
+  box-shadow: inset 0 0 34px #180d09;
+  backface-visibility: hidden;
+}
+.hv-door-leaf::before {
+  position: absolute;
+  inset: 25% 9% 10%;
+  border: 4px double #a78257;
+  border-radius: 35% 35% 2px 2px / 12% 12% 2px 2px;
+  box-shadow: inset 0 0 13px #20130d;
+  content: "";
+}
+.hv-door-leaf--left { left: 0; transform-origin: left center; }
+.hv-door-leaf--right { right: 0; transform-origin: right center; }
+.hv-door-hardware {
+  position: absolute;
+  top: 59%;
+  width: 18px;
+  height: 18px;
+  border: 3px double #e4c087;
+  border-radius: 50%;
+  background: #654722;
+  box-shadow: 0 2px 3px #21150d;
+}
+.hv-door-hardware::before {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: 1px solid #e4c087;
+  transform: rotate(45deg);
+}
+.hv-door-leaf--left .hv-door-hardware { right: 9%; }
+.hv-door-leaf--right .hv-door-hardware { left: 9%; }
+#hv-doorway #hv-enter-hall {
+  position: absolute;
+  z-index: 2;
+  top: 47%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  min-height: 48px;
+  padding: 12px clamp(15px, 4vw, 34px);
+  border: 1px solid #e5c287;
+  background: #1b120e;
+  color: #ffebbd;
+  text-transform: uppercase;
+  font: 700 clamp(.92rem, 2.3vw, 1.28rem)/1.1 Georgia, serif;
+  letter-spacing: .08em;
+  white-space: nowrap;
+  box-shadow: 0 6px 20px #120b07c9;
+}
+#hv-doorway #hv-enter-hall:is(:hover, :focus-visible) { background: #382517; }
+@media (prefers-reduced-motion: no-preference) {
+  #hv-doorway:not(.is-opening) #hv-enter-hall { animation: hv-door-pulse 2.4s ease-in-out infinite; }
+  #hv-doorway.is-opening #hv-enter-hall { opacity: 0; pointer-events: none; transition: opacity .35s ease; }
+  .hv-doorway.is-opening .hv-door-leaf { animation: hv-door-open 3s cubic-bezier(.2,.68,.25,1) forwards; }
+  .hv-doorway.is-opening .hv-door-leaf--left { --hv-door-open-angle: -82deg; }
+  .hv-doorway.is-opening .hv-door-leaf--right { --hv-door-open-angle: 82deg; }
+  .hv-doorway.is-opening .hv-door-hardware { animation: hv-door-unlatch .48s ease-out both; }
+  @keyframes hv-door-pulse {
+    50% { box-shadow: 0 0 22px #e6b66e83, 0 6px 20px #120b07c9; }
+  }
+  @keyframes hv-door-open {
+    0%, 14% { transform: rotateY(0deg); }
+    100% { transform: rotateY(var(--hv-door-open-angle)); }
+  }
+  @keyframes hv-door-unlatch {
+    45% { transform: rotate(-32deg); }
+  }
 }

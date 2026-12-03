@@ -517,12 +517,34 @@ function enterAtAncientCourts(){
  section.scrollIntoView({behavior:reduceMotion()?"instant":"smooth",block:"end"});
  return true;
 }
-let entranceRequested=false;
+const doorway=$("hv-doorway"), doorSound=$("hv-door-sound");
+let openDoorPending=false;
+function enterThroughDoors(){
+ if(doorway.classList.contains("is-opening"))return;
+ if(!$("hv-ancient-courts")){
+  openDoorPending=true;
+  return;
+ }
+ if(reduceMotion()){
+  enterAtAncientCourts();
+  return;
+ }
+ doorway.classList.add("is-opening");
+ enterHall.setAttribute("aria-disabled","true");
+ doorSound.play().catch(()=>{});
+ setTimeout(()=>{
+  enterAtAncientCourts();
+  setTimeout(()=>{
+   doorway.classList.remove("is-opening");
+   enterHall.removeAttribute("aria-disabled");
+  },1200);
+ },3000);
+}
 enterHall.addEventListener("click",event=>{
  if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
  if(enterHall.hash==="#hv-journey")return;
- if(!enterAtAncientCourts())entranceRequested=true;
  event.preventDefault();
+ enterThroughDoors();
 });
 document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>{
  const mode=b.getAttribute("data-mode");document.body.classList.toggle("hv-mobile",mode==="mobile");
@@ -593,7 +615,7 @@ Promise.all([
  activateMarkerGlow();
  updateAllianceDisplays();
  document.dispatchEvent(new CustomEvent("etp-hall-ready"));
- if(entranceRequested)enterAtAncientCourts();
+ if(openDoorPending)enterThroughDoors();
 }).catch(e=>{
  container.replaceChildren(mk("div","hv-explainer","The Hall is temporarily unavailable. Please try reloading this page."));
  enterHall.href="#hv-journey";

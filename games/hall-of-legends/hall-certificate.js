@@ -147,7 +147,7 @@
         printArt = new Image();
         printArt.src = artwork.src;
       }
-      await Promise.all([printArt.decode(),document.fonts.load('31px Rye',name),document.fonts.load('41px Kalam Date',date.textContent)]);
+      await Promise.all([printArt.decode(),document.fonts.load('31px Rye',name),document.fonts.load('41px Rye',date.textContent)]);
       const width = canvas.width = printArt.naturalWidth;
       const height = canvas.height = printArt.naturalHeight;
       ctx.fillStyle='#fff';
@@ -158,7 +158,7 @@
       ctx.textBaseline='middle';
       ctx.font=width*.022+'px Rye, Georgia, serif';
       ctx.fillText(name,width*.5,height*.295,width*.53);
-      ctx.font=width*.025+'px Kalam Date, cursive';
+      ctx.font=width*.025+'px Rye, Georgia, serif';
       ctx.fillText(date.textContent,width*.392,height*.641,width*.155);
       const image = await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.98));
       if (!image) throw Error('Certificate could not be rendered');
