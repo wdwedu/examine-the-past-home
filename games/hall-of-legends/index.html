@@ -89,7 +89,7 @@ body.hall-visual-demo.etp-has-page-nav .etp-page-nav {
   top: var(--etp-header-height, 60px) !important;
   z-index: 2147482000 !important;
 }
-body.hall-visual-demo :is(#hv-summit, #hv-entrance, #hv-certificate-title, #hv-journey :focus) {
+body.hall-visual-demo :is(#hv-summit, #hv-entrance, #hv-journey :focus) {
   scroll-margin-top: var(--hv-scroll-offset);
 }
 body.hall-visual-demo #hv-scorebar {
@@ -229,7 +229,7 @@ body.hall-visual-demo #hv-scorebar .hv-score-jump:is(:hover, :focus-visible)::af
     flex-direction: column !important;
   }
 }
-</style><script defer src="../../app-assets/install.js?v=20261108-native-menu-v17"></script><link rel="stylesheet" href="./hall-certificate.css?v=3"><style id="hv-hall-paint">
+</style><script defer src="../../app-assets/install.js?v=20261108-native-menu-v17"></script><link rel="stylesheet" href="./hall-certificate.css?v=4"><style id="hv-hall-paint">
 /* Keep sticky chrome off the backdrop compositor on the long gallery page. */
 body.hall-visual-demo #etpSiteHeader,
 body.hall-visual-demo #hv-scorebar {
@@ -244,16 +244,42 @@ body.hall-visual-demo #hv-celebration:empty {
   display: none;
 }
 </style></head><body class="hall-visual-demo" data-site-root="../../" data-hall-data="./data/"><aside class="hv-scorebar" id="hv-scorebar" aria-label="Hall of Legends Legacy Ledger"><div class="hv-scorebar-inner"><div class="hv-ledger-values"><span class="hv-score-title">LEGACY LEDGER</span><span class="hv-score-item"><b>0<span>/141</span></b><small>Alliances</small><progress max="141" value="0" aria-hidden="true"></progress></span><span class="hv-score-item"><b>0<span>/100</span></b><small>Legacy Credits</small><progress max="100" value="0" aria-hidden="true"></progress></span><span class="hv-score-item"><b>0<span>/8</span></b><small>Era Seals</small><progress max="8" value="0" aria-hidden="true"></progress></span></div><div class="hv-score-jumps" role="group" aria-label="Hall quick navigation"><button type="button" id="hv-jump-top" class="hv-score-jump" aria-label="Jump to top of Hall" data-tooltip="Top of Hall">↑</button><button type="button" id="hv-jump-bottom" class="hv-score-jump" aria-label="Jump to bottom of Hall" data-tooltip="Bottom of Hall">↓</button></div></div></aside>
-<main class="hv-shell"><section class="hv-summit" id="hv-summit"><a class="hv-back hv-back--top" href="../../lessons/black-history/" data-etp-transition="page">← Black History</a><h1 class="hv-summit-title">Hall of Legends</h1><div class="hv-tag">The Summit · James Earl Jones (2024)</div><h2 id="hv-certificate-title" tabindex="-1">The Legacy Certificate</h2><form id="hv-certificate-form">
+<main class="hv-shell"><section class="hv-summit" id="hv-summit">
+  <h1 class="hv-summit-title">Hall of Legends</h1>
   <p id="hv-certificate-message">Complete all 141 Alliances, 100 Legacy Credits, and 8 Era Seals to unlock your certificate.</p>
-  <div class="hv-certificate-artwork">
+  <p id="hv-name-instructions"><label for="hv-certificate-name">Type your name under “Presented to” to preview your certificate.</label></p>
+  <form id="hv-certificate-form">
+    <div class="hv-certificate-artwork">
     <img id="hv-certificate-art" src="./certificate-of-historical-legacy.webp" width="1604" height="1241" alt="Certificate of Historical Legacy. Hall of Legends recognizes the recipient as a Black History and Diaspora Scholar.">
-    <input id="hv-certificate-name" aria-label="Recipient name" aria-describedby="hv-certificate-message" maxlength="90" autocomplete="off" disabled>
-    <time id="hv-certificate-date"></time>
-  </div>
-  <button class="hv-btn" id="hv-certificate-download" type="submit" disabled>Download your certificate</button>
-  <p id="hv-certificate-status" role="status"></p>
-</form>
-<a class="hv-back" href="#hv-entrance">Return to the Entrance ↓</a></section><div id="hv-journey" aria-label="Twelve historical museum galleries"><div class="hv-explainer">Opening the Hall of Legends…</div></div><section class="hv-entrance hv-entrance-compact" id="hv-entrance"><p class="hv-earn-directions"><strong>How to earn your certificate</strong><br>Start here and work your way up. Finish all 141 Bio Activities, 20 Legacy Credit challenges, and 8 Era Challenges before you can personalize your certificate. Your progress is saved in this browser when browser storage is available, so you can return and finish later.</p><details class="hv-research-details"><summary>Historical Sources &amp; Further Reading</summary><section class="hv-explainer" id="hv-references"><ul id="hv-references-list"></ul></section></details><a class="hv-back" href="../../lessons/black-history/" data-etp-transition="page">← Black History</a></section></main><div class="hv-demo-overlay" id="hv-demo-overlay" hidden><section class="hv-demo-dialog" role="dialog" aria-modal="true" aria-labelledby="hv-demo-name"><button class="hv-demo-close" id="hv-demo-close" type="button" aria-label="Close">×</button><div class="hv-tag">Historical Biography</div><img id="hv-demo-image" class="hv-demo-image" alt="" hidden><h2 id="hv-demo-name"></h2><p id="hv-demo-dates"></p><p id="hv-demo-desc"></p><div class="hv-demo-activity" id="hv-demo-activity" aria-live="polite"></div><button class="hv-btn" type="button" id="hv-demo-back">Return to Hall</button></section></div><script defer src="./hall-reward-questions.js"></script><script defer src="./hall-certificate.js?v=3"></script><script defer src="../../assets/hall-chronology.js?v=certificate-rewards-v1"></script><script defer src="../../assets/hall-onboarding.js?v=certificate-rewards-v1"></script><script defer src="../../assets/black-history-poster-popup.js?v=20261104-guide-delay-v3"></script><script src="../../assets/site-shell.js?v=20261115-names-1" data-etp-root="../../"></script>
+      <input id="hv-certificate-name" aria-label="Recipient name" aria-describedby="hv-name-instructions" maxlength="90" autocomplete="off" placeholder=" ">
+      <span class="hv-name-caret" aria-hidden="true"></span>
+      <time id="hv-certificate-date"></time>
+    </div>
+    <div class="hv-certificate-actions">
+      <a id="hv-enter-hall" class="hv-btn" href="#hv-entrance">Enter the Hall</a>
+      <span class="hv-download-slot">
+        <button class="hv-btn" id="hv-certificate-download" type="submit" aria-describedby="hv-certificate-message" disabled>
+          <span class="hv-certificate-lock" aria-hidden="true"></span>Download your certificate
+        </button>
+      </span>
+    </div>
+    <p id="hv-certificate-status" role="status"></p>
+  </form>
+</section>
+<div id="hv-journey" aria-label="Twelve historical museum galleries"><div class="hv-explainer">Opening the Hall of Legends…</div></div><section class="hv-entrance hv-entrance-compact" id="hv-entrance" aria-label="Hall entrance resources">
+  <button class="hv-btn hv-guide-launch" type="button" id="hv-guide-launch">Hall guide</button>
+  <details class="hv-research-details"><summary>Historical Sources &amp; Further Reading</summary>
+    <section class="hv-explainer" id="hv-references"><ul id="hv-references-list"></ul></section>
+  </details>
+</section>
+<nav class="hv-related-games" aria-label="Black History curriculum and games">
+  <a class="hv-btn" href="../../lessons/curriculum/black-history/">Black History Curriculum</a>
+  <a class="hv-btn" href="../black-history-bingo/">Heroes Bingo</a>
+  <a class="hv-btn" href="../black-history-challenge/">Challenge Board</a>
+  <a class="hv-btn" href="../black-history-who-am-i/">Who Am I?</a>
+  <a class="hv-btn" href="../black-history-timeline-shuffle/">Timeline Shuffle</a>
+  <a class="hv-btn" href="../black-history-connections/">Historical Connections</a>
+</nav>
+</main><div class="hv-demo-overlay" id="hv-demo-overlay" hidden><section class="hv-demo-dialog" role="dialog" aria-modal="true" aria-labelledby="hv-demo-name"><button class="hv-demo-close" id="hv-demo-close" type="button" aria-label="Close">×</button><div class="hv-tag">Historical Biography</div><img id="hv-demo-image" class="hv-demo-image" alt="" hidden><h2 id="hv-demo-name"></h2><p id="hv-demo-dates"></p><p id="hv-demo-desc"></p><div class="hv-demo-activity" id="hv-demo-activity" aria-live="polite"></div><button class="hv-btn" type="button" id="hv-demo-back">Return to Hall</button></section></div><script defer src="./hall-reward-questions.js"></script><script defer src="./hall-certificate.js?v=4"></script><script defer src="../../assets/hall-chronology.js?v=certificate-first-v1"></script><script defer src="../../assets/hall-onboarding.js?v=certificate-rewards-v1"></script><script defer src="../../assets/black-history-poster-popup.js?v=20261104-guide-delay-v3"></script><script src="../../assets/site-shell.js?v=20261115-names-1" data-etp-root="../../"></script>
 <div id="hv-celebration" aria-hidden="true"></div>
 </body></html>

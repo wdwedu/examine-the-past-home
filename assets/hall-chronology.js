@@ -481,10 +481,10 @@ function scene(sc,geo,activityMap){
  for(const [prop,val] of [["--h-sky",sc.palette.sky],["--h-wall",sc.palette.walls],["--h-ground",sc.palette.ground]])s.style.setProperty(prop,val);
  const light=mk("div","hv-vignette");light.setAttribute("aria-hidden","true");s.append(light);
  const head=mk("header","hv-head");
- if(sc.id===1){
-  head.append(mk("p","hv-earn-directions","Start here and work your way up. Finish every Hall activity to unlock your certificate. Your progress is saved in this browser when storage is available."));
-  const tour=mk("button","hv-guide-launch","How to Explore the Hall");tour.id="hv-guide-launch";tour.type="button";tour.setAttribute("aria-label","Show the Hall of Legends guided tour");head.append(tour);}
- const line=mk("div","hv-title-row");line.append(mk("h2","",sc.title));
+ const line=mk("div","hv-title-row");
+ const heading=mk("h2","",sc.title);
+ if(sc.id===1){head.id="hv-ancient-courts";heading.tabIndex=-1;}
+ line.append(heading);
  const direction=mk("span","hv-chapter-up","↑");direction.setAttribute("aria-hidden","true");line.append(direction);head.append(line);
  const stops=mk("div","hv-stops");stops.style.height=geo.scene_height_px+"px";
  const figures=new Map(sc.portraits.map(f=>[f.id,f]));
@@ -509,15 +509,21 @@ function activateMarkerGlow(){
  },{threshold:.3,rootMargin:"-10% 0px -10% 0px"});
  markers.forEach(m=>observer.observe(m));
 }
-function goToBeginning(smooth=false){
- const q=document.querySelector(".hv-scene[data-chapter=\"1\"] .hv-head")||$("hv-queen-start");
- if(q)q.scrollIntoView({behavior:smooth&&!reduceMotion()?"smooth":"instant",block:"end"});
+const enterHall=$("hv-enter-hall");
+function enterAtAncientCourts(){
+ const section=$("hv-ancient-courts");
+ if(!section)return false;
+ section.querySelector("h2").focus({preventScroll:true});
+ section.scrollIntoView({behavior:reduceMotion()?"instant":"smooth",block:"end"});
+ return true;
 }
-function goToEntrance(){
- const entrance=$("hv-entrance");
- if(entrance)entrance.scrollIntoView({behavior:"instant",block:"start"});
-}
-$("hv-begin")?.addEventListener("click",()=>goToBeginning(true));
+let entranceRequested=false;
+enterHall.addEventListener("click",event=>{
+ if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+ if(enterHall.hash==="#hv-journey")return;
+ if(!enterAtAncientCourts())entranceRequested=true;
+ event.preventDefault();
+});
 document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>{
  const mode=b.getAttribute("data-mode");document.body.classList.toggle("hv-mobile",mode==="mobile");
  document.querySelectorAll("[data-mode]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
@@ -587,19 +593,10 @@ Promise.all([
  activateMarkerGlow();
  updateAllianceDisplays();
  document.dispatchEvent(new CustomEvent("etp-hall-ready"));
- const nav=performance.getEntriesByType("navigation")[0];
- const initial=!location.hash&&(!nav||nav.type!=="back_forward");
- if(initial){
-  let interacted=false;
-  const stop=()=>{interacted=true};
-  window.addEventListener("wheel",stop,{once:true,passive:true});
-  window.addEventListener("touchstart",stop,{once:true,passive:true});
-  const start=()=>{if(!interacted)goToBeginning(false)};
-  requestAnimationFrame(()=>requestAnimationFrame(start));
-  if(document.readyState!=="complete")window.addEventListener("load",start,{once:true});
- }
+ if(entranceRequested)enterAtAncientCourts();
 }).catch(e=>{
  container.replaceChildren(mk("div","hv-explainer","The Hall is temporarily unavailable. Please try reloading this page."));
+ enterHall.href="#hv-journey";
  console.error(e);
 });
 })();

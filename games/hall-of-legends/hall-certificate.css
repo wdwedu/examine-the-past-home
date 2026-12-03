@@ -54,3 +54,104 @@ body.hall-visual-demo .hv-chronology .hv-head .hv-earn-directions {
 #hv-demo-activity .hv-alliance-choices > .hv-btn {
   display: block; width: 100%; margin: 0; text-align: left; white-space: normal;
 }
+
+@font-face {
+  font-family: Kalam Date;
+  src: url("./Kalam-Date.woff") format("woff");
+  font-display: swap;
+}
+body.hall-visual-demo #hv-summit {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0 0 24px;
+  margin: 0;
+}
+#hv-summit .hv-summit-title {
+  margin: 0 0 4px;
+  font-size: clamp(1.85rem, 4vw, 3rem);
+}
+#hv-summit #hv-certificate-message,
+#hv-summit #hv-name-instructions {
+  margin: 5px auto;
+  padding-inline: 4px;
+  color: #fff;
+  font: clamp(.9rem, 1.7vw, 1.06rem)/1.4 Georgia, serif;
+  max-width: 780px;
+}
+#hv-certificate-form { width: 100%; margin: 12px 0 0; }
+#hv-certificate-name { caret-color: #173925; }
+.hv-name-caret {
+  position: absolute;
+  left: 50%; top: 28%; height: 3%;
+  width: 2px; background: #173925; pointer-events: none;
+}
+#hv-certificate-name:not(:placeholder-shown) + .hv-name-caret,
+#hv-certificate-name:focus + .hv-name-caret { display: none; }
+#hv-certificate-date { font-family: Kalam Date, cursive; font-size: 2.5cqw; }
+.hv-certificate-actions, .hv-related-games {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 13px 2px 5px;
+}
+#hv-certificate-download, #hv-enter-hall, #hv-guide-launch, .hv-related-games .hv-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  min-height: 42px; box-sizing: border-box; margin: 0; padding: 8px 13px;
+  font-size: clamp(.84rem, 1.6vw, 1rem); line-height: 1.2; text-decoration: none;
+}
+#hv-enter-hall {
+  border-color: #baf776; background: #203b1b; color: #fcffdb;
+}
+#hv-certificate-download:disabled { opacity: .64; cursor: not-allowed; }
+.hv-download-slot:hover #hv-certificate-download:disabled { opacity: .86; }
+.hv-certificate-lock {
+  color: inherit; position: relative; top: 2px; display: inline-block;
+  width: 12px; height: 9px; border: 1.5px solid; border-radius: 2px; flex-shrink: 0;
+}
+.hv-certificate-lock::before {
+  content: ""; position: absolute; bottom: 100%; left: 1px; right: 1px; height: 6px;
+  border: 1.5px solid; border-bottom: 0; border-radius: 6px 6px 0 0;
+}
+.hv-certificate-earned .hv-certificate-lock,
+#hv-certificate-status:empty { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .hv-name-caret { animation: hv-caret-blink 1s steps(1) infinite; }
+  #hv-enter-hall { animation: hv-enter-pulse 1.9s ease-in-out infinite; }
+  #hv-enter-hall:is(:hover, :focus-visible) { animation-play-state: paused; }
+  @keyframes hv-caret-blink { 50% { opacity: 0; } }
+  @keyframes hv-enter-pulse {
+    50% { transform: translateY(-2px); box-shadow: 0 0 16px #9ae85780; }
+  }
+}
+body.hall-visual-demo #hv-ancient-courts {
+  position: relative; z-index: 4;
+  margin: -42px auto 0;
+  padding: 2px 10px 8px !important;
+  scroll-margin-bottom: 18px;
+}
+body.hall-visual-demo #hv-ancient-courts .hv-title-row { flex-wrap: nowrap; }
+body.hall-visual-demo #hv-ancient-courts h2 { font-size: clamp(1rem, 3vw, 1.75rem) !important; }
+body.hall-visual-demo #hv-entrance {
+  margin-top: 12px !important;
+  padding: 12px !important;
+  border: 1px solid #94ff5330 !important;
+}
+#hv-entrance #hv-guide-launch {
+  border: 1px solid #94ff53; border-radius: 8px; background: #0e291b;
+  font: 700 .9rem Georgia, serif; text-decoration: none;
+}
+.hv-related-games { padding-block: 16px 0; }
+.hv-certificate-actions { flex-wrap: nowrap; }
+.hv-certificate-actions > * { min-width: 0; }
+.hv-certificate-actions .hv-btn { max-width: 100%; white-space: normal; }
+body.hall-visual-demo #hv-entrance #hv-guide-launch {
+  min-height: 42px !important;
+  padding: 8px 13px !important;
+  border: 1px solid #94ff53 !important;
+  border-radius: 8px !important;
+  background: #0e291b !important;
+  text-decoration: none !important;
+}

@@ -18,6 +18,7 @@
   let exporting = false;
   let audio;
   try { celebrated = localStorage.getItem(celebrationKey) === '1'; } catch {}
+  try { input.value = localStorage.getItem(nameKey) || ""; } catch {}
   function refreshDate() {
     const now = new Date();
     const parts = [now.getMonth()+1, now.getDate(), now.getFullYear()%100];
@@ -44,13 +45,9 @@
     const earned = alliances === 141 && credits === 100 && seals === 8;
     if (earned === unlocked) return;
     unlocked = earned;
-    input.disabled = !earned;
-    input.placeholder = earned ? 'Type your name' : '';
-    message.textContent = earned ? 'Certificate unlocked. Enter your name to download it.' :
+    download.classList.toggle("hv-certificate-earned",earned);
+    message.textContent = earned ? 'Certificate unlocked. You can now download it with your name.' :
       'Complete all 141 Alliances, 100 Legacy Credits, and 8 Era Seals to unlock your certificate.';
-    if (earned) {
-      try { input.value = localStorage.getItem(nameKey) || ''; } catch {}
-    }
     sizeName();
     updateDownload();
     celebrateAtSummit();
@@ -145,7 +142,7 @@
     status.textContent = '';
     try {
       refreshDate();
-      await Promise.all([artwork.decode(),document.fonts.load('31px Rye',name)]);
+      await Promise.all([artwork.decode(),document.fonts.load('31px Rye',name),document.fonts.load('41px Kalam Date',date.textContent)]);
       const width = canvas.width = artwork.naturalWidth;
       const height = canvas.height = artwork.naturalHeight;
       ctx.fillStyle='#fff';
@@ -156,7 +153,7 @@
       ctx.textBaseline='middle';
       ctx.font=width*.022+'px Rye, Georgia, serif';
       ctx.fillText(name,width*.5,height*.295,width*.53);
-      ctx.font=width*.017+'px Georgia, serif';
+      ctx.font=width*.025+'px Kalam Date, cursive';
       ctx.fillText(date.textContent,width*.392,height*.641,width*.155);
       const image = await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.98));
       if (!image) throw Error('Certificate could not be rendered');
