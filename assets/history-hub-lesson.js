@@ -1,5 +1,9 @@
 (()=>{"use strict";const page=document.querySelector("[data-lesson-course]");if(!page)return;const current=page.dataset.lessonSlug,courseId=page.dataset.lessonCourse,root=page.dataset.root||"../../../../";
 /* The static HTML is a fallback, not a first frame of the interactive lesson. */
+/* Complete authored lessons are authoritative. Only catalog-preview placeholders
+   should be replaced by the catalog renderer. This also keeps the full lesson
+   visible if catalog loading fails or JavaScript is disabled. */
+if(courseId==="hispanic-american-history" && page.querySelector('[data-etp-complete-lesson]')) return;
 const loadingLabel=page.querySelector(".etp-preview-label");
 if(loadingLabel&&!page.hasAttribute("data-lesson-outline")){
  const rescue=()=>{const label=page.querySelector(".etp-preview-label");if(label&&!label.classList.contains("etp-load-error")){label.classList.add("etp-load-error");label.textContent="Interactive lesson could not finish loading. Refresh this page to retry.";}}
