@@ -22,12 +22,42 @@ function cue(type){
 function celebrate(target){if(reduced)return;const field=document.createElement("div");field.className="mk-confetti-field";field.setAttribute("aria-hidden","true");document.body.append(field);const r=target.getBoundingClientRect(),x=r.left+r.width/2,y=Math.min(innerHeight-40,Math.max(35,r.top+20));
  for(let i=0;i<33;i++){const b=document.createElement("i");b.className="mk-confetti-bit";b.style.background=["#fff200","#94ff53","#fff"][i%3];b.style.left=x+"px";b.style.top=y+"px";const a=i*Math.PI*2/33,d=70+Math.random()*165;b.style.setProperty("--dx",Math.cos(a)*d+"px");b.style.setProperty("--dy",Math.sin(a)*d+60+"px");b.style.setProperty("--rot",Math.random()*720+"deg");field.append(b)}
  setTimeout(()=>field.remove(),1200)}
+const heroSlug=location.pathname.match(/^\/lessons\/black-history-heroes\/([a-z0-9-]+)\/(?:index\.html)?$/)?.[1];
+const creditKey=heroSlug&&"etp.hall.hero-extra.v1."+heroSlug;
+const creditNote=document.createElement("p");
+if(creditKey){
+ creditNote.className="mk-hall-credit-note";
+ creditNote.setAttribute("role","status");
+ sections[0].before(creditNote);
+ refreshHallCredit();
+ addEventListener("storage",event=>{if(event.key===creditKey||event.key===null)refreshHallCredit();});
+}
+function refreshHallCredit(){
+ try{
+  creditNote.textContent=localStorage.getItem(creditKey)==="1"
+   ?"✓ Hall of Legends extra credit earned for this lesson."
+   :"Hall of Legends extra credit · Check one correct answer in this lesson to earn 1 extra credit.";
+ }catch{
+  creditNote.textContent="This browser is blocking storage for Hall of Legends extra credit.";
+ }
+}
+function awardHallCredit(){
+ if(!creditKey)return;
+ try{
+  if(localStorage.getItem(creditKey)!=="1")localStorage.setItem(creditKey,"1");
+ }catch{
+  creditNote.textContent="This browser could not save your Hall of Legends extra credit.";
+  return;
+ }
+ refreshHallCredit();
+}
 for(const q of document.querySelectorAll(".mk-question")){
  const b=q.querySelector(".mk-check"),f=q.querySelector(".mk-feedback");if(!b||!f)continue;let awarded=false;
  b.addEventListener("click",()=>queueMicrotask(()=>{
  const checked=q.querySelectorAll("input:checked").length;if(!checked){f.textContent="Choose an option before checking.";return}
  const ok=q.dataset.passed==="true";q.classList.toggle("mk-success",ok);q.classList.toggle("mk-incorrect",!ok);f.classList.toggle("mk-positive",ok);f.classList.toggle("mk-negative",!ok);
  const msg=q.dataset.explain||"Review the evidence and try again.";f.replaceChildren();const strong=document.createElement("strong");strong.textContent=ok?"✓ Correct. ":"Review the evidence and try again. ";if(ok)strong.className="mk-checkmark";f.append(strong,document.createTextNode(msg));
+ if(ok&&q.dataset.checked==="true")awardHallCredit();
  if(ok&&!awarded){cue("correct");celebrate(b);awarded=true}else if(!ok)cue("wrong");
  }));
  q.querySelectorAll("input").forEach(i=>i.addEventListener("change",()=>{q.classList.remove("mk-success","mk-incorrect");f.classList.remove("mk-positive","mk-negative");q.dataset.checked="false";q.dataset.passed="false";f.textContent="Answer changed. Check again to confirm your choice.";awarded=false}));

@@ -1,0 +1,25 @@
+.mk-wrap #sources .mk-hero-disclosure {
+  margin: 12px 0;
+  padding: 13px 16px;
+  background: #17180f;
+  border: 1px solid #9b782c;
+  border-radius: 10px;
+}
+.mk-wrap #sources .mk-hero-disclosure > summary {
+  color: #fff200;
+  font: 700 clamp(1.12rem, 2.1vw, 1.48rem)/1.25 Georgia, serif;
+  cursor: pointer;
+}
+.mk-wrap #sources .mk-design-notes > summary { color: #e5b63d; }
+.mk-wrap #sources .mk-hero-disclosure > summary:focus-visible {
+  outline: 2px solid #fff200;
+  outline-offset: 5px;
+}
+.mk-wrap .mk-hall-credit-note {
+  padding: 12px 14px;
+  margin: 14px 0;
+  color: #f9f9ed;
+  background: #1b2a1f;
+  border-left: 4px solid #c1ef8d;
+  line-height: 1.5;
+}
