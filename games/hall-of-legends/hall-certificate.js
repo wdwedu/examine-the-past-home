@@ -22,7 +22,7 @@
   function refreshDate() {
     const now = new Date();
     const parts = [now.getMonth()+1, now.getDate(), now.getFullYear()%100];
-    date.textContent = parts.map(value => String(value).padStart(2,'0')).join(' ');
+    date.textContent = parts.map(value => String(value).padStart(2,'0')).join(' · ');
     date.dateTime = now.getFullYear() + '-' + String(parts[0]).padStart(2,'0') + '-' + String(parts[1]).padStart(2,'0');
   }
   function sizeName() {
@@ -159,7 +159,7 @@
       ctx.font=width*.022+'px Rye, Georgia, serif';
       ctx.fillText(name,width*.5,height*.295,width*.53);
       ctx.font=width*.025+'px Rye, Georgia, serif';
-      ctx.fillText(date.textContent,width*.392,height*.641,width*.155);
+      ctx.fillText(date.textContent,width*.392,height*.633,width*.155);
       const image = await new Promise(resolve=>canvas.toBlob(resolve,'image/jpeg',.98));
       if (!image) throw Error('Certificate could not be rendered');
       const url = URL.createObjectURL(imagePdf(new Uint8Array(await image.arrayBuffer()),width,height));

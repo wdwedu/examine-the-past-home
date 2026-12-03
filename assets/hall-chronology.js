@@ -499,7 +499,13 @@ function scene(sc,geo,activityMap){
    stops.append(makeMarker(sc,slot,meta));
   }
  }
- s.append(stops,head);return s;
+ if(sc.id===1){
+  stops.append(head);
+  s.append(stops);
+ }else{
+  s.append(stops,head);
+ }
+ return s;
 }
 function activateMarkerGlow(){
  const markers=[...container.querySelectorAll(".hv-floor-marker")];
@@ -514,37 +520,34 @@ function enterAtAncientCourts(){
  const section=$("hv-ancient-courts");
  if(!section)return false;
  section.querySelector("h2").focus({preventScroll:true});
- section.scrollIntoView({behavior:reduceMotion()?"instant":"smooth",block:"end"});
+ section.scrollIntoView({behavior:"instant",block:"end"});
  return true;
 }
-const doorway=$("hv-doorway"), doorSound=$("hv-door-sound");
-let openDoorPending=false;
-function enterThroughDoors(){
- if(doorway.classList.contains("is-opening"))return;
+const spiral=$("hv-hall-spiral");
+let entranceRequested=false;
+function enterThroughSpiral(){
+ if(!spiral.hidden)return;
  if(!$("hv-ancient-courts")){
-  openDoorPending=true;
+  entranceRequested=true;
   return;
  }
  if(reduceMotion()){
   enterAtAncientCourts();
   return;
  }
- doorway.classList.add("is-opening");
+ spiral.hidden=false;
  enterHall.setAttribute("aria-disabled","true");
- doorSound.play().catch(()=>{});
+ setTimeout(enterAtAncientCourts,850);
  setTimeout(()=>{
-  enterAtAncientCourts();
-  setTimeout(()=>{
-   doorway.classList.remove("is-opening");
-   enterHall.removeAttribute("aria-disabled");
-  },1200);
- },3000);
+  spiral.hidden=true;
+  enterHall.removeAttribute("aria-disabled");
+ },1750);
 }
 enterHall.addEventListener("click",event=>{
  if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
  if(enterHall.hash==="#hv-journey")return;
  event.preventDefault();
- enterThroughDoors();
+ enterThroughSpiral();
 });
 document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>{
  const mode=b.getAttribute("data-mode");document.body.classList.toggle("hv-mobile",mode==="mobile");
@@ -615,7 +618,7 @@ Promise.all([
  activateMarkerGlow();
  updateAllianceDisplays();
  document.dispatchEvent(new CustomEvent("etp-hall-ready"));
- if(openDoorPending)enterThroughDoors();
+ if(entranceRequested)enterThroughSpiral();
 }).catch(e=>{
  container.replaceChildren(mk("div","hv-explainer","The Hall is temporarily unavailable. Please try reloading this page."));
  enterHall.href="#hv-journey";

@@ -22,7 +22,7 @@
 }
 .hv-certificate-artwork { container-type: inline-size; }
 #hv-certificate-date {
-  position: absolute; inset: 62.7% auto auto 31.45%; width: 15.5%; height: 2.8%;
+  position: absolute; inset: 61.9% auto auto 31.45%; width: 15.5%; height: 2.8%;
   display: grid; place-items: center; color: #173925;
   font: 400 1.7cqw/1 Georgia, serif; font-variant-numeric: tabular-nums;
   white-space: pre;
@@ -144,100 +144,151 @@ body.hall-visual-demo #hv-entrance #hv-guide-launch {
   text-decoration: none !important;
 }
 
-.hv-doorway {
-  position: relative;
-  isolation: isolate;
-  width: min(100%, 550px);
-  height: clamp(295px, 65vw, 580px);
+.hv-certificate-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(10px, 2vw, 22px);
+  width: min(920px, 100%);
   box-sizing: border-box;
-  margin: 18px auto 2px;
-  overflow: hidden;
-  perspective: 960px;
-  border: clamp(9px, 2vw, 18px) solid #43392d;
-  border-radius: 44% 44% 4px 4px / 23% 23% 4px 4px;
-  background: #16110e;
-  box-shadow: inset 0 0 0 2px #9f855c, 0 9px 25px #000b;
+  margin: 0 auto;
+  padding: clamp(24px, 4vw, 52px) 10px 14px;
 }
-.hv-door-passage {
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at 50% 66%, #d9b470 0%, #705036 32%, #17120e 80%);
+.hv-download-slot { display: flex; position: relative; }
+#hv-enter-hall, #hv-certificate-download {
+  width: 100%;
+  min-height: clamp(62px, 7vw, 92px);
+  padding: 12px 10px;
+  white-space: normal;
+  text-align: center;
+  font: 700 clamp(.95rem, 2.4vw, 1.55rem)/1.13 Georgia, serif;
+  border-radius: 12px;
+  box-shadow: 0 5px 16px #0009;
 }
-.hv-door-leaf {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  width: 50%;
-  box-sizing: border-box;
-  border: 2px solid #21170f;
-  background:
-    repeating-linear-gradient(90deg, #2d1b13 0 2px, #4d2d1d 2px 12%, #60402c 13%, #4a2b1b 14%),
-    #4d2d1d;
-  box-shadow: inset 0 0 34px #180d09;
-  backface-visibility: hidden;
+#hv-enter-hall {
+  border: 2px solid #cbfc6d;
+  color: #f7ffcd;
+  background: linear-gradient(142deg, #3f762a, #142e16 75%);
 }
-.hv-door-leaf::before {
-  position: absolute;
-  inset: 25% 9% 10%;
-  border: 4px double #a78257;
-  border-radius: 35% 35% 2px 2px / 12% 12% 2px 2px;
-  box-shadow: inset 0 0 13px #20130d;
-  content: "";
+#hv-certificate-download, #hv-certificate-download:disabled {
+  opacity: 1;
+  color: #251903;
+  border: 2px solid #ffe99b;
+  background: linear-gradient(150deg, #fff7b5, #f3cf60 58%, #d39b28);
 }
-.hv-door-leaf--left { left: 0; transform-origin: left center; }
-.hv-door-leaf--right { right: 0; transform-origin: right center; }
-.hv-door-hardware {
-  position: absolute;
-  top: 59%;
-  width: 18px;
-  height: 18px;
-  border: 3px double #e4c087;
-  border-radius: 50%;
-  background: #654722;
-  box-shadow: 0 2px 3px #21150d;
+#hv-certificate-download:not(:disabled):hover,
+.hv-download-slot:hover #hv-certificate-download:disabled {
+  opacity: 1;
+  filter: brightness(1.12);
 }
-.hv-door-hardware::before {
-  content: "";
+.hv-locked-tip {
+  visibility: hidden;
   position: absolute;
-  inset: 3px;
-  border: 1px solid #e4c087;
-  transform: rotate(45deg);
-}
-.hv-door-leaf--left .hv-door-hardware { right: 9%; }
-.hv-door-leaf--right .hv-door-hardware { left: 9%; }
-#hv-doorway #hv-enter-hall {
-  position: absolute;
-  z-index: 2;
-  top: 47%;
+  bottom: calc(100% + 6px);
   left: 50%;
-  transform: translate(-50%, -50%);
-  min-height: 48px;
-  padding: 12px clamp(15px, 4vw, 34px);
-  border: 1px solid #e5c287;
-  background: #1b120e;
-  color: #ffebbd;
-  text-transform: uppercase;
-  font: 700 clamp(.92rem, 2.3vw, 1.28rem)/1.1 Georgia, serif;
-  letter-spacing: .08em;
-  white-space: nowrap;
-  box-shadow: 0 6px 20px #120b07c9;
+  transform: translateX(-50%);
+  z-index: 5;
+  border: 1px solid #ffd36b;
+  border-radius: 6px;
+  padding: 5px 10px;
+  background: #241d11;
+  color: #fff4be;
+  pointer-events: none;
+  font: 700 .8rem/1 Georgia, serif;
 }
-#hv-doorway #hv-enter-hall:is(:hover, :focus-visible) { background: #382517; }
+.hv-download-slot:is(:hover, :focus-within) button:disabled:not(.hv-certificate-earned) + .hv-locked-tip { visibility: visible; }
+
+body.hall-visual-demo #hv-ancient-courts {
+  position: absolute;
+  inset: auto 0 54px;
+  margin: 0 auto;
+  width: min(82%, 840px);
+  padding: 4px 6px !important;
+  color: #fff200;
+  text-shadow: 0 2px 8px #000, 0 1px 15px #000;
+}
+body.hall-visual-demo #hv-entrance {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 10px;
+}
+body.hall-visual-demo #hv-entrance .hv-research-details {
+  justify-self: start;
+  margin: 0 !important;
+  text-align: left;
+  max-width: 100%;
+}
+body.hall-visual-demo #hv-entrance .hv-research-details summary,
+body.hall-visual-demo #hv-entrance #hv-guide-launch {
+  width: fit-content;
+  min-height: 44px !important;
+  box-sizing: border-box;
+  margin: 0 !important;
+  padding: 10px clamp(7px, 2vw, 16px) !important;
+  border: 1px solid #ffe483 !important;
+  border-radius: 8px !important;
+  background: #f4d365 !important;
+  color: #241b09 !important;
+  font: 700 clamp(.75rem, 1.7vw, .96rem)/1.2 Georgia, serif !important;
+  text-decoration: none !important;
+  transition: transform .2s ease, background .2s ease;
+}
+body.hall-visual-demo #hv-entrance .hv-research-details summary { align-content: center; cursor: pointer; }
+body.hall-visual-demo #hv-entrance :is(.hv-research-details summary, #hv-guide-launch):is(:hover, :focus-visible) {
+  background: #9ee658 !important;
+  transform: translateY(-2px);
+}
+.hv-related-games { padding-block: 12px 16px; }
+@media (max-width: 680px) {
+  body.hall-visual-demo #hv-ancient-courts { bottom: 5px; }
+}
+#hv-hall-spiral[hidden] { display: none; }
+#hv-hall-spiral {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483400;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  pointer-events: none;
+  isolation: isolate;
+  background: radial-gradient(circle, #201308 0%, #101b11 38%, #030502 75%);
+}
+#hv-hall-spiral span {
+  position: absolute;
+  width: 160vmax;
+  aspect-ratio: 1;
+  background:
+    radial-gradient(circle, #fffddd 0%, #ffc758 2%, transparent 10%),
+    repeating-conic-gradient(from 20deg, #101e12 0deg, #689037 26deg, #321c11 42deg, #fff078 58deg, #bb6e25 68deg, #101e12 90deg);
+  -webkit-mask-image: radial-gradient(circle, #000 5%, #000a 28%, #0000 61%);
+  mask-image: radial-gradient(circle, #000 5%, #000a 28%, #0000 61%);
+}
 @media (prefers-reduced-motion: no-preference) {
-  #hv-doorway:not(.is-opening) #hv-enter-hall { animation: hv-door-pulse 2.4s ease-in-out infinite; }
-  #hv-doorway.is-opening #hv-enter-hall { opacity: 0; pointer-events: none; transition: opacity .35s ease; }
-  .hv-doorway.is-opening .hv-door-leaf { animation: hv-door-open 3s cubic-bezier(.2,.68,.25,1) forwards; }
-  .hv-doorway.is-opening .hv-door-leaf--left { --hv-door-open-angle: -82deg; }
-  .hv-doorway.is-opening .hv-door-leaf--right { --hv-door-open-angle: 82deg; }
-  .hv-doorway.is-opening .hv-door-hardware { animation: hv-door-unlatch .48s ease-out both; }
-  @keyframes hv-door-pulse {
-    50% { box-shadow: 0 0 22px #e6b66e83, 0 6px 20px #120b07c9; }
+  #hv-enter-hall:not([aria-disabled="true"]) { animation: hv-entrance-dance 2.2s ease-in-out infinite; }
+  #hv-enter-hall:is(:hover, :focus-visible):not([aria-disabled="true"]) {
+    transform: translateY(-4px) scale(1.025);
+    animation: hv-entrance-glow 1s ease-in-out infinite alternate;
   }
-  @keyframes hv-door-open {
-    0%, 14% { transform: rotateY(0deg); }
-    100% { transform: rotateY(var(--hv-door-open-angle)); }
+  #hv-hall-spiral:not([hidden]) { animation: hv-spiral-cover 1750ms ease-in-out both; }
+  #hv-hall-spiral:not([hidden]) span { animation: hv-spiral-spin 1750ms ease-in-out both; }
+  @keyframes hv-entrance-dance {
+    0%, 100% { transform: translate(0,0) rotate(0); }
+    22% { transform: translate(-3px,-5px) rotate(-1.1deg); }
+    48% { transform: translate(3px,0) rotate(1.15deg); }
+    70% { transform: translate(0,-5px) rotate(-.6deg); }
   }
-  @keyframes hv-door-unlatch {
-    45% { transform: rotate(-32deg); }
+  @keyframes hv-entrance-glow {
+    from { box-shadow: 0 0 9px #9fe95263; }
+    to { box-shadow: 0 0 24px #d2ff77bc; }
+  }
+  @keyframes hv-spiral-cover {
+    0%, 100% { opacity: 0; }
+    33%, 65% { opacity: 1; }
+  }
+  @keyframes hv-spiral-spin {
+    from { transform: rotate(-65deg) scale(.14); }
+    to { transform: rotate(360deg) scale(1.35); }
   }
 }
