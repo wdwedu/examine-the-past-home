@@ -312,3 +312,82 @@ body.hall-visual-demo .hv-complete-hero-lesson:focus-visible{
  border-color:#fff200!important;box-shadow:0 0 16px #e6517d77!important;
  outline:2px solid #94ff53!important;outline-offset:2px!important;
 }
+
+#hv-demo-overlay #hv-demo-activity .hv-alliance-activity {
+  background: #101820;
+  border: 1px solid #84969d;
+  padding: clamp(14px, 3vw, 24px);
+  color: #f6f7f8;
+}
+#hv-demo-overlay .hv-branching-activity .hv-branch-stage {
+  background: #192531;
+  border: 1px solid #697c8b;
+  padding: clamp(12px, 2vw, 19px);
+}
+#hv-demo-overlay .hv-alliance-activity :is(h3, h4, .hv-branch-question, .hv-alliance-feedback strong) {
+  color: #fff200 !important;
+}
+#hv-demo-overlay .hv-alliance-activity :is(.hv-alliance-instructions, .hv-branch-context, .hv-branch-excerpt, .hv-branch-insight, .hv-alliance-feedback p) {
+  color: #f5f7fa !important;
+  font-size: clamp(.92rem, 1.55vw, 1.03rem) !important;
+  line-height: 1.57 !important;
+}
+#hv-demo-overlay .hv-alliance-activity .hv-branch-progress {
+  display: block;
+  color: #fff !important;
+  background: #324557;
+  border: 1px solid #8198ab;
+  border-radius: 7px;
+  padding: 9px 12px;
+  margin: 12px 0 14px;
+  font: 700 .9rem/1.35 Georgia, serif;
+}
+#hv-demo-overlay .hv-alliance-activity :is(.hv-alliance-options, .hv-alliance-choices) {
+  display: grid;
+  gap: 10px;
+}
+#hv-demo-overlay .hv-alliance-activity .hv-alliance-choice {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 14px;
+  white-space: normal;
+  color: #fff !important;
+  font: 400 clamp(.92rem, 1.55vw, 1.03rem)/1.52 Georgia, serif !important;
+}
+#hv-demo-overlay .hv-alliance-activity .hv-alliance-choice.hv-alliance-wrong {
+  border: 2px solid #ff8f88 !important;
+  background: #50292a !important;
+}
+#hv-demo-overlay .hv-alliance-activity .hv-alliance-choice.hv-alliance-right {
+  border: 2px solid #b9f18b !important;
+  background: #294331 !important;
+}
+#hv-demo-overlay .hv-alliance-activity .hv-alliance-feedback button { margin-top: 10px; }
+#hv-demo-overlay .hv-reward-confirmation { font-weight: 700; margin-top: 7px !important; }
+#hv-demo-overlay :is(.hv-activity-save-note,#hv-optional-lesson p) {
+  color: #f1f4f1;
+  line-height: 1.5;
+}
+#hv-optional-lesson {
+  margin: 16px auto 0;
+  padding: 12px 4px 0;
+  text-align: center;
+  border-top: 1px solid #778b7a;
+}
+#hv-optional-lesson p { margin: 0 auto 5px; }
+#hv-demo-overlay .hv-bio-source { text-decoration: none !important; }
+.hv-answer-burst {
+  position: fixed;
+  z-index: 2147483550;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+.hv-answer-burst i {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 7px;
+  height: 10px;
+  border-radius: 1px;
+}

@@ -6,7 +6,7 @@ const siteRoot=document.body.dataset.siteRoot||"../../../",hallData=document.bod
 const reduceMotion=()=>window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 function jumpTo(id){const el=$(id);if(el)el.scrollIntoView({behavior:reduceMotion()?"instant":"smooth",block:id==="hv-summit"?"start":"end"});}
 for(const [button,target] of [["hv-jump-top","hv-summit"],["hv-jump-bottom","hv-entrance-destination"]]){const b=$(button);if(b)b.addEventListener("click",()=>jumpTo(target));}
-let lastFocus=null,closeTimer=null,profileMap=new Map(),sourceMap=new Map();
+let lastFocus=null,lastHallScroll=0,closeTimer=null,profileMap=new Map(),sourceMap=new Map();
 let allianceMap=new Map(), earnedAlliances=new Set(), allianceStorageAvailable=true;
 let completedChallenges = new Set(), challengeCatalog = new Map();
 const CHALLENGE_STORE = "etp.hall.challenges.v1";
@@ -66,13 +66,74 @@ function awardChallenge(item){
  updateRewards();
  return true;
 }
+let answerAudio;
+function answerCue(correct, button){
+ const AudioContext = window.AudioContext || window.webkitAudioContext;
+ if(AudioContext){
+  try{
+   answerAudio ??= new AudioContext();
+   answerAudio.resume().then(()=>{
+    const frequencies=correct?[523.25,659.25,783.99]:[252,196];
+    frequencies.forEach((frequency,i)=>{
+     const tone=answerAudio.createOscillator(),gain=answerAudio.createGain();
+     const time=answerAudio.currentTime+i*.08;
+     tone.type="triangle";
+     tone.frequency.value=frequency;
+     gain.gain.setValueAtTime(.045,time);
+     gain.gain.exponentialRampToValueAtTime(.0001,time+.18);
+     tone.connect(gain).connect(answerAudio.destination);
+     tone.start(time);tone.stop(time+.19);
+    });
+   }).catch(()=>{});
+  }catch{}
+ }
+ if(!correct||reduceMotion())return;
+ const rect=button.getBoundingClientRect();
+ const burst=mk("div","hv-answer-burst");
+ burst.setAttribute("aria-hidden","true");
+ burst.style.left=(rect.left+rect.width/2)+"px";
+ burst.style.top=(rect.top+rect.height/2)+"px";
+ document.body.append(burst);
+ const colors=["#fff200","#c2f09a","#fffaf0","#e1a64e"];
+ for(let i=0;i<19;i++){
+  const piece=mk("i","");
+  piece.style.background=colors[i%colors.length];
+  burst.append(piece);
+  const angle=i*2*Math.PI/19, distance=32+Math.random()*90;
+  const x=Math.cos(angle)*distance,y=Math.sin(angle)*distance;
+  piece.animate([
+   {transform:"translate(0,0)",opacity:1},
+   {transform:"translate("+x+"px,"+y+"px) rotate(150deg)",opacity:1,offset:.6},
+   {transform:"translate("+(x*1.1)+"px,"+(y+52)+"px) rotate(330deg)",opacity:0}
+  ],{duration:650,easing:"cubic-bezier(.18,.64,.52,1)"});
+ }
+ setTimeout(()=>burst.remove(),700);
+}
+function focusActivity(title){
+ title.tabIndex=-1;
+ title.focus({preventScroll:true});
+ const dialog=overlay.querySelector(".hv-demo-dialog");
+ dialog.scrollTop+=title.getBoundingClientRect().top-dialog.getBoundingClientRect().top-16;
+}
+function revealFeedback(feedback){
+ const dialog=overlay.querySelector(".hv-demo-dialog");
+ const bottom=feedback.getBoundingClientRect().bottom;
+ const boundary=dialog.getBoundingClientRect().bottom-16;
+ if(bottom>boundary)dialog.scrollTop+=bottom-boundary;
+}
+function markAnswer(buttons,button,correct){
+ for(const choice of buttons)choice.classList.remove("hv-alliance-wrong");
+ button.classList.add(correct?"hv-alliance-right":"hv-alliance-wrong");
+ answerCue(correct,button);
+}
 function renderChallenge(target, activity, questions){
- const wrap=mk("section","hv-alliance-activity");
+ const wrap=mk("section","hv-alliance-activity hv-scored-challenge");
  target.append(wrap);
+ const earnedLabel=activity.type==="era"?"1 Era Seal":"5 Legacy Credits";
  let index=0;
  function show(){
   const q=questions[index];
-  const progress=mk("p","",questions.length===1?"Evidence and reasoning":"Question "+(index+1)+" of "+questions.length);
+  const progress=mk("p","hv-branch-progress","Question "+(index+1)+" of "+questions.length+" · "+earnedLabel);
   const prompt=mk("h3","",q.prompt);
   prompt.tabIndex=-1;
   const choices=mk("div","hv-alliance-choices");
@@ -80,32 +141,44 @@ function renderChallenge(target, activity, questions){
   feedback.setAttribute("role","status");
   wrap.replaceChildren(progress,prompt,choices,feedback);
   q.options.forEach((option,i)=>{
-   const button=mk("button","hv-btn",option);
+   const button=mk("button","hv-alliance-choice",option);
    button.type="button";
    button.addEventListener("click",()=>{
-    if(i!==q.correct){
-     feedback.textContent="Try again. Consider what the evidence supports.";
+    const correct=i===q.correct;
+    const buttons=choices.querySelectorAll("button");
+    markAnswer(buttons,button,correct);
+    feedback.className="hv-alliance-feedback "+(correct?"hv-alliance-success":"hv-alliance-try");
+    if(!correct){
+     feedback.replaceChildren(mk("strong","","Not quite. Try again."),mk("p","","Look for the answer the evidence best supports."));
+     revealFeedback(feedback);
      return;
     }
-    choices.querySelectorAll("button").forEach(choice=>{choice.disabled=true;});
-    feedback.textContent=q.explanation;
+    buttons.forEach(choice=>{choice.disabled=true;});
+    feedback.replaceChildren(mk("strong","","Correct!"),mk("p","",q.explanation));
     if(index+1===questions.length){
      const fresh=awardChallenge(activity);
-     feedback.append(mk("strong","",fresh?(activity.type==="era"?" Era Seal earned.":" 5 Legacy Credits earned."):" You already earned this reward."));
-     $("hv-demo-back").focus();
+     feedback.append(mk("p","hv-reward-confirmation",fresh?earnedLabel+" earned and added to your Ledger.":"Already counted in your Ledger."));
+     feedback.tabIndex=-1;
+     feedback.focus({preventScroll:true});
+     revealFeedback(feedback);
      return;
     }
     const next=mk("button","hv-btn","Next question");
     next.type="button";
-    next.addEventListener("click",()=>{index++;show().focus();});
+    next.addEventListener("click",()=>{index++;focusActivity(show());});
     wrap.append(next);
-    next.focus();
+    next.focus({preventScroll:true});
+    revealFeedback(feedback);
    });
    choices.append(button);
   });
   return prompt;
  }
- show();
+ if(completedChallenges.has(activity.id)){
+  const replay=mk("button","hv-btn","Review challenge");
+  replay.type="button";replay.addEventListener("click",()=>focusActivity(show()));
+  wrap.append(mk("p","hv-alliance-feedback hv-alliance-success",earnedLabel+" already earned and counted in your Ledger."),replay);
+ }else{show();}
 }
 let featuredProfiles=new Map();
 function phaseVisual(target,phase,tone){
@@ -122,7 +195,7 @@ function renderTubmanActivity(target,profile,feature){
  const wrap=mk("section","hv-alliance-activity hv-branching-activity hv-tubman-activity");
  wrap.setAttribute("aria-label","Harriet Tubman historical decision investigation");
  const heading=mk("h3","hv-alliance-heading",feature.title);
- const intro=mk("p","hv-alliance-instructions","Three different historical investigations. Your choices change the evidence you uncover. Revisit your decisions before the final challenge.");
+ const intro=mk("p","hv-alliance-instructions","Explore any of the three investigations, then answer the final question correctly to earn 1 Alliance.");
  const progress=mk("p","hv-branch-progress","");
  const stage=mk("div","hv-branch-stage");
  const feedback=mk("div","hv-alliance-feedback");feedback.setAttribute("role","status");feedback.setAttribute("aria-live","polite");
@@ -144,7 +217,7 @@ function renderTubmanActivity(target,profile,feature){
    el.classList.add("hv-choice-selected");
    el.setAttribute("aria-pressed","true");
    stage.querySelectorAll("button").forEach(x=>x.disabled=true);
-   setTimeout(action,reduceMotion()?0:190);
+   setTimeout(()=>{if(stage.isConnected&&!overlay.hidden){action();focusActivity(stage.querySelector("h4"));}},reduceMotion()?0:190);
   });
   return el;
  };
@@ -185,10 +258,10 @@ function renderTubmanActivity(target,profile,feature){
   setStage("reward","gold","Prove what you discovered",feature.final.prompt);
   const options=mk("div","hv-alliance-options");stage.append(options);
   const choices=[];
-  const result=()=>{
+  const result=fresh=>{
    choices.forEach((b,i)=>{b.disabled=true;b.classList.toggle("hv-alliance-right",i===feature.final.correct)});
    feedback.className="hv-alliance-feedback hv-alliance-success";
-   feedback.replaceChildren(mk("strong","","Alliance earned for Harriet Tubman ✓"),mk("p","",feature.final.explanation));
+   feedback.replaceChildren(mk("strong","",fresh?"Correct! +1 Alliance added to your Ledger.":"Alliance already earned and counted in your Ledger."),mk("p","",feature.final.explanation));
   };
   feature.final.options.forEach((option,i)=>{
    const btn=mk("button","hv-alliance-choice",String.fromCharCode(65+i)+". "+option);btn.type="button";
@@ -196,13 +269,14 @@ function renderTubmanActivity(target,profile,feature){
     if(earnedAlliances.has(profile.id)){result();return;}
     if(i===feature.final.correct){
      const fresh=awardAlliance(profile.id);
-     result();
-     if(fresh)window.ETPTransitions?.clickSound?.("gold");
+     markAnswer(choices,btn,true);
+     result(fresh);
+     revealFeedback(feedback);
     }else{
-     choices.forEach(x=>x.classList.remove("hv-alliance-wrong"));
-     btn.classList.add("hv-alliance-wrong");
+     markAnswer(choices,btn,false);
      feedback.className="hv-alliance-feedback hv-alliance-try";
      feedback.replaceChildren(mk("strong","","Not quite. Revisit the evidence."),mk("p","","Tubman's work included rescue journeys, collective support networks, and Civil War service. Try again."));
+     revealFeedback(feedback);
     }
    });choices.push(btn);options.append(btn);
   });
@@ -221,7 +295,7 @@ function renderAllianceActivity(target,profile){
  const wrap=mk("section","hv-alliance-activity hv-branching-activity");
  wrap.setAttribute("aria-label","Branching Alliance Activity for this historical figure");
  const heading=mk("h3","hv-alliance-heading","Bio Activity · Historical Investigation");
- const intro=mk("p","hv-alliance-instructions","You are a historical researcher preparing a new exhibit. Your decisions change what you investigate next. Follow the evidence to complete the Alliance challenge.");
+ const intro=mk("p","hv-alliance-instructions","Choose a research path, practice evaluating evidence, then answer the final question correctly to earn 1 Alliance.");
  const progress=mk("p","hv-branch-progress","Step 1 of 3 · Choose your investigation");
  const stage=mk("div","hv-branch-stage");
  const feedback=mk("div","hv-alliance-feedback");feedback.setAttribute("role","status");feedback.setAttribute("aria-live","polite");
@@ -243,8 +317,8 @@ function renderAllianceActivity(target,profile){
  function stageOne(){
   wrap.dataset.phase="explore";wrap.dataset.tone="blue";
   progress.textContent="Step 1 of 3 · Choose your investigation";
-  setStage("The exhibit needs a historical focus","You have space for one opening panel. What should visitors investigate first?");
-  for(const path of paths)stage.append(makeChoice(path.button,()=>stageTwo(path)));
+  setStage("The exhibit needs a historical focus","Choose any opening question for your exhibit. Each option is a valid research path, and this step is unscored.");
+  for(const path of paths)stage.append(makeChoice(path.button,()=>{stageTwo(path);focusActivity(stage.querySelector("h4"));}));
  }
  function stageTwo(path){
   wrap.dataset.phase="decision";wrap.dataset.tone="green";
@@ -252,19 +326,25 @@ function renderAllianceActivity(target,profile){
   setStage(path.title,path.next);
   const evidence=mk("blockquote","hv-branch-excerpt",path.result);stage.append(evidence);
   stage.append(mk("p","hv-branch-context","What is the most responsible next step before making a claim about this history?"));
-  stage.append(makeChoice("Compare evidence and acknowledge its limits",()=>stageConsequence(path,true)));
-  stage.append(makeChoice("Use this one account as the complete explanation",()=>stageConsequence(path,false)));
-  stage.append(makeChoice("← Choose a different investigation",stageOne));
+  const right=makeChoice("Compare evidence and acknowledge its limits",()=>{
+   markAnswer([right,wrong],right,true);
+   right.disabled=true;wrong.disabled=true;
+   feedback.className="hv-alliance-feedback hv-alliance-success";
+   feedback.replaceChildren(mk("strong","","Correct!"),mk("p","","Compare sources and name what remains uncertain. The next step is the one that earns the Alliance."));
+   const next=makeChoice("Continue to the final question",()=>{stageThree();focusActivity(stage.querySelector("h4"));});
+   feedback.append(next);
+   next.focus({preventScroll:true});
+    revealFeedback(feedback);
+  });
+  const wrong=makeChoice("Use this one account as the complete explanation",()=>{
+   markAnswer([right,wrong],wrong,false);
+   feedback.className="hv-alliance-feedback hv-alliance-try";
+   feedback.replaceChildren(mk("strong","","Not quite. Try again."),mk("p","","A single account can leave out other perspectives."));
+   revealFeedback(feedback);
+  });
+  stage.append(right,wrong,makeChoice("Choose a different investigation",()=>{stageOne();focusActivity(stage.querySelector("h4"));}));
  }
- function stageConsequence(path,responsible){
-  wrap.dataset.phase="consequence";wrap.dataset.tone=responsible?"green":"red";
-  progress.textContent="Step 2 of 3 · Your decision's consequence";
-  setStage(responsible?"A stronger historical interpretation":"An incomplete historical interpretation",
-   responsible?"Comparing sources and identifying uncertainties builds a defensible interpretation. You can now test your understanding.":"A single account can omit important context or reflect a particular perspective. Revise your approach by checking evidence before drawing a conclusion.");
-  stage.append(mk("p","hv-branch-context","Revisit the historical question: "+profile.question));
-  stage.append(makeChoice("Continue to the evidence challenge →",stageThree));
-  stage.append(makeChoice("← Reconsider the evidence",()=>stageTwo(path)));
- }
+
  function stageThree(){
   wrap.dataset.phase="reward";wrap.dataset.tone="gold";
   progress.textContent="Step 3 of 3 · Earn your Alliance";
@@ -275,7 +355,7 @@ function renderAllianceActivity(target,profile){
   function showComplete(newAward){
    choiceButtons.forEach((b,i)=>{b.disabled=true;b.classList.toggle("hv-alliance-right",i===challenge.correct);b.classList.remove("hv-alliance-wrong")});
    feedback.className="hv-alliance-feedback hv-alliance-success";
-   feedback.replaceChildren(mk("strong","",newAward?"Alliance earned! +1":"Alliance already earned · review completed"),mk("p","",challenge.explanation));
+   feedback.replaceChildren(mk("strong","",newAward?"Correct! +1 Alliance added to your Ledger.":"Alliance already earned and counted in your Ledger."),mk("p","",challenge.explanation));
    stage.append(makeChoice("Review another research path",stageOne));
   }
   challenge.options.forEach((option,i)=>{
@@ -283,13 +363,15 @@ function renderAllianceActivity(target,profile){
     if(earnedAlliances.has(profile.id)){showComplete(false);return;}
     if(i===challenge.correct){
      const fresh=awardAlliance(profile.id);
+     markAnswer(choiceButtons,button,true);
      showComplete(fresh);
-     if(fresh)window.ETPTransitions?.clickSound?.("gold");
+     feedback.tabIndex=-1;feedback.focus({preventScroll:true});
+     revealFeedback(feedback);
     }else{
-     choiceButtons.forEach(b=>b.classList.remove("hv-alliance-wrong"));
-     button.classList.add("hv-alliance-wrong");
+     markAnswer(choiceButtons,button,false);
      feedback.className="hv-alliance-feedback hv-alliance-try";
      feedback.replaceChildren(mk("strong","","Not yet — review the biography and try again."),mk("p","","Compare the claims against the life, setting, and contributions described above. Incorrect responses do not reduce your score."));
+     revealFeedback(feedback);
     }
    });
    choiceButtons.push(button);answers.append(button);
@@ -308,29 +390,26 @@ function appendBioSection(target,heading,paragraph){
  section.append(mk("h3","",heading),mk("p","",paragraph));
  target.append(section);
 }
-function addResearchLink(target,label,url,featured=false){
+function addResearchLink(target,label,url){
  if(!/^https:\/\//.test(url)&&!/^\.\.?\//.test(url))return;
- const link=mk("a",featured?"hv-bio-source hv-bio-source-primary":"hv-bio-source",label);
+ const link=mk("a","hv-bio-source",label);
  link.href=url;
- if(/^https:\/\//.test(url)){link.target="_blank";link.rel="noopener noreferrer";}
+ link.target="_blank";link.rel="noopener noreferrer";
  target.append(link);
 }
 /* One canonical Hall → Hero Lesson route per historical figure. */
 const HERO_LESSON_ROUTES={"bh-121":"queen-makeda","bh-122":"piye","bh-123":"shabaka","bh-124":"taharqa","bh-126":"nastasen","bh-127":"amanirenas","bh-128":"amanitore","bh-129":"zoskales","bh-130":"ezana-of-aksum","bh-131":"kaleb-of-aksum","bh-125":"tenkamenin","bh-132":"moremi-ajasoro","bh-001":"sundiata","bh-002":"mansa-musa","bh-133":"oba-ewuare","bh-134":"sunni-ali-ber","bh-135":"askia-muhammad-i","bh-003":"afonso-i-of-kongo","bh-004":"queen-amina-of-zazzau","bh-005":"queen-nzinga","bh-006":"crispus-attucks","bh-007":"ayuba-suleiman-diallo","bh-008":"phillis-wheatley","bh-009":"olaudah-equiano","bh-010":"toussaint-louverture","bh-011":"benjamin-banneker","bh-012":"paul-cuffe","bh-013":"joshua-johnson","bh-136":"queen-nandi","bh-014":"shaka-zulu","bh-015":"elizabeth-freeman-mum-bett","bh-016":"richard-allen","bh-017":"nat-turner","bh-018":"james-forten","bh-019":"dred-scott","bh-137":"ranavalona-i","bh-024":"henry-box-brown","bh-020":"henry-highland-garnet","bh-021":"sojourner-truth","bh-022":"cathay-williams","bh-023":"frederick-douglass","bh-025":"edmonia-lewis","bh-026":"granville-t-woods","bh-027":"harriet-tubman","bh-028":"robert-smalls","bh-029":"booker-t-washington","bh-030":"alice-augusta-ball","bh-031":"madam-c-j-walker","bh-032":"p-b-s-pinchback","bh-138":"yaa-asantewaa","bh-140":"labotsibeni-mdluli","bh-033":"bessie-coleman","bh-141":"empress-zewditu","bh-034":"ida-b-wells","bh-035":"henry-ossawa-tanner","bh-036":"marcus-garvey","bh-037":"ernest-everett-just","bh-038":"george-washington-carver","bh-039":"doris-dorie-miller","bh-139":"queen-muhumuza","bh-040":"jack-johnson","bh-041":"carter-g-woodson","bh-043":"mary-church-terrell","bh-042":"alain-locke","bh-045":"mary-mcleod-bethune","bh-044":"matthew-p-henson","bh-046":"billie-holiday","bh-047":"zora-neale-hurston","bh-048":"richard-wright","bh-049":"patrice-lumumba","bh-052":"w-e-b-du-bois","bh-051":"garrett-morgan","bh-050":"medgar-evers","bh-053":"roger-arliner-young","bh-054":"sam-cooke","bh-055":"nat-king-cole","bh-056":"malcolm-x-el-hajj-malik-el-shabazz","bh-057":"dorothy-dandridge","bh-058":"langston-hughes","bh-059":"martin-luther-king-jr","bh-060":"fred-hampton","bh-061":"louis-armstrong","bh-063":"jackie-robinson","bh-062":"kwame-nkrumah","bh-064":"duke-ellington","bh-065":"haile-selassie-i","bh-066":"paul-robeson","bh-067":"fannie-lou-hamer","bh-068":"jomo-kenyatta","bh-069":"marjorie-lee-browne","bh-070":"jesse-owens","bh-071":"joe-louis","bh-072":"bob-marley","bh-073":"satchel-paige","bh-074":"marvin-gaye","bh-076":"vivien-thomas","bh-078":"james-baldwin","bh-077":"bayard-rustin","bh-079":"sugar-ray-robinson","bh-080":"huey-p-newton","bh-083":"marian-anderson","bh-081":"thurgood-marshall","bh-082":"arthur-ashe","bh-084":"wilma-rudolph","bh-085":"ella-fitzgerald","bh-086":"tupac-shakur","bh-087":"christopher-wallace-the-notorious-b-i-g","bh-088":"wilt-chamberlain","bh-089":"jacob-lawrence","bh-091":"benjamin-o-davis-jr","bh-090":"charity-adams-earley","bh-093":"althea-gibson","bh-092":"nina-simone","bh-094":"ray-charles","bh-096":"rosa-parks","bh-095":"shirley-chisholm","bh-097":"richard-pryor","bh-098":"james-brown","bh-099":"michael-jackson","bh-100":"david-blackwell","bh-075":"annie-easley","bh-101":"hazel-johnson-brown","bh-102":"nelson-mandela","bh-103":"maya-angelou","bh-105":"muhammad-ali","bh-104":"prince","bh-106":"aretha-franklin","bh-108":"toni-morrison","bh-107":"patricia-bath","bh-109":"katherine-johnson","bh-110":"john-lewis","bh-111":"george-carruthers","bh-113":"gloria-richardson","bh-112":"cicely-tyson","bh-115":"desmond-tutu","bh-114":"colin-powell","bh-117":"bill-russell","bh-118":"pele-edson-arantes-do-nascimento","bh-116":"sidney-poitier","bh-119":"jim-brown","bh-120":"james-earl-jones"};
-const MASTER_HERO_IDS=new Set(["bh-121","bh-122","bh-123","bh-124","bh-001"]);
 function heroLessonUrl(id){
  const slug=HERO_LESSON_ROUTES[id];
  return slug?siteRoot+"lessons/black-history-heroes/"+encodeURIComponent(slug)+"/":null;
 }
-function renderBiography(target,profile,personName){
- const destination=heroLessonUrl(profile.id);
- if(destination){
-  const master=MASTER_HERO_IDS.has(profile.id);
-  const lessonLink=mk("a","hv-complete-hero-lesson",master?"Open Full Hero Lesson →":"Explore Inquiry Lesson (Draft) →");
-  lessonLink.href=destination;
-  lessonLink.setAttribute("aria-label",(master?"Open completed Hero Lesson for ":"Open historical inquiry lesson draft for ")+personName);
-  target.append(lessonLink);
- }
+function renderBiography(target,profile){
+ const start=mk("button","hv-btn hv-start-activity",earnedAlliances.has(profile.id)?"Review Bio Activity":"Start Bio Activity");
+ start.type="button";
+ start.addEventListener("click",()=>focusActivity(target.querySelector(".hv-alliance-heading")));
+ target.append(start);
+ const note=mk("p","hv-activity-save-note","A correct final answer adds 1 Alliance to your Ledger. Completed awards are saved in this browser when storage is available. Leaving an unfinished activity does not award credit.");
+ target.append(note);
  const featured=featuredProfiles.get(profile.id);
  if(featured){featuredBioParagraphs(target,featured);}else{appendBioSection(target,"Life and historical context",profile.overview);
  appendBioSection(target,"Why this history matters",profile.significance);}
@@ -340,11 +419,10 @@ function renderBiography(target,profile,personName){
  expanded.append(mk("p","",profile.id.match(/^bh-1(?:2[1-9]|3[0-5])$/)?"For early historical and traditional accounts, the evidence may be incomplete. Reigns, legends, and approximate historical periods are not confirmed birth and death dates.":"As you read this account, distinguish documented actions from the interpretations that historians and later generations give them."));
  target.append(expanded);
  const inquiry=mk("section","hv-bio-inquiry");
- inquiry.append(mk("h3","","Think like a historian"),mk("p","",profile.question));target.append(inquiry);
+ inquiry.append(mk("h3","","Optional reflection · Think like a historian"),mk("p","",profile.question));target.append(inquiry);
  renderAllianceActivity(target,profile);
  const sources=mk("section","hv-bio-sources");
  sources.append(mk("h3","","Sources and further research"));
- addResearchLink(sources,"Examine the Past · "+(new Set(["bh-121","bh-122","bh-123","bh-124","bh-001"]).has(profile.id)?"Open the complete Hero Lesson":"Read the "+personName+" profile"),heroLessonUrl(profile.id),true);
  const details=mk("details","hv-bio-research-details"),summary=mk("summary","","Other historical references");details.append(summary);
  const listed=sourceMap.get(profile.id)||[];
  const featuredSources={
@@ -358,7 +436,6 @@ function renderBiography(target,profile,personName){
  addResearchLink(details,"Dictionary of African Biography — Harvard","https://hutchinscenter.fas.harvard.edu/DAB");
  details.append(mk("small","hv-bio-editor-note","These links are research resources, not a claim of completed individual scholarly verification."));
  sources.append(details);
- addResearchLink(sources,"Return to Hall of Legends",siteRoot+"games/hall-of-legends/");
  target.append(sources);
 }
 function openBioWithTimeWarp(args){
@@ -373,7 +450,8 @@ function finishClose(){
  clearTimeout(closeTimer);closeTimer=null;overlay.hidden=true;
  overlay.classList.remove("hv-overlay-leaving");
  document.body.classList.remove("hv-demo-modal-open");
- if(lastFocus?.isConnected)lastFocus.focus();
+ window.scrollTo({top:lastHallScroll,behavior:"instant"});
+ if(lastFocus?.isConnected)lastFocus.focus({preventScroll:true});
 }
 function closePreview(){
  if(overlay.hidden||overlay.classList.contains("hv-overlay-leaving"))return;
@@ -381,9 +459,10 @@ function closePreview(){
  overlay.classList.add("hv-overlay-leaving");
  closeTimer=setTimeout(finishClose,260);
 }
-function openPreview({title,dates,description,file,kind="bio",profile=null,activity=null,questions=[]}){
+function openPreview({title,dates,description,file,kind="bio",profile=null,activity=null,questions=[],trigger=null}){
  clearTimeout(closeTimer);closeTimer=null;
- lastFocus=document.activeElement;
+ lastFocus=trigger||document.activeElement;
+ lastHallScroll=scrollY;
  overlay.classList.remove("hv-overlay-leaving");
  overlay.dataset.kind=kind;
  $("hv-demo-name").textContent=title;
@@ -396,11 +475,20 @@ function openPreview({title,dates,description,file,kind="bio",profile=null,activ
  const info=$("hv-demo-activity");
  if(info){
   info.replaceChildren();
-  if(kind==="bio"&&profile){renderBiography(info,profile,title);}
+  if(kind==="bio"&&profile){renderBiography(info,profile);}
   else if(activity){renderChallenge(info,activity,questions);}
   else{info.append(mk("p","","This biography is under review."));}
  }
+ const extra=$("hv-optional-lesson");
+ extra.replaceChildren();
+ const lesson=profile&&heroLessonUrl(profile.id);
+ extra.hidden=!lesson;
+ if(lesson){
+  extra.append(mk("p","","Optional · Explore more about this hero"));
+  addResearchLink(extra,title+" lesson",lesson);
+ }
  overlay.hidden=false;
+ overlay.querySelector(".hv-demo-dialog").scrollTop=0;
  document.body.classList.add("hv-demo-modal-open");
  $("hv-demo-close").focus();
 }
@@ -410,7 +498,7 @@ document.addEventListener("keydown",e=>{
  if(overlay.hidden)return;
  if(e.key==="Escape"){e.preventDefault();closePreview();return}
  if(e.key!=="Tab")return;
- const list=[...overlay.querySelectorAll("button:not([disabled]),a[href]")];
+ const list=[...overlay.querySelectorAll("button:not([disabled]),a[href],summary")].filter(el=>el.getClientRects().length);
  if(!list.length)return;
  if(e.shiftKey&&document.activeElement===list[0]){e.preventDefault();list.at(-1).focus()}
  else if(!e.shiftKey&&document.activeElement===list.at(-1)){e.preventDefault();list[0].focus()}
@@ -455,7 +543,7 @@ function person(f,slot){
   openBioWithTimeWarp({
    title:f.name,dates:figureDates(f),
    description:profile?.overview||"This biography is undergoing individual historical source review.",
-   file:f.source_artwork,kind:"bio",profile
+   file:f.source_artwork,kind:"bio",profile,trigger:bio
   });
  });
  unit.append(face,name,date,bio);c.append(unit);return c;
@@ -470,8 +558,8 @@ function makeMarker(sc,slot,meta){
  b.addEventListener("click",()=>openPreview({
   title:isEra?"Era Challenge — "+sc.title:slot.title,
   dates:isEra?"Chapter "+sc.id+" · Era Seal "+slot.seal_number:"Chapter "+sc.id+" · 5 Legacy Credits",
-  description:isEra?"Review the people and turning points you encountered on the way to this marker. Answer all three questions to earn the Era Seal.":meta.description,
-  kind,activity:meta,questions:meta.questions
+  description:isEra?"Review the people and turning points you encountered on the way to this marker. Answer all three questions correctly to earn 1 Era Seal.":meta.description+" Answer correctly to earn 5 Legacy Credits.",
+  kind,activity:meta,questions:meta.questions,trigger:b
  }));
  return b;
 }
@@ -487,6 +575,7 @@ function scene(sc,geo,activityMap){
  line.append(heading);
  const direction=mk("span","hv-chapter-up","↑");direction.setAttribute("aria-hidden","true");line.append(direction);head.append(line);
  const stops=mk("div","hv-stops");
+ if(sc.id===12)stops.append(mk("h2","hv-hall-end","You’ve reached the end"));
  const baseSpace=sc.id===1?84:0;
  stops.style.height=(geo.scene_height_px+baseSpace)+"px";
  const figures=new Map(sc.portraits.map(f=>[f.id,f]));
@@ -613,9 +702,20 @@ Promise.all([
  restoreChallenges();
  const map=challengeCatalog;
  const refs=$("hv-references-list");refs.replaceChildren();
- for(const item of data.reference_sources){
-  const li=mk("li",""),link=mk("a","hv-source",item.label);
-  link.href=item.url;link.target="_blank";link.rel="noopener noreferrer";li.append(link);refs.append(li);
+ const citationLabels={
+  "https://www.unesco.org/en/general-history-africa":["UNESCO","General history of Africa"],
+  "https://nmaahc.si.edu/":["Smithsonian Institution","National Museum of African American History and Culture"],
+  "https://whc.unesco.org/en/list/1336/":["UNESCO World Heritage Centre","Archaeological sites of the island of Meroe"],
+  "https://whc.unesco.org/en/list/15/":["UNESCO World Heritage Centre","Aksum"]
+ };
+ const references=[...data.reference_sources].sort((a,b)=>(citationLabels[a.url]||[a.label]).join(" ").localeCompare((citationLabels[b.url]||[b.label]).join(" ")));
+ for(const item of references){
+  const li=mk("li",""),link=mk("a","hv-source");
+  const citation=citationLabels[item.url];
+  if(citation)link.append(citation[0]+". (n.d.). ",mk("cite","",citation[1]),".");
+  else link.textContent=item.label;
+  link.href=item.url;link.target="_blank";link.rel="noopener noreferrer";
+  li.append(link);refs.append(li);
  }
  container.replaceChildren();
  for(let i=scs.length-1;i>=0;i--){

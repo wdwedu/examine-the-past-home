@@ -297,3 +297,45 @@ body.hall-visual-demo .hv-shell:has(#hv-entrance-destination) { padding-bottom: 
     to { transform: rotate(360deg) scale(1.35); }
   }
 }
+
+/* One citation per line. Long titles wrap inside the same entry. */
+body.hall-visual-demo #hv-entrance .hv-research-details #hv-references {
+  display: block !important;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 8px 0 0;
+  padding: 10px 14px;
+  text-align: left;
+}
+body.hall-visual-demo #hv-references-list {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  gap: 9px;
+  width: 100%;
+  margin: 0;
+  padding: 0 !important;
+  list-style: none !important;
+}
+body.hall-visual-demo #hv-references-list li {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 0 0 1.25em !important;
+  text-indent: -1.25em;
+  white-space: normal;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+body.hall-visual-demo #hv-references-list .hv-source {
+  display: inline !important;
+  color: #edf5dc;
+  text-decoration: none !important;
+}
+body.hall-visual-demo #hv-references-list .hv-source:is(:hover, :focus-visible) { color: #fff200; }
+body.hall-visual-demo #hv-summit { padding-bottom: clamp(42px, 6vw, 86px); }
+body.hall-visual-demo .hv-hall-end {
+  position: absolute; inset: 31px 12px auto; margin: 0;
+  z-index: 3; text-align: center; color: #fff200;
+  font: 700 clamp(1.3rem, 3vw, 2.35rem)/1.2 Georgia, serif;
+  text-shadow: 0 2px 12px #000, 0 0 23px #000;
+}
