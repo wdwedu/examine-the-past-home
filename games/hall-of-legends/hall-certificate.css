@@ -123,7 +123,7 @@ body.hall-visual-demo #hv-ancient-courts {
   padding: 2px 10px 8px !important;
   scroll-margin-bottom: 18px;
 }
-body.hall-visual-demo #hv-ancient-courts .hv-title-row { flex-wrap: nowrap; }
+body.hall-visual-demo #hv-ancient-courts .hv-title-row { flex-direction: column; gap: 0 !important; }
 body.hall-visual-demo #hv-ancient-courts h2 { font-size: clamp(1rem, 3vw, 1.75rem) !important; }
 body.hall-visual-demo #hv-entrance {
   margin-top: 12px !important;
@@ -200,7 +200,7 @@ body.hall-visual-demo #hv-entrance #hv-guide-launch {
 
 body.hall-visual-demo #hv-ancient-courts {
   position: absolute;
-  inset: auto 0 54px;
+  inset: auto 0 7px;
   margin: 0 auto;
   width: min(82%, 840px);
   padding: 4px 6px !important;
@@ -209,6 +209,7 @@ body.hall-visual-demo #hv-ancient-courts {
 }
 body.hall-visual-demo #hv-entrance {
   display: grid;
+  max-width: none !important;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: start;
   gap: 10px;
@@ -226,9 +227,9 @@ body.hall-visual-demo #hv-entrance #hv-guide-launch {
   box-sizing: border-box;
   margin: 0 !important;
   padding: 10px clamp(7px, 2vw, 16px) !important;
-  border: 1px solid #ffe483 !important;
-  border-radius: 8px !important;
-  background: #f4d365 !important;
+  border: 1px solid #fff200 !important;
+  border-radius: 999px !important;
+  background: #fff200 !important;
   color: #241b09 !important;
   font: 700 clamp(.75rem, 1.7vw, .96rem)/1.2 Georgia, serif !important;
   text-decoration: none !important;
@@ -239,7 +240,9 @@ body.hall-visual-demo #hv-entrance :is(.hv-research-details summary, #hv-guide-l
   background: #9ee658 !important;
   transform: translateY(-2px);
 }
-.hv-related-games { padding-block: 12px 16px; }
+.hv-related-games { padding-block: 12px 10px; }
+#hv-entrance-destination { scroll-margin-bottom: 12px; }
+body.hall-visual-demo .hv-shell:has(#hv-entrance-destination) { padding-bottom: 24px; }
 @media (max-width: 680px) {
   body.hall-visual-demo #hv-ancient-courts { bottom: 5px; }
 }

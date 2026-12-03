@@ -229,7 +229,7 @@ body.hall-visual-demo #hv-scorebar .hv-score-jump:is(:hover, :focus-visible)::af
     flex-direction: column !important;
   }
 }
-</style><script defer src="../../app-assets/install.js?v=20261108-native-menu-v17"></script><link rel="stylesheet" href="./hall-certificate.css?v=spiral-v1"><style id="hv-hall-paint">
+</style><script defer src="../../app-assets/install.js?v=20261108-native-menu-v17"></script><link rel="stylesheet" href="./hall-certificate.css?v=entrance-bottom-v1"><style id="hv-hall-paint">
 /* Keep sticky chrome off the backdrop compositor on the long gallery page. */
 body.hall-visual-demo #etpSiteHeader,
 body.hall-visual-demo #hv-scorebar {
@@ -259,7 +259,7 @@ body.hall-visual-demo #hv-celebration:empty {
       <time id="hv-certificate-date"></time>
     </div>
     <div class="hv-certificate-actions">
-      <a id="hv-enter-hall" class="hv-btn" href="#hv-entrance">Enter the Hall</a>
+      <a id="hv-enter-hall" class="hv-btn" href="#hv-entrance-destination">Enter the Hall</a>
       <span class="hv-download-slot">
         <button class="hv-btn" id="hv-certificate-download" type="submit" aria-describedby="hv-certificate-message" disabled>
           <span class="hv-certificate-lock" aria-hidden="true"></span>Download your certificate
@@ -270,7 +270,7 @@ body.hall-visual-demo #hv-celebration:empty {
     <p id="hv-certificate-status" role="status"></p>
   </form>
 </section>
-<div id="hv-journey" aria-label="Twelve historical museum galleries"><div class="hv-explainer">Opening the Hall of Legends…</div></div><section class="hv-entrance hv-entrance-compact" id="hv-entrance" aria-label="Hall entrance resources">
+<div id="hv-journey" aria-label="Twelve historical museum galleries"><div class="hv-explainer">Opening the Hall of Legends…</div></div><div id="hv-entrance-destination"><section class="hv-entrance hv-entrance-compact" id="hv-entrance" aria-label="Hall entrance resources">
   <details class="hv-research-details"><summary>Historical Sources &amp; Further Reading</summary>
     <section class="hv-explainer" id="hv-references"><ul id="hv-references-list"></ul></section>
   </details>
@@ -284,7 +284,9 @@ body.hall-visual-demo #hv-celebration:empty {
   <a class="hv-btn" href="../black-history-timeline-shuffle/">Timeline Shuffle</a>
   <a class="hv-btn" href="../black-history-connections/">Historical Connections</a>
 </nav>
-</main><div class="hv-demo-overlay" id="hv-demo-overlay" hidden><section class="hv-demo-dialog" role="dialog" aria-modal="true" aria-labelledby="hv-demo-name"><button class="hv-demo-close" id="hv-demo-close" type="button" aria-label="Close">×</button><div class="hv-tag">Historical Biography</div><img id="hv-demo-image" class="hv-demo-image" alt="" hidden><h2 id="hv-demo-name"></h2><p id="hv-demo-dates"></p><p id="hv-demo-desc"></p><div class="hv-demo-activity" id="hv-demo-activity" aria-live="polite"></div><button class="hv-btn" type="button" id="hv-demo-back">Return to Hall</button></section></div><script defer src="./hall-reward-questions.js"></script><script defer src="./hall-certificate.js?v=spiral-v1"></script><script defer src="../../assets/hall-chronology.js?v=spiral-v1"></script><script defer src="../../assets/hall-onboarding.js?v=certificate-rewards-v1"></script><script defer src="../../assets/black-history-poster-popup.js?v=20261104-guide-delay-v3"></script><script src="../../assets/site-shell.js?v=20261115-names-1" data-etp-root="../../"></script>
+</div>
+</main><div class="hv-demo-overlay" id="hv-demo-overlay" hidden><section class="hv-demo-dialog" role="dialog" aria-modal="true" aria-labelledby="hv-demo-name"><button class="hv-demo-close" id="hv-demo-close" type="button" aria-label="Close">×</button><div class="hv-tag">Historical Biography</div><img id="hv-demo-image" class="hv-demo-image" alt="" hidden><h2 id="hv-demo-name"></h2><p id="hv-demo-dates"></p><p id="hv-demo-desc"></p><div class="hv-demo-activity" id="hv-demo-activity" aria-live="polite"></div><button class="hv-btn" type="button" id="hv-demo-back">Return to Hall</button></section></div><script defer src="./hall-reward-questions.js"></script><script defer src="./hall-certificate.js?v=spiral-v1"></script><script defer src="../../assets/hall-chronology.js?v=entrance-bottom-v1"></script><script defer src="../../assets/hall-onboarding.js?v=certificate-rewards-v1"></script><script defer src="../../assets/black-history-poster-popup.js?v=20261104-guide-delay-v3"></script><script src="../../assets/site-shell.js?v=20261115-names-1" data-etp-root="../../"></script>
 <div id="hv-hall-spiral" aria-hidden="true" hidden><span></span></div>
+<audio id="hv-spiral-sound" preload="auto" src="./hall-spiral-whirl.mp3"></audio>
 <div id="hv-celebration" aria-hidden="true"></div>
 </body></html>

@@ -5,7 +5,7 @@ const container=$("hv-journey"),overlay=$("hv-demo-overlay");
 const siteRoot=document.body.dataset.siteRoot||"../../../",hallData=document.body.dataset.hallData||"../data/";
 const reduceMotion=()=>window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 function jumpTo(id){const el=$(id);if(el)el.scrollIntoView({behavior:reduceMotion()?"instant":"smooth",block:id==="hv-summit"?"start":"end"});}
-for(const [button,target] of [["hv-jump-top","hv-summit"],["hv-jump-bottom","hv-entrance"]]){const b=$(button);if(b)b.addEventListener("click",()=>jumpTo(target));}
+for(const [button,target] of [["hv-jump-top","hv-summit"],["hv-jump-bottom","hv-entrance-destination"]]){const b=$(button);if(b)b.addEventListener("click",()=>jumpTo(target));}
 let lastFocus=null,closeTimer=null,profileMap=new Map(),sourceMap=new Map();
 let allianceMap=new Map(), earnedAlliances=new Set(), allianceStorageAvailable=true;
 let completedChallenges = new Set(), challengeCatalog = new Map();
@@ -486,9 +486,12 @@ function scene(sc,geo,activityMap){
  if(sc.id===1){head.id="hv-ancient-courts";heading.tabIndex=-1;}
  line.append(heading);
  const direction=mk("span","hv-chapter-up","↑");direction.setAttribute("aria-hidden","true");line.append(direction);head.append(line);
- const stops=mk("div","hv-stops");stops.style.height=geo.scene_height_px+"px";
+ const stops=mk("div","hv-stops");
+ const baseSpace=sc.id===1?84:0;
+ stops.style.height=(geo.scene_height_px+baseSpace)+"px";
  const figures=new Map(sc.portraits.map(f=>[f.id,f]));
- for(const slot of geo.slots){
+ for(const placement of geo.slots){
+  const slot=baseSpace?{...placement,bottom_px:placement.bottom_px+baseSpace}:placement;
   if(slot.type==="portrait"){
    const f=figures.get(slot.id);
    if(!f)throw Error("Unmapped portrait "+slot.id);
@@ -520,10 +523,12 @@ function enterAtAncientCourts(){
  const section=$("hv-ancient-courts");
  if(!section)return false;
  section.querySelector("h2").focus({preventScroll:true});
- section.scrollIntoView({behavior:"instant",block:"end"});
+ const destination=$("hv-entrance-destination");
+ destination.querySelector("details").open=false;
+ destination.scrollIntoView({behavior:"instant",block:"end"});
  return true;
 }
-const spiral=$("hv-hall-spiral");
+const spiral=$("hv-hall-spiral"), spiralSound=$("hv-spiral-sound");
 let entranceRequested=false;
 function enterThroughSpiral(){
  if(!spiral.hidden)return;
@@ -536,6 +541,8 @@ function enterThroughSpiral(){
   return;
  }
  spiral.hidden=false;
+ spiralSound.currentTime=0;
+ spiralSound.play().catch(()=>{});
  enterHall.setAttribute("aria-disabled","true");
  setTimeout(enterAtAncientCourts,850);
  setTimeout(()=>{
