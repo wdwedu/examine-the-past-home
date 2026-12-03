@@ -448,7 +448,7 @@ function updateExtraCredit(){
   }
   if(lessonStatus){
    const earned=localStorage.getItem(EXTRA_CREDIT_PREFIX+lessonStatus.dataset.slug)==="1";
-   lessonStatus.textContent=earned?"✓ Extra credit earned for this lesson.":"Check one correct answer in the full lesson to earn 1 extra credit.";
+   lessonStatus.textContent=earned?"✓ Extra credit earned for this lesson.":"Submit one complete answer in the full lesson to earn 1 extra credit.";
   }
  }catch{
   if(lessonStatus)lessonStatus.textContent="This browser is blocking storage for extra credit.";

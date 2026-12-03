@@ -75,7 +75,7 @@ function refreshHallCredit(){
  try{
   creditNote.textContent=localStorage.getItem(creditKey)==="1"
    ?"✓ Hall of Legends extra credit earned for this lesson."
-   :"Hall of Legends extra credit · Check one correct answer in this lesson to earn 1 extra credit.";
+   :"Hall of Legends extra credit · Submit one complete answer in this lesson to earn 1 extra credit.";
  }catch{
   creditNote.textContent="This browser is blocking storage for Hall of Legends extra credit.";
  }
@@ -96,10 +96,26 @@ for(const q of document.querySelectorAll(".mk-question")){
  const checked=q.querySelectorAll("input:checked").length;if(!checked){f.textContent="Choose an option before checking.";return}
  const ok=q.dataset.passed==="true";q.classList.toggle("mk-success",ok);q.classList.toggle("mk-incorrect",!ok);f.classList.toggle("mk-positive",ok);f.classList.toggle("mk-negative",!ok);
  const msg=q.dataset.explain||"Review the evidence and try again.";f.replaceChildren();const strong=document.createElement("strong");strong.textContent=ok?"✓ Correct. ":"Review the evidence and try again. ";if(ok)strong.className="mk-checkmark";f.append(strong,document.createTextNode(msg));
- if(ok&&q.dataset.checked==="true")awardHallCredit();
+ if(q.dataset.checked==="true")awardHallCredit();
  if(ok&&!awarded){cue("correct");celebrate(b);awarded=true}else if(!ok)cue("wrong");
  }));
  q.querySelectorAll("input").forEach(i=>i.addEventListener("change",()=>{q.classList.remove("mk-success","mk-incorrect");f.classList.remove("mk-positive","mk-negative");q.dataset.checked="false";q.dataset.passed="false";f.textContent="Answer changed. Check again to confirm your choice.";awarded=false}));
+}
+for(const preview of wrap.querySelectorAll(".mk-video-preview[data-video-id]")){
+ const id=preview.dataset.videoId;
+ if(!/^[A-Za-z0-9_-]{11}$/.test(id))continue;
+ preview.addEventListener("click",event=>{
+  if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  const player=document.createElement("iframe");
+  player.title=preview.getAttribute("aria-label").replace(/^Play /,"");
+  player.src="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&playsinline=1";
+  player.allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share";
+  player.referrerPolicy="strict-origin-when-cross-origin";
+  player.allowFullscreen=true;
+  preview.replaceWith(player);
+  player.focus({preventScroll:true});
+ });
 }
 const sectionLinks=navigation?[...navigation.querySelectorAll("a")]:[];
 let activeSection=-1;
