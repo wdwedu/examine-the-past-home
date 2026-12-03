@@ -393,12 +393,14 @@ body.hall-visual-demo .hv-complete-hero-lesson:focus-visible{
 }
 
 #hv-demo-overlay .hv-branching-activity > .hv-branch-progress {
+  display: block !important;
   width: fit-content;
   max-width: 100%;
   box-sizing: border-box;
-  margin: 0 0 14px auto;
+  margin: 0 0 14px auto !important;
+  padding: 9px 12px !important;
   color: #fff !important;
-  font: 700 clamp(1.05rem, 2.2vw, 1.3rem)/1.32 Georgia, serif;
+  font: 700 clamp(1.05rem, 2.2vw, 1.3rem)/1.32 Georgia, serif !important;
 }
 #hv-demo-overlay .hv-branching-activity > .hv-alliance-heading {
   text-align: left;
