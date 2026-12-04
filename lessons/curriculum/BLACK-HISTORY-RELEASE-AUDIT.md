@@ -12,8 +12,8 @@
 | Navigation section exists | **PASS (32/32)** | Each has `g5-bottom` lesson/course navigation. One mislabeled link corrected in `the-kingdom-of-kush-and-the-nile-valley`. |
 | External source links present | **PASS for presence (32/32)** | Every lesson has external source hyperlinks. This does **not** prove every link or claim correct. |
 | Historical source confirmation | **AF1 source checks completed for main case claims; other units pending** | Confirmed Met Museum Taharqo Shabti, UNESCO Gebel Barkal/Meroe/Aksum/Great Zimbabwe and the Met's Apuilas coin in Africa & Byzantium. These support the four AF1 lesson comparisons. Exhaustive claim-by-claim review and source reliability beyond the named case claims remain open. |
-| Lesson-specific standards crosswalk | **AF1 + AF2 improved (8 lessons); remaining units pending** | Eight African History lessons now have measurable objectives and NCSS C3 D3.1.6-8, D3.2.6-8, and D2.His.16.6-8 inquiry alignment. This is not an adoption-system content-standards crosswalk. |
-| Assessment accuracy and scoring | **AF1 + AF2 static answer-key inspection passed; browser testing pending** | In eight lessons, 17 multiple-choice items have valid keys and content-supported choices; teacher scoring criteria added to each. Actual browser submit/reset behavior is not yet verified. |
+| Lesson-specific standards crosswalk | **AF1–AF3 improved (12 lessons); AF4 and AA units pending** | Twelve African History lessons now have measurable objectives and NCSS C3 D3.1.6-8, D3.2.6-8, and D2.His.16.6-8 inquiry alignment. This is not an adoption-system content-standards crosswalk. |
+| Assessment accuracy and scoring | **AF1–AF3 static answer-key inspection passed; browser testing pending** | In twelve lessons, 25 multiple-choice items have valid keys and content-supported choices; teacher scoring criteria added to each. Actual browser submit/reset behavior is not yet verified. |
 | Live browser desktop/mobile QA | **NOT TESTED** | No live end-to-end browser interaction evidence recorded in this pass. |
 | Accessible navigation, color contrast and keyboard interactions | **NOT CERTIFIED** | Static markup inspected, but accessibility audit not completed. |
 | Adoption-ready release approval | **NOT APPROVED** | Requires all mandatory rows above to pass. |
@@ -32,10 +32,10 @@ All rows below mean **structural PASS only**—not historically audited or class
 | African History | 06 · sundiata keita and the mali empire | PASS | Main claims + institutional sources reviewed | C3 inquiry mapped; content standards pending | Pending |
 | African History | 07 · mansa musa and the global significance of mali | PASS | Main claims + institutional sources reviewed | C3 inquiry mapped; content standards pending | Pending |
 | African History | 08 · great zimbabwe and southern african development | PASS | Main claims + institutional sources reviewed | C3 inquiry mapped; content standards pending | Pending |
-| African History | 09 · trans saharan trade networks | PASS | Pending | Pending | Pending |
-| African History | 10 · african intellectual traditions and timbuktu | PASS | Pending | Pending | Pending |
-| African History | 11 · women and leadership in african history | PASS | Pending | Pending | Pending |
-| African History | 12 · african art religion and cultural systems | PASS | Pending | Pending | Pending |
+| African History | 09 · trans saharan trade networks | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
+| African History | 10 · african intellectual traditions and timbuktu | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
+| African History | 11 · women and leadership in african history | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
+| African History | 12 · african art religion and cultural systems | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
 | African History | 13 · the scramble for africa | PASS | Pending | Pending | Pending |
 | African History | 14 · african resistance to colonial rule | PASS | Pending | Pending | Pending |
 | African History | 15 · independence and decolonization | PASS | Pending | Pending | Pending |
@@ -99,3 +99,16 @@ Four AF2 lessons updated in place. **8 of 16 African History lessons** have now 
 **Institutional evidence checked:** [Met trans-Saharan gold trade](https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century); [OECD Atlas Sahara–Sahel](https://www.oecd.org/en/publications/an-atlas-of-the-sahara-sahel_9789264222359-en.html); [Met Sunjata and griots](https://www.metmuseum.org/es/perspectives/sahel-sunjata-stories-songs); [BnF Catalan Atlas](https://www.bnf.fr/fr/mediatheque/atlas-catalan-1375); [UNESCO Great Zimbabwe](https://whc.unesco.org/en/list/364/); [UNESCO Aksum](https://whc.unesco.org/en/list/15/).
 
 **Still open:** complete content-specific standards mapping, all-source link and claim checks beyond reviewed main comparisons, live browser/mobile/keyboard/functionality testing and final publication sign-off. AF3 is the next content unit.
+
+## AF3 focused build — December 4, 2026
+
+Four existing AF3 lesson files updated without altering the course navigation or overall eight-part lesson structure.
+
+- **AF3.1 Trans-Saharan Trade Networks:** Objectives now require two named route centers/stops, a political-economic claim grounded in the OECD route map and Met gold-trade account, and acknowledgment of reconstruction limits. Added C3 inquiry mapping and four-part writing criteria. Two keyed questions checked.
+- **AF3.2 African Intellectual Traditions and Timbuktu:** Made the Library of Congress exhibition dates more precise (exhibited sixteenth–eighteenth-century manuscripts, within a longer historical writing tradition). Named UNESCO-listed Djingareyber, Sankore and Sidi Yahia mosques. Added source-specific objectives, writing criteria, and C3 inquiry mapping. Two keyed questions checked.
+- **AF3.3 Women and Leadership in African History:** Clarified Idia's Edo Kingdom of Benin court context and the Smithsonian Adwa painting's depiction of Menelik and Taitu/Taytu. Distinguished commemoration from proof of specific battlefield decisions. Added source-specific objectives, writing criteria, and C3 mapping. Two keyed questions checked.
+- **AF3.4 African Art, Religion, and Cultural Systems:** Specified the Met pendant's ceremonial function and context, and the three UNESCO-listed Timbuktu mosques; cautioned against inferring shared beliefs across regions. Added specific objectives, rubric and C3 mapping. Two keyed questions checked.
+
+**Public sources reviewed:** [OECD Atlas of the Sahara–Sahel](https://www.oecd.org/en/publications/an-atlas-of-the-sahara-sahel_9789264222359-en.html); [Met Trans-Saharan Gold Trade](https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century); [Library of Congress Timbuktu manuscripts](https://www.loc.gov/exhibits/mali/mali-overview.html); [UNESCO Timbuktu](https://whc.unesco.org/en/list/119/); [Met Idia pendant mask](https://www.metmuseum.org/art/collection/search/318622); [Smithsonian Battle of Adwa painting](https://www.si.edu/object/nmnhanthropology_8378154).
+
+**Current scope:** Twelve African History lesson files (AF1–AF3) have received this focused content, objectives, inquiry-standards and assessment review; the other 20 Black History-pathway lessons remain structurally verified but without this pass. **None is certified for final release** without complete standards crosswalk and real desktop/mobile/keyboard/assessment testing. The next content unit is **AF4 — Colonialism and Modern Africa**.
