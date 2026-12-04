@@ -12,8 +12,8 @@
 | Navigation section exists | **PASS (32/32)** | Each has `g5-bottom` lesson/course navigation. One mislabeled link corrected in `the-kingdom-of-kush-and-the-nile-valley`. |
 | External source links present | **PASS for presence (32/32)** | Every lesson has external source hyperlinks. This does **not** prove every link or claim correct. |
 | Historical source confirmation | **AF1 source checks completed for main case claims; other units pending** | Confirmed Met Museum Taharqo Shabti, UNESCO Gebel Barkal/Meroe/Aksum/Great Zimbabwe and the Met's Apuilas coin in Africa & Byzantium. These support the four AF1 lesson comparisons. Exhaustive claim-by-claim review and source reliability beyond the named case claims remain open. |
-| Lesson-specific standards crosswalk | **AF1–AF3 improved (12 lessons); AF4 and AA units pending** | Twelve African History lessons now have measurable objectives and NCSS C3 D3.1.6-8, D3.2.6-8, and D2.His.16.6-8 inquiry alignment. This is not an adoption-system content-standards crosswalk. |
-| Assessment accuracy and scoring | **AF1–AF3 static answer-key inspection passed; browser testing pending** | In twelve lessons, 25 multiple-choice items have valid keys and content-supported choices; teacher scoring criteria added to each. Actual browser submit/reset behavior is not yet verified. |
+| Lesson-specific standards crosswalk | **African History AF1–AF4 improved (16 lessons); African American units pending** | All sixteen African History lessons now have measurable objectives and NCSS C3 D3.1.6-8, D3.2.6-8, and D2.His.16.6-8 inquiry alignment. This is not an adoption-system content-standards crosswalk. |
+| Assessment accuracy and scoring | **AF1–AF4 static answer-key inspection passed; browser testing pending** | In sixteen lessons, 33 multiple-choice items have valid keys and content-supported choices; teacher scoring criteria added to each. Actual browser submit/reset behavior is not yet verified. |
 | Live browser desktop/mobile QA | **NOT TESTED** | No live end-to-end browser interaction evidence recorded in this pass. |
 | Accessible navigation, color contrast and keyboard interactions | **NOT CERTIFIED** | Static markup inspected, but accessibility audit not completed. |
 | Adoption-ready release approval | **NOT APPROVED** | Requires all mandatory rows above to pass. |
@@ -36,10 +36,10 @@ All rows below mean **structural PASS only**—not historically audited or class
 | African History | 10 · african intellectual traditions and timbuktu | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
 | African History | 11 · women and leadership in african history | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
 | African History | 12 · african art religion and cultural systems | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
-| African History | 13 · the scramble for africa | PASS | Pending | Pending | Pending |
-| African History | 14 · african resistance to colonial rule | PASS | Pending | Pending | Pending |
-| African History | 15 · independence and decolonization | PASS | Pending | Pending | Pending |
-| African History | 16 · modern african nations and global influence | PASS | Pending | Pending | Pending |
+| African History | 13 · the scramble for africa | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
+| African History | 14 · african resistance to colonial rule | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
+| African History | 15 · independence and decolonization | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
+| African History | 16 · modern african nations and global influence | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
 | African American History | 01 · african societies before the atlantic slave trade | PASS | Pending | Pending | Pending |
 | African American History | 02 · the transatlantic slave trade | PASS | Pending | Pending | Pending |
 | African American History | 03 · enslavement and resistance in colonial america | PASS | Pending | Pending | Pending |
@@ -112,3 +112,16 @@ Four existing AF3 lesson files updated without altering the course navigation or
 **Public sources reviewed:** [OECD Atlas of the Sahara–Sahel](https://www.oecd.org/en/publications/an-atlas-of-the-sahara-sahel_9789264222359-en.html); [Met Trans-Saharan Gold Trade](https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century); [Library of Congress Timbuktu manuscripts](https://www.loc.gov/exhibits/mali/mali-overview.html); [UNESCO Timbuktu](https://whc.unesco.org/en/list/119/); [Met Idia pendant mask](https://www.metmuseum.org/art/collection/search/318622); [Smithsonian Battle of Adwa painting](https://www.si.edu/object/nmnhanthropology_8378154).
 
 **Current scope:** Twelve African History lesson files (AF1–AF3) have received this focused content, objectives, inquiry-standards and assessment review; the other 20 Black History-pathway lessons remain structurally verified but without this pass. **None is certified for final release** without complete standards crosswalk and real desktop/mobile/keyboard/assessment testing. The next content unit is **AF4 — Colonialism and Modern Africa**.
+
+## AF4 focused build — December 4, 2026
+
+Four original African History lessons updated in place, completing the **16 of 16 African History lesson focused review**. The sixteen African American History lessons remain pending this focused pass. **No African History course-wide release certification has been granted.**
+
+- **AF4.1 Scramble for Africa:** Clarified 1884–85 Berlin Conference and effective occupation rules, distinguished the 1885 General Act from later border-drawing, and stated the exclusion of African representatives. Added measurable source objectives, C3 inquiry alignment and teacher rubric. Two self-check keys verified by static inspection. [German Federal Foreign Office](https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414); [Smithsonian Adwa artwork](https://www.si.edu/object/battle-adwa%3Anmafa_2003-19-1).
+- **AF4.2 African Resistance to Colonial Rule:** Focused claims on Ethiopia's 1896 defeat of invading Italian forces, distinguishing battle history from later commemoration in artwork. Added explicit comparative objectives and teacher rubric. Two self-check keys inspected. [Smithsonian Adwa painting](https://www.si.edu/object/nmnhanthropology_8378154); [Smithsonian Adwa artworks collection entry](https://www.si.edu/object/battle-adwa-1896-depicted-traditional-ethiopian-artists%3Asiris_sil_547825).
+- **AF4.3 Independence and Decolonization:** Clarified Ghana's independence on March 6, 1957, UN admission on March 8, 1957, and the UN declaration of December 14, 1960 (Resolution 1514 XV). Added evidence-specific objectives, C3 mapping and rubric. Two self-check keys inspected. [UN member states](https://www.un.org/en/about-us/member-states); [UN declaration history](https://legal.un.org/avl/ha/dicc/dicc.html); [UN application](https://treaties.un.org/doc/Publication/UNTS/Volume%20261/v261.pdf#page=125).
+- **AF4.4 Modern African Nations and Global Influence:** Distinguished the 1963 OAU from the African Union officially launched in 2002. Assessment and rubric require a clear distinction between stated AfCFTA aims and independently measured outcomes. Two answer keys inspected. [AU overview](https://au.int/en/overview); [AfCFTA AU page](https://au.int/en/african-continental-free-trade-area).
+
+**AF4 static checks:** four pages retain eight instructional sections, navigation, source links and eight multiple-choice questions (two per lesson) whose marked keys match existing option values. Teacher-writing scoring is now explicit. **Not yet verified:** automated submit/reset in a real browser, keyboard/mobile testing, all links from every environment, full claim-by-claim independent historical review, and adopting jurisdiction's content-specific standards.
+
+**Next instructional focus:** African American History, Unit AA1 (four lessons). **Separate release gate:** browser and content-standard certification of African History, including the AF4 changes.
