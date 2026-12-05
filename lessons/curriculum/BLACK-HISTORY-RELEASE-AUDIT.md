@@ -40,10 +40,10 @@ All rows below mean **structural PASS only**—not historically audited or class
 | African History | 14 · african resistance to colonial rule | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
 | African History | 15 · independence and decolonization | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
 | African History | 16 · modern african nations and global influence | PASS | Main source claims reviewed | C3 inquiry mapped; content standards pending | Pending |
-| African American History | 01 · african societies before the atlantic slave trade | PASS | Pending | Pending | Pending |
-| African American History | 02 · the transatlantic slave trade | PASS | Pending | Pending | Pending |
-| African American History | 03 · enslavement and resistance in colonial america | PASS | Pending | Pending | Pending |
-| African American History | 04 · african cultural survival and transformation | PASS | Pending | Pending | Pending |
+| African American History | 01 · african societies before the atlantic slave trade | PASS + 2 source cards | Main claims reviewed; further verification pending | C3 inquiry mapped; state content standards pending | Live QA pending |
+| African American History | 02 · the transatlantic slave trade | PASS + 2 source cards | Main claims reviewed; further verification pending | C3 inquiry mapped; state content standards pending | Live QA pending |
+| African American History | 03 · enslavement and resistance in colonial america | PASS + 2 source cards | Main claims reviewed; further verification pending | C3 inquiry mapped; state content standards pending | Live QA pending |
+| African American History | 04 · african cultural survival and transformation | PASS + 2 source cards | Main claims reviewed; further verification pending | C3 inquiry mapped; state content standards pending | Live QA pending |
 | African American History | 05 · free and enslaved black americans in the early republic | PASS | Pending | Pending | Pending |
 | African American History | 06 · abolitionism and the underground railroad | PASS | Pending | Pending | Pending |
 | African American History | 07 · african americans in the civil war | PASS | Pending | Pending | Pending |
@@ -125,3 +125,26 @@ Four original African History lessons updated in place, completing the **16 of 1
 **AF4 static checks:** four pages retain eight instructional sections, navigation, source links and eight multiple-choice questions (two per lesson) whose marked keys match existing option values. Teacher-writing scoring is now explicit. **Not yet verified:** automated submit/reset in a real browser, keyboard/mobile testing, all links from every environment, full claim-by-claim independent historical review, and adopting jurisdiction's content-specific standards.
 
 **Next instructional focus:** African American History, Unit AA1 (four lessons). **Separate release gate:** browser and content-standard certification of African History, including the AF4 changes.
+
+## Shared student-facing source-card standard — December 5, 2026
+
+**Applies to** all Grades 5–12, African History, African American History, and the Black History Heroes lessons. The approved pilot is the Sojourner Truth lesson Source A/alternative Akron-speech comparison; the site-wide shared rollout was committed at `2bb84337129fdc7fc54ee8169ee9950d42bd8399` and is managed through `assets/curriculum-source-cards.css`, `assets/curriculum-source-cards.js`, and `assets/site-shell.js`. These shared files were **inspected, not changed** in the AA1 build.
+
+**For new or revised evidence materials:** use existing shared styling (aged beige paper, dark Georgia body text, dark-green headings, dark-navy links). The shared script already discovers existing Guided Practice `#discover article.g5-card` source blocks and source lists. Add `data-etp-source` to any new source container so the same script finds it. When identifiable, present title → author/institution → date and type → clearly labeled primary excerpt or secondary/instructional summary → original record link (new tab, `rel="noopener noreferrer"`) → question. Label unknown maker/date as unknown; do not mistake a museum description for a primary artifact itself. A question must be answerable from the assigned card/record/image, not solely from a bibliography link.
+
+**Presentation release checks, for every affected lesson:** Guided Practice source card; Sources dropdown/reference list; assessment packet; desktop and mobile rendering; dark text after initial site theme loading and Lights On toggle; keyboard focus; target links and historical evidence sufficiency. Avoid per-page CSS overrides. Shared selectors/data attributes and static HTML are validated in this build, **but live desktop/mobile/theme testing has not been completed here**.
+
+**Existing project checkpoint provided for coordination, not independently re-audited here:** Black History Heroes evidence pass 86/141, 55 remaining.
+
+## African American History AA1 focused build — December 5, 2026
+
+Four lesson pages updated in place with eight correctly typed/credited and question-linked Guided Practice source containers using `data-etp-source` and the shared paper presentation. All 4 lessons preserve the eight instructional headings, source links opening in a new tab, the shared timer and assessment engine, and 2 keyed multiple-choice items each (8 items inspected for code-key validity and content plausibility). Added distinct grade-9–12 objectives, NCSS C3 D2.His.16.9-12 and D4.1.9-12 inquiry references, and four-point teacher scoring criteria. This is **not** a verified jurisdictional alignment or final classroom release approval.
+
+- **AA1.1 African Societies Before the Atlantic Slave Trade:** Met modern synthesis of gold exchange (secondary account) and UNESCO Great Zimbabwe archaeological site summary (secondary institutional interpretation). Card evidence distinguishes West African Mali from southern African Shona civilization and cautions against inferring an individual's origin.
+- **AA1.2 The Transatlantic Slave Trade:** SlaveVoyages research estimates labeled as modern scholarly reconstruction rather than contemporary ship manifests; Equiano's 1789 abolitionist narrative labeled primary published autobiography, with contested early-life chronology acknowledged. Replaced unreadable DocSouth lesson link with accessible Smithsonian Equiano teaching exhibit without removing the narrative context. SlaveVoyages is dynamically rendered and requires live interactive filter testing; avoid assuming a specific numerical estimate without checking the selected filter state.
+- **AA1.3 Enslavement and Resistance in Colonial America:** Virginia General Assembly 1662 statute distinguished from Encyclopedia Virginia editorial context; retrospective NPS National Register record (1974) distinguished from events of Stono uprising (1739). Evidence and prompts explain why laws and resistance events answer different questions.
+- **AA1.4 African Cultural Survival and Transformation:** NPS Gullah Geechee heritage overview credited as secondary context; Smithsonian sweetgrass work basket distinguished as a primary material artifact accompanied by museum interpretation, with object date/maker left unknown in student cards where the accessible description does not specify them.
+
+**Source access checked this pass:** Met trans-Saharan gold-trade essay; UNESCO Great Zimbabwe; Virginia 1662 statute; NPS Stono historic-site asset; NPS Gullah Geechee corridor; Smithsonian Gullah sweetgrass basket; Smithsonian Equiano exhibition and source availability. SlaveVoyages dynamic interface and old DocSouth link could not be fully inspected, and source-to-claim verification for every narrative sentence and external view remains pending. No shared source-card code or existing Heroes/Grades 5–12 lesson files were altered.
+
+**AA1 status:** 4/4 completed the focused content and source-card pass; 12 more African American History lessons (AA2–AA4) remain. Final release requires link, theme, live browser, accessibility, and content-standards acceptance for **both** semesters.
