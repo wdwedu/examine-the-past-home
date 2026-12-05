@@ -23,7 +23,7 @@ body[data-etp-shell] main #discover .lesson-guided-lab .lesson-activity.etp-sour
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
-body[data-etp-shell] main .etp-source-paper :is(p, li, b, strong, small, span, figcaption, cite, blockquote) {
+html body[data-etp-shell] main .etp-source-paper :is(p, li, b, strong, small, span, figcaption, cite, blockquote, .document-excerpt) {
   color: var(--source-ink) !important;
 }
 body[data-etp-shell] main .etp-source-paper :is(h3, h4, summary, .mk-source-label, .visual-label, strong:first-child) {

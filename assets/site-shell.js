@@ -17,7 +17,7 @@ loadCSS(u("assets/repair-v63.css?v=20261107-reader-audit-v1"),"repair-css");load
 loadCSS(u("assets/nav-footer-parity.css?v=20261113-navigation-offset-v1"),"nav-footer-parity");
 const curriculumPath=location.pathname.slice(root.length);
 if(/^lessons\/(?:curriculum\/(?:grade-(?:[5-9]|1[0-2])-[^/]+|african-history|african-american-history|black-history)|black-history(?:-heroes)?)\/[^/]+(?:\/|$)/.test(curriculumPath)){
- loadCSS(u("assets/curriculum-source-cards.css?v=2"),"curriculum-source-cards");
+ loadCSS(u("assets/curriculum-source-cards.css?v=3"),"curriculum-source-cards");
  loadJS(u("assets/curriculum-source-cards.js?v=1"),"curriculum-source-cards");
 }
 if(/\/lessons\/curriculum\/grade-[56789]-[^/]+\/[^/]+\//.test(location.pathname)){
