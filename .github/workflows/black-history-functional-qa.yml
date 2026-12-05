@@ -29,7 +29,7 @@ jobs:
         env:
           ETP_TEST_BASE: https://examinethepast.com
           CI: 'true'
-        run: npx playwright test tests/black-history-functional.spec.mjs --project=chromium --workers=4 --reporter=line
+        run: npx playwright test tests/black-history-functional.spec.mjs --workers=4 --reporter=line
       - name: Upload browser failure evidence
         if: always()
         uses: actions/upload-artifact@v4
