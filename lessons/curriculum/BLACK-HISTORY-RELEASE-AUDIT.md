@@ -215,3 +215,5 @@ AA4 lesson changes committed in place, preserving the eight-part lesson layout, 
 | Classroom-ready signoff | BLOCKED | Do not publish a 'fully approved' designation before all gates pass |
 
 **Next highest-value build:** address the confirmed museum-flyer title/attribution in AA3.1 and provide a *repeatable browser test matrix* for both semesters (32 lesson route loads; alternating source cards and Sources lists; check scores and reset, timer start/pause/reset, keyboard focus and mobile; theme changes before/after deferred scripts). Afterward close link and standards issues one by one, not by rewriting all 32 lesson narratives.
+
+**Follow-up correction committed:** AA3.1's Smithsonian source B now uses the cataloged title *Flier for a Bar-B-Que sponsored by the Black Panthers* (NMAAHC object 2021.16.5), with production date still explicitly unconfirmed and a more answerable source-analysis question. Lesson commit: `7fda6d07ec119aa7017ff05cee963b3ae15cc5fd`. This resolves the generic title attribution issue, not live link availability.
