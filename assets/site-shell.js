@@ -15,6 +15,11 @@ loadJS(u("assets/etp-movie-cinematics.js?v=20261112-locked-movie-v3-fade"),"movi
 loadCSS(u("assets/etp-experience-v50.css?v=20261015-etp-r2"),"experience-css");loadJS(u("assets/etp-experience-v50.js?v=20261102-history-jukebox"),"experience-js");
 loadCSS(u("assets/repair-v63.css?v=20261107-reader-audit-v1"),"repair-css");loadJS(u("assets/repair-v63.js?v=20261113-single-return-v1"),"repair-js");
 loadCSS(u("assets/nav-footer-parity.css?v=20261113-navigation-offset-v1"),"nav-footer-parity");
+const curriculumPath=location.pathname.slice(root.length);
+if(/^lessons\/(?:curriculum\/(?:grade-(?:[5-9]|1[0-2])-[^/]+|african-history|african-american-history|black-history)|black-history(?:-heroes)?)\/[^/]+(?:\/|$)/.test(curriculumPath)){
+ loadCSS(u("assets/curriculum-source-cards.css?v=1"),"curriculum-source-cards");
+ loadJS(u("assets/curriculum-source-cards.js?v=1"),"curriculum-source-cards");
+}
 if(/\/lessons\/curriculum\/grade-[56789]-[^/]+\/[^/]+\//.test(location.pathname)){
  loadCSS(u("assets/lesson-family-dock-visual-20261113.css?v=6"),"grade5-grade6-dock-visual");
  loadJS(u("assets/lesson-family-dock-visual-20261113.js?v=6"),"grade5-grade6-dock-visual");
