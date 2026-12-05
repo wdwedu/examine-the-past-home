@@ -1,36 +1,18 @@
-/* Source paper stays legible when the site's theme changes. */
-body[data-etp-shell] main .etp-source-paper,
-body[data-etp-shell] main .g5-panel .etp-source-paper:is(.g5-card, .g5-activity, details),
-body[data-etp-shell] main #discover .lesson-guided-lab .lesson-activity.etp-source-paper {
+body[data-etp-shell] main .etp-source-paper {
   --source-ink: #151310;
   --source-title: #173e2d;
   --source-link: #14284a;
   box-sizing: border-box;
   min-width: 0;
-  color: var(--source-ink) !important;
   font-family: Georgia, "Times New Roman", serif;
-  background-color: #f0dfbb !important;
-  background-image:
-    radial-gradient(ellipse at 45% 38%, #fff3d5 0%, transparent 77%),
-    radial-gradient(ellipse at 95% 6%, #bf8a5438 0%, transparent 46%),
-    radial-gradient(ellipse at 5% 98%, #b8834e2b 0%, transparent 50%),
-    repeating-linear-gradient(103deg, #7252300a 0 1px, transparent 1px 5px) !important;
   border: 1px solid #997043;
-  border-color: #997043 !important;
   border-radius: 4px;
   box-shadow: inset 0 0 1.25rem #9f744628, 0 3px 8px #0005;
   padding: clamp(1rem, 3vw, 1.75rem);
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
-html body[data-etp-shell] main .etp-source-paper :is(p, li, b, strong, small, span, figcaption, cite, blockquote, .document-excerpt) {
-  color: var(--source-ink) !important;
-}
-body[data-etp-shell] main .etp-source-paper :is(h3, h4, summary, .mk-source-label, .visual-label, strong:first-child) {
-  color: var(--source-title) !important;
-}
 body[data-etp-shell] main .etp-source-paper :is(h3, h4) {
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, "Times New Roman", serif !important;
   font-size: clamp(1.18rem, 2.1vw, 1.42rem);
   line-height: 1.25;
   letter-spacing: .015em;
@@ -49,7 +31,6 @@ body[data-etp-shell] main :is(ul, ol).etp-source-paper {
   padding-inline-start: clamp(2rem, 5vw, 2.75rem);
 }
 body[data-etp-shell] main .etp-source-paper a {
-  color: var(--source-link) !important;
   text-decoration: underline;
   text-underline-offset: .18em;
 }
@@ -59,4 +40,30 @@ body[data-etp-shell] main .etp-source-paper a:hover {
 body[data-etp-shell] main .etp-source-paper :is(a, summary):focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
+}
+
+/* Layered important declarations outrank the older unlayered theme overrides. */
+@layer curriculum-source-paper {
+  body[data-etp-shell] main .etp-source-paper {
+    color: var(--source-ink) !important;
+    background-color: #f0dfbb !important;
+    background-image:
+      radial-gradient(ellipse at 45% 38%, #fff3d5 0%, transparent 77%),
+      radial-gradient(ellipse at 95% 6%, #bf8a5438 0%, transparent 46%),
+      radial-gradient(ellipse at 5% 98%, #b8834e2b 0%, transparent 50%),
+      repeating-linear-gradient(103deg, #7252300a 0 1px, transparent 1px 5px) !important;
+    border-color: #997043 !important;
+  }
+  body[data-etp-shell] main .etp-source-paper :is(p, li, b, strong, small, span, figcaption, cite, blockquote) {
+    color: var(--source-ink) !important;
+  }
+  body[data-etp-shell] main .etp-source-paper :is(h3, h4, summary, .mk-source-label, .visual-label, strong:first-child) {
+    color: var(--source-title) !important;
+  }
+  body[data-etp-shell] main .etp-source-paper :is(h3, h4) {
+    font-family: "Palatino Linotype", "Book Antiqua", Palatino, "Times New Roman", serif !important;
+  }
+  body[data-etp-shell] main .etp-source-paper a {
+    color: var(--source-link) !important;
+  }
 }
