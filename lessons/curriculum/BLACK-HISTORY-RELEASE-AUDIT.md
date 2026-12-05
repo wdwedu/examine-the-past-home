@@ -217,3 +217,18 @@ AA4 lesson changes committed in place, preserving the eight-part lesson layout, 
 **Next highest-value build:** address the confirmed museum-flyer title/attribution in AA3.1 and provide a *repeatable browser test matrix* for both semesters (32 lesson route loads; alternating source cards and Sources lists; check scores and reset, timer start/pause/reset, keyboard focus and mobile; theme changes before/after deferred scripts). Afterward close link and standards issues one by one, not by rewriting all 32 lesson narratives.
 
 **Follow-up correction committed:** AA3.1's Smithsonian source B now uses the cataloged title *Flier for a Bar-B-Que sponsored by the Black Panthers* (NMAAHC object 2021.16.5), with production date still explicitly unconfirmed and a more answerable source-analysis question. Lesson commit: `7fda6d07ec119aa7017ff05cee963b3ae15cc5fd`. This resolves the generic title attribution issue, not live link availability.
+
+## Functional browser acceptance — December 5, 2026
+
+**Verified with a real browser:** GitHub Actions ran the Playwright Chromium suite `tests/black-history-functional.spec.mjs` against `https://examinethepast.com` with **36 tests passed and zero failed** in approximately 3.6 minutes. Successful run ID `47566028794`, commit `28275619dba5352b6477119d37dad561dd8bdd02`; the first setup attempt failed due to an undeclared browser-project flag and was corrected before the successful run. This is a real browser run, not a static HTML-only assertion.
+
+**Coverage:**
+- Both curriculum landing pages: tested the course content, 16 lesson destinations for each course, main links and start/end unit markers
+- All 32 individual lesson pages: validated eight section anchors, bottom navigation, two Guided Practice source-card elements, source-card aged beige background and dark body text from computed styles, and external links' new-tab and `noopener` attributes
+- All 32 lessons: filled each quiz with the correct answers, submitted, asserted actual `N of N correct` feedback, then reset and verified no selection or previous score remained
+- All 32 lessons: changed the timer to 15 seconds, started, paused, and reset; checked visible button/clock states
+- Two mobile Chromium samples (one from each semester): loaded at 390 × 844, checked overflow, CSS-styled source cards and keyboard-focus behavior; checked the computed dark source text after toggling an accessible `Lights On`/`Lights Off` control **if one was present**. A missing control is annotated for manual testing, so this test is not evidence that such a toggle was present and worked.
+
+**Still not proven:** every external publisher URL successfully opens and loads the correct record after clicking; accessibility across all lessons and screen readers; actual Lights On mode change if the control is not present; all lesson routes at multiple mobile sizes; comprehensive passage-to-question historical evidence audit. No school release designation should imply these checks have passed. The two course pages and 32 lessons now have an automated, repeatable browser regression suite, with `.github/workflows/black-history-functional-qa.yml` available in GitHub Actions.
+
+**Release outcome for functional behaviors tested:** PASS (36/36), with bounded coverage. This QA build involved no curriculum narrative changes or modifications to the shared paper-style assets.
