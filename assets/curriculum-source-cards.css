@@ -1,5 +1,7 @@
 /* Source paper stays legible when the site's theme changes. */
-body[data-etp-shell] main :is(.etp-source-paper, .g5-panel .etp-source-paper) {
+body[data-etp-shell] main .etp-source-paper,
+body[data-etp-shell] main .g5-panel .etp-source-paper:is(.g5-card, .g5-activity, details),
+body[data-etp-shell] main #discover .lesson-guided-lab .lesson-activity.etp-source-paper {
   --source-ink: #151310;
   --source-title: #173e2d;
   --source-link: #14284a;
