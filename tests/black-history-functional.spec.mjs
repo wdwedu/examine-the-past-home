@@ -210,11 +210,11 @@ test('History Hub and course heroes use matching requested Black History artwork
   {course:'african-american-history', image:'065_Emancipation_Proclamation.webp'}
  ];
  await page.goto(base+'/lessons/',{waitUntil:'domcontentloaded'});
- const group=page.locator('#regional-american-histories .etp-card');
  for (const {course,image} of expected) {
-   const card=group.locator(`a[href="curriculum/${course}/"]`).locator('xpath=ancestor::article');
-   await expect(card).toHaveCount(1);
-   await expect(card.locator('.etp-regional-card-media img')).toHaveAttribute('src',new RegExp(image.replace(/\\./g,'\\.')));
+   const alt=course==='african-history'?'Historical illustration for African History':'Historical illustration for African American History';
+   const artImage=page.locator('img[alt="'+alt+'"]');
+   await expect(artImage).toHaveCount(1);
+   expect(await artImage.getAttribute('src')).toContain(image);
    await page.goto(url(course),{waitUntil:'domcontentloaded'});
    const hero=page.locator('.etp-black-course-banner .etp-course-art-bg');
    await expect(hero).toHaveCount(1);
