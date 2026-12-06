@@ -48,6 +48,17 @@ test.describe('Black History semester landing pages', () => {
     test(`${course} displays all 16 lesson destinations and four unit panels`, async ({ page }) => {
       await page.goto(url(course), { waitUntil: 'domcontentloaded' });
       await expect(page.locator('main')).toBeVisible();
+      const unitArt = page.locator('details.etp-illustrated-unit');
+      await expect(unitArt).toHaveCount(4);
+      for (const unit of await unitArt.all()) {
+        const bg = await unit.evaluate(el => el.style.getPropertyValue('--etp-history-art'));
+        const imageUrl = bg.match(/url\\(['"]?(.*?)['"]?\\)/)?.[1];
+        expect(imageUrl, 'Every unit should reference timeline artwork').toBeTruthy();
+        const image = await page.request.get(new URL(imageUrl, base).href);
+        expect(image.ok(), 'Unit background image must load: '+imageUrl).toBeTruthy();
+        await unit.locator('summary').click();
+        await expect(unit).toHaveAttribute('open','');
+      }
       for (const slug of lessons) {
         const link = page.locator(`a[href$="/${slug}/"]`);
         await expect(link.first(), `Missing lesson link: ${slug}`).toBeAttached();
@@ -68,6 +79,14 @@ for (const [course, lessons] of Object.entries(courses)) {
       test(`${slug} — navigation, source paper, quiz and timer`, async ({ page }) => {
         await page.goto(url(course, slug), { waitUntil: 'domcontentloaded' });
         await expect(page.locator('main h1')).toBeVisible();
+        const lessonHero = page.locator('header.g5-hero.etp-illustrated-lesson');
+        await expect(lessonHero).toHaveCount(1);
+        const bg = await lessonHero.evaluate(el => el.style.getPropertyValue('--etp-history-art'));
+        const imageUrl = bg.match(/url\\(['"]?(.*?)['"]?\\)/)?.[1];
+        expect(imageUrl, 'Lesson must reference its historical artwork').toBeTruthy();
+        const image = await page.request.get(new URL(imageUrl, base).href);
+        expect(image.ok(), 'Lesson banner artwork must load: '+imageUrl).toBeTruthy();
+        await expect(lessonHero.locator('h1')).toBeVisible();
         for (const id of ['goals','prepare','discover','apply','quiz','closure','optional','sources']) {
           await expect(page.locator(`main section#${id}`), `Missing ${id}`).toHaveCount(1);
           await expect(page.locator(`.g5-jumps a[href="#${id}"]`)).toHaveCount(1);
