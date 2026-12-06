@@ -56,7 +56,7 @@ test.describe('Black History semester landing pages', () => {
         expect(imageUrl, 'Every unit should reference timeline artwork').toBeTruthy();
         const image = await page.request.get(new URL(imageUrl, base).href);
         expect(image.ok(), 'Unit background image must load: '+imageUrl).toBeTruthy();
-        await unit.locator('summary').click();
+        await unit.locator(':scope > summary').click();
         await expect(unit).toHaveAttribute('open','');
       }
       for (const slug of lessons) {
