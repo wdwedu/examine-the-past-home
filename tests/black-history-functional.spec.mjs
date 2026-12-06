@@ -203,3 +203,23 @@ test.describe('Expanded mobile and source-link opening', () => {
     });
   }
 });
+
+test('History Hub and course heroes use matching requested Black History artwork', async ({page}) => {
+ const expected = [
+  {course:'african-history', image:'ETP_Timeline_17_Ironworking_in_Africa.webp'},
+  {course:'african-american-history', image:'065_Emancipation_Proclamation.webp'}
+ ];
+ await page.goto(base+'/lessons/',{waitUntil:'domcontentloaded'});
+ const group=page.locator('#regional-american-histories .etp-card');
+ for (const {course,image} of expected) {
+   const card=group.locator(`a[href="curriculum/${course}/"]`).locator('xpath=ancestor::article');
+   await expect(card).toHaveCount(1);
+   await expect(card.locator('.etp-regional-card-media img')).toHaveAttribute('src',new RegExp(image.replace(/\\./g,'\\.')));
+   await page.goto(url(course),{waitUntil:'domcontentloaded'});
+   const hero=page.locator('.etp-black-course-banner .etp-course-art-bg');
+   await expect(hero).toHaveCount(1);
+   const art=await hero.evaluate(el=>getComputedStyle(el).backgroundImage);
+   expect(art).toContain(image);
+   await page.goto(base+'/lessons/',{waitUntil:'domcontentloaded'});
+ }
+});
