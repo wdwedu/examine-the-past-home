@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/black-history-functional-qa.yml'
       - 'tests/black-history-functional.spec.mjs'
+      - 'tests/black-history-launch-acceptance.spec.mjs'
       - 'tests/black-history-source-links.mjs'
 
 permissions:
@@ -23,14 +24,14 @@ jobs:
         with:
           node-version: '22'
       - name: Install Playwright test runner
-        run: npm install --no-save @playwright/test
+        run: npm install --no-save @playwright/test @axe-core/playwright
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
       - name: Run 32-lesson browser acceptance
         env:
           ETP_TEST_BASE: https://examinethepast.com
           CI: 'true'
-        run: npx playwright test tests/black-history-functional.spec.mjs --workers=4 --reporter=line
+        run: npx playwright test tests/black-history-functional.spec.mjs tests/black-history-launch-acceptance.spec.mjs --workers=4 --reporter=line
       - name: Audit original external historical sources
         if: always()
         run: node tests/black-history-source-links.mjs
