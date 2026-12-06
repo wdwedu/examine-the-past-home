@@ -164,3 +164,42 @@ test.describe('Mobile and reading-mode acceptance', () => {
     });
   }
 });
+
+test.describe('Expanded mobile and source-link opening', () => {
+  for (const course of Object.keys(courses)) {
+    for (const width of [320,390,768]) {
+      test(`${course} — ${width}px layout, focused source, and hero readability`, async ({ browser }) => {
+        const page = await browser.newPage({viewport:{width,height:820}});
+        await page.goto(url(course,courses[course][0]),{waitUntil:'domcontentloaded'});
+        const card=page.locator('#discover article.g5-card').first();
+        await expect(card).toHaveClass(/etp-source-paper/,{timeout:12000});
+        const h1=page.locator('header.g5-hero h1');
+        await expect(h1).toBeVisible();
+        const measurements=await page.evaluate(()=>({
+          overflow:document.documentElement.scrollWidth-innerWidth,
+          title:document.querySelector('header.g5-hero h1')?.getBoundingClientRect().width,
+          source:document.querySelector('#discover article.g5-card')?.getBoundingClientRect().width
+        }));
+        expect(measurements.overflow,'No substantial horizontal page overflow').toBeLessThanOrEqual(6);
+        expect(measurements.title).toBeGreaterThan(100);
+        expect(measurements.source).toBeGreaterThan(100);
+        await card.locator('a[href^="http"]').first().focus();
+        await expect(card.locator('a[href^="http"]').first()).toBeFocused();
+        await page.close();
+      });
+    }
+    test(`${course} — historical source opens separately from lesson`,async({page})=>{
+      await page.goto(url(course,courses[course][0]),{waitUntil:'domcontentloaded'});
+      const source=page.locator('#discover article.g5-card a[href^="http"]').first();
+      const href=await source.getAttribute('href');
+      expect(href).toMatch(/^https?:/);
+      const [popup]=await Promise.all([
+        page.waitForEvent('popup',{timeout:12000}),
+        source.click()
+      ]);
+      expect(popup).toBeTruthy();
+      expect(page.url()).toContain('/lessons/curriculum/'+course+'/');
+      await popup.close();
+    });
+  }
+});
