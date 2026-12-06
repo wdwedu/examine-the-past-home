@@ -1,0 +1,61 @@
+/* Black History semester unit and lesson artwork. Reuses existing timeline WebP files. */
+body.etp-curriculum .etp-unit.etp-illustrated-unit > summary,
+body.etp-curriculum .g5-hero.etp-illustrated-lesson {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  background-color:#091a16;
+}
+body.etp-curriculum .etp-unit.etp-illustrated-unit > summary::before,
+body.etp-curriculum .g5-hero.etp-illustrated-lesson::before {
+  content:"";
+  pointer-events:none;
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background-image:linear-gradient(90deg,#091b18 0%,#0a211dbd 43%,#091a16a6 70%,#07170faa 100%),var(--etp-history-art);
+  background-position:center, 80% center;
+  background-size:cover;
+  background-repeat:no-repeat;
+  opacity:.92;
+}
+body.etp-curriculum .etp-unit.etp-illustrated-unit > summary::after {
+  position:relative;
+}
+body.etp-curriculum .etp-unit.etp-illustrated-unit > summary {
+  min-height:76px;
+  transition:min-height .22s ease;
+}
+body.etp-curriculum .etp-unit.etp-illustrated-unit[open] > summary {
+  min-height:clamp(104px,12vw,144px);
+}
+body.etp-curriculum .etp-unit.etp-illustrated-unit > summary .etp-unit-title,
+body.etp-curriculum .etp-unit.etp-illustrated-unit > summary .etp-unit-count {
+  position:relative;
+  z-index:1;
+  text-shadow:0 1px 5px #000, 0 2px 12px #000e;
+}
+body.etp-curriculum .g5-hero.etp-illustrated-lesson {
+  min-height:clamp(190px,19vw,265px);
+}
+body.etp-curriculum .g5-hero.etp-illustrated-lesson::before {
+  background-image:linear-gradient(90deg,#091b18 0%,#0a211de0 36%,#091a16a1 68%,#07170f82 100%),var(--etp-history-art);
+  background-position:center, 80% center;
+}
+body.etp-curriculum .g5-hero.etp-illustrated-lesson > * {
+  position:relative;
+  z-index:1;
+  text-shadow:0 2px 12px #000e;
+}
+@media(max-width:640px){
+ body.etp-curriculum .etp-unit.etp-illustrated-unit[open] > summary {min-height:104px;}
+ body.etp-curriculum .g5-hero.etp-illustrated-lesson {min-height:175px;}
+ body.etp-curriculum .g5-hero.etp-illustrated-lesson::before,
+ body.etp-curriculum .etp-unit.etp-illustrated-unit > summary::before {
+  background-image:linear-gradient(90deg,#091b18 0%,#0a211de9 58%,#091a16c9 100%),var(--etp-history-art);
+  background-position:center,74% center;
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ body.etp-curriculum .etp-unit.etp-illustrated-unit > summary {transition:none;}
+}
