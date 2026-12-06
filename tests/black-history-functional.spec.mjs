@@ -52,7 +52,7 @@ test.describe('Black History semester landing pages', () => {
       await expect(unitArt).toHaveCount(4);
       for (const unit of await unitArt.all()) {
         const bg = await unit.evaluate(el => el.style.getPropertyValue('--etp-history-art'));
-        const imageUrl = bg.match(/url\\(['"]?(.*?)['"]?\\)/)?.[1];
+        const imageUrl = bg.match(/url\(['"]?(.*?)['"]?\)/)?.[1];
         expect(imageUrl, 'Every unit should reference timeline artwork').toBeTruthy();
         const image = await page.request.get(new URL(imageUrl, base).href);
         expect(image.ok(), 'Unit background image must load: '+imageUrl).toBeTruthy();
@@ -82,7 +82,7 @@ for (const [course, lessons] of Object.entries(courses)) {
         const lessonHero = page.locator('header.g5-hero.etp-illustrated-lesson');
         await expect(lessonHero).toHaveCount(1);
         const bg = await lessonHero.evaluate(el => el.style.getPropertyValue('--etp-history-art'));
-        const imageUrl = bg.match(/url\\(['"]?(.*?)['"]?\\)/)?.[1];
+        const imageUrl = bg.match(/url\(['"]?(.*?)['"]?\)/)?.[1];
         expect(imageUrl, 'Lesson must reference its historical artwork').toBeTruthy();
         const image = await page.request.get(new URL(imageUrl, base).href);
         expect(image.ok(), 'Lesson banner artwork must load: '+imageUrl).toBeTruthy();
