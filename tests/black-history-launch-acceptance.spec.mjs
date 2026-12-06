@@ -16,6 +16,8 @@ for(const [course,slugs] of Object.entries(samples)){
     const page=await context.newPage();
     await page.goto(`${base}/lessons/curriculum/${course}/${slug?slug+'/':''}`,{waitUntil:'domcontentloaded'});
     await expect(page.locator('main')).toBeVisible();
+    const backControl=page.locator('.etp-page-back');
+    await expect(backControl).toHaveAttribute('aria-label',/^Back\\b/,{timeout:12000});
     const headings=page.locator('main h1');
     await expect(headings.first()).toBeVisible();
     const overflow=await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth);
