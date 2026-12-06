@@ -12,7 +12,8 @@ for(const [course,slugs] of Object.entries(samples)){
  for(const slug of ['',...slugs]){
   for(const width of [390,1280]){
    test(`Release visual and accessibility: ${course}/${slug||'landing'} at ${width}px`,async({browser})=>{
-    const page=await browser.newPage({viewport:{width,height:900}});
+    const context=await browser.newContext({viewport:{width,height:900}});
+    const page=await context.newPage();
     await page.goto(`${base}/lessons/curriculum/${course}/${slug?slug+'/':''}`,{waitUntil:'domcontentloaded'});
     await expect(page.locator('main')).toBeVisible();
     const headings=page.locator('main h1');
@@ -44,7 +45,7 @@ for(const [course,slugs] of Object.entries(samples)){
     const failures=report.violations.filter(x=>['critical','serious'].includes(x.impact));
     expect(failures.map(v=>({id:v.id,impact:v.impact,help:v.help,targets:v.nodes.slice(0,3).map(n=>n.target)})),
       'No serious/critical automated WCAG violations').toEqual([]);
-    await page.close();
+    await context.close();
    });
   }
  }
