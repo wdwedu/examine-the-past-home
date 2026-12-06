@@ -5,6 +5,20 @@
    visible if catalog loading fails or JavaScript is disabled. */
 if(courseId==="hispanic-american-history" && page.querySelector('[data-etp-complete-lesson]')) return;
 const loadingLabel=page.querySelector(".etp-preview-label");
+/* Replace obsolete static authoring badge while the appropriate full lesson engine loads.
+   Genuine catalog-only previews are not modified and retain their status. */
+const authoredCourseIds=new Set(["grade-5-early-american-history","grade-6-ancient-world-history","grade-7-world-cultures-geography","grade-8-early-united-states-history","grade-9-united-states-history","grade-10-civics-government","grade-11-modern-world-history","grade-12-social-studies-electives"]);
+if(loadingLabel&&authoredCourseIds.has(courseId)&&!page.hasAttribute("data-lesson-outline")){
+ loadingLabel.textContent="Loading interactive lesson…";
+ const placeholderParagraphs=page.querySelectorAll(".etp-hero p,.etp-section p");
+ placeholderParagraphs.forEach(p=>{
+  const t=p.textContent||"";
+  if(/^(?:Planned historical inquiry on |Historical reading, evidence tasks,|Historical reading, evidence tasks, SVG|Interactive historical inquiry, video, activities,|Historical reading, maps, evidence|Interactive activities, historical reading)/i.test(t)||/this (?:instructional )?draft|draft is pending editorial review|will appear when JavaScript finishes loading|load in this lesson/i.test(t))p.hidden=true;
+ });
+ const placeholderHeadings=page.querySelectorAll(".etp-section h2");
+ placeholderHeadings.forEach(h=>{if(/^(?:Planned Inquiry|Lesson Preview)$/i.test(h.textContent.trim())){h.closest(".etp-section").hidden=true;}});
+}
+
 if(loadingLabel&&!page.hasAttribute("data-lesson-outline")){
  const rescue=()=>{const label=page.querySelector(".etp-preview-label");if(label&&!label.classList.contains("etp-load-error")){label.classList.add("etp-load-error");label.textContent="Interactive lesson could not finish loading. Refresh this page to retry.";}}
  const rescueTimer=setTimeout(rescue,15000);
