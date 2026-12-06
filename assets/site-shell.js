@@ -75,7 +75,7 @@ if(pagePath!==root&&pagePath!==root.replace(/\/$/,"")){
    [['All Games',u("games/")],['Black History Games',u("games/black-history/")]]:
    isLesson?[['History Hub',u("lessons/")],['Black History Courses',u("lessons/curriculum/black-history/")]]:
    [];
- pageNav.innerHTML='<button type="button" class="etp-page-back" aria-label="Go to previous page"><span aria-hidden="true">←</span> Back</button>'+
+ pageNav.innerHTML='<button type="button" class="etp-page-back" aria-label="Back to previous page"><span aria-hidden="true">←</span> Back</button>'+
   links.filter(([label,href])=>new URL(href,location.origin).pathname!==pagePath)
     .map(([label,href])=>'<a class="etp-page-nav-link" data-etp-transition="warp-tunnel" href="'+href+'">'+label+'</a>').join('');
  pageNav.querySelector(".etp-page-back").addEventListener("click",()=>{
