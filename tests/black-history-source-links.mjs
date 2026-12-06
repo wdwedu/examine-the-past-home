@@ -19,11 +19,11 @@ for (const course of courses) {
   if(guidedStart<0||guidedEnd<0||sourcesStart<0)throw Error('Missing required instructional/source sections: '+course+'/'+slug);
   const guided=src.slice(guidedStart,guidedEnd);
   const bibliography=src.slice(sourcesStart,src.indexOf('</section>',sourcesStart));
-  const references=[...bibliography.matchAll(/<a\\b[^>]*href="(https?:[^"]+)"[^>]*>/g)].map(m=>m[1]);
-  const cards=[...guided.matchAll(/<article\\b[^>]*class="[^"]*g5-card[^"]*"[^>]*>([\\s\\S]*?)<\\/article>/g)];
+  const references=[...bibliography.matchAll(/<a\b[^>]*href="(https?:[^"]+)"[^>]*>/g)].map(m=>m[1]);
+  const cards=[...guided.matchAll(/<article\b[^>]*class="[^"]*g5-card[^"]*"[^>]*>([\s\S]*?)<\/article>/g)];
   if(cards.length<2)mismatches.push({lesson:course+'/'+slug,reason:'Only '+cards.length+' evidence cards found'});
   for(const card of cards){
-   const url=card[1].match(/<a\\b[^>]*href="(https?:[^"]+)"[^>]*>/)?.[1];
+   const url=card[1].match(/<a\b[^>]*href="(https?:[^"]+)"[^>]*>/)?.[1];
    if(!url)continue;
    sourceCardsReviewed++;
    if(!references.includes(url))mismatches.push({lesson:course+'/'+slug,reason:'Evidence card not listed in Sources',url});
