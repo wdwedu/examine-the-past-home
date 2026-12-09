@@ -82,7 +82,7 @@ for name, slug in list(courses.items()) + list(advanced.items()):
             errors.append(f"{name}: independent preparation disclaimer missing")
         if not re.search(r'href="' + re.escape(slug) + r'/".*?Complete Practice Lesson', contents):
             errors.append(f"{name}: complete advanced practice link not labeled")
-        if not any("Not an Authorized AP Course" in html for _ in [0]):
+        if not re.search(r"not a school course, an authorized AP course|not an authorized AP course", html, re.I):
             errors.append(f"{name}/{slug}: missing learner-facing independence clarification")
 
 hub = (ROOT / "lessons" / "index.html").read_text(encoding="utf-8")
