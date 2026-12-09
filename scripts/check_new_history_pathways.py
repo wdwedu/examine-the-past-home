@@ -9,10 +9,10 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 courses = {
-    "native-american-history": "living-native-nations-and-sovereignty",
-    "latin-american-history": "independence-and-whose-freedom",
-    "asian-american-history": "immigration-laws-and-community-response",
-    "indian-american-history": "bhagat-singh-thind-and-citizenship",
+    "native-american-history": ["living-native-nations-and-sovereignty", "haudenosaunee-confederacy-and-diplomacy"],
+    "latin-american-history": ["independence-and-whose-freedom", "the-haitian-revolution-and-emancipation"],
+    "asian-american-history": ["immigration-laws-and-community-response", "chinese-exclusion-and-family-records"],
+    "indian-american-history": ["bhagat-singh-thind-and-citizenship", "ghadar-movement-and-transnational-organizing"],
 }
 advanced = {
     "ap-us-history-preparation": "writing-historical-arguments",
@@ -40,7 +40,7 @@ class Inspect(HTMLParser):
         if tag == "script" and "src" in a: self.scripts.append(a["src"])
         if tag == "a" and "href" in a: self.links.append(a["href"])
 
-for name, slug in list(courses.items()) + list(advanced.items()):
+for name, slug in [(name, slug) for name, slugs in courses.items() for slug in slugs] + list(advanced.items()):
     path = ROOT / "lessons" / "curriculum" / name / slug / "index.html"
     if not path.exists():
         errors.append(f"Missing complete lesson: {path.relative_to(ROOT)}")
@@ -98,5 +98,5 @@ if errors:
     for error in errors: print("FAIL", error)
     print(f"NEW HISTORY PATHWAY QA FAILED: {len(errors)} error(s)")
     sys.exit(1)
-print("PASS: 7 complete learning modules, 4 eight-unit semester maps, course navigation, quiz structures and AP independence labels")
+print("PASS: 11 complete learning modules, 4 eight-unit semester maps, course navigation, quiz structures and AP independence labels")
 print("LIMIT: Static file checks only. Deployed browser, scoring behavior, historical claims, screen readers, and external source URLs require separate QA.")
