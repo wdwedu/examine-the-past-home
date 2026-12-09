@@ -1,0 +1,27 @@
+name: New History Pathways QA
+on:
+  push:
+    paths:
+      - 'scripts/check_new_history_pathways.py'
+      - '.github/workflows/new-history-pathways-qa.yml'
+      - 'assets/etp-new-history-pathways-checks.js'
+      - 'lessons/curriculum/native-american-history/**'
+      - 'lessons/curriculum/latin-american-history/**'
+      - 'lessons/curriculum/asian-american-history/**'
+      - 'lessons/curriculum/indian-american-history/**'
+      - 'lessons/curriculum/ap-us-history-preparation/**'
+      - 'lessons/curriculum/ap-world-history-preparation/**'
+      - 'lessons/curriculum/ap-government-preparation/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify new history lessons, unit maps, paths and disclosures
+        run: python scripts/check_new_history_pathways.py
