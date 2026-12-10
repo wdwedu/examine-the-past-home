@@ -95,7 +95,7 @@ for course in courses:
             errors.append(f"{course}: unit {unit} markup missing")
             continue
         unit_text = overview_text[start:end]
-        if not re.search(r'<a[^>]+href="[^"]+/"[^>]*>[^<]*(?:Complete inquiry lesson|Open the complete)', unit_text):
+        if not re.search(r'<a[^>]+class="etp-action"[^>]+href="[^"]+/"', unit_text):
             errors.append(f"{course}: unit {unit} has no linked complete lesson")
 
 hub = (ROOT / "lessons" / "index.html").read_text(encoding="utf-8")
