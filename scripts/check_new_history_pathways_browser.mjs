@@ -57,6 +57,7 @@ try {
         const wrong = await radios.evaluateAll((nodes, correctValue) => nodes.map(n => n.value).find(v => v !== correctValue), correct);
         if (wrong !== undefined) {
           await first.locator(`input[value="${wrong}"]`).check();
+          await form.evaluate(el => { el.noValidate = true; });
           await form.locator('button[type="submit"]').click();
           assert.equal((await status.textContent()).includes("0 of"), true,
             `${route}: empty or incorrect submission awarded points`);
