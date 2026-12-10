@@ -9,10 +9,10 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 courses = {
-    "native-american-history": ["living-native-nations-and-sovereignty", "haudenosaunee-confederacy-and-diplomacy", "clan-mothers-and-haudenosaunee-leadership", "cherokee-removal-treaty-and-protest", "boarding-schools-language-and-resilience", "zitkala-sa-citizenship-and-the-vote"],
-    "latin-american-history": ["independence-and-whose-freedom", "the-haitian-revolution-and-emancipation", "brazil-independence-and-the-long-road-to-abolition", "tenochtitlan-and-indigenous-accounts-of-conquest", "the-great-inka-road-and-andean-communities", "mexican-muralism-and-public-memory"],
-    "asian-american-history": ["immigration-laws-and-community-response", "chinese-exclusion-and-family-records", "executive-order-9066-and-japanese-american-incarceration", "larry-itliong-and-the-delano-grape-strike", "vietnamese-refugee-journeys-and-community-memory", "filipino-world-war-ii-veterans-and-recognition"],
-    "indian-american-history": ["bhagat-singh-thind-and-citizenship", "ghadar-movement-and-transnational-organizing", "dalip-singh-saund-and-congressional-representation", "the-1965-immigration-law-and-family-networks", "punjabi-mexican-families-and-early-california", "h-gobind-khorana-and-scientific-collaboration"],
+    "native-american-history": ["living-native-nations-and-sovereignty", "haudenosaunee-confederacy-and-diplomacy", "clan-mothers-and-haudenosaunee-leadership", "cherokee-removal-treaty-and-protest", "boarding-schools-language-and-resilience", "zitkala-sa-citizenship-and-the-vote", "navajo-code-talkers-and-language-sovereignty"],
+    "latin-american-history": ["independence-and-whose-freedom", "the-haitian-revolution-and-emancipation", "brazil-independence-and-the-long-road-to-abolition", "tenochtitlan-and-indigenous-accounts-of-conquest", "the-great-inka-road-and-andean-communities", "mexican-muralism-and-public-memory", "panama-canal-west-indian-workers-and-the-gold-silver-rolls"],
+    "asian-american-history": ["immigration-laws-and-community-response", "chinese-exclusion-and-family-records", "executive-order-9066-and-japanese-american-incarceration", "larry-itliong-and-the-delano-grape-strike", "vietnamese-refugee-journeys-and-community-memory", "filipino-world-war-ii-veterans-and-recognition", "vincent-chin-and-asian-american-civil-rights-organizing"],
+    "indian-american-history": ["bhagat-singh-thind-and-citizenship", "ghadar-movement-and-transnational-organizing", "dalip-singh-saund-and-congressional-representation", "the-1965-immigration-law-and-family-networks", "punjabi-mexican-families-and-early-california", "h-gobind-khorana-and-scientific-collaboration", "stockton-gurdwara-and-early-community-organizing"],
 }
 advanced = {
     "ap-us-history-preparation": "writing-historical-arguments",
@@ -98,5 +98,5 @@ if errors:
     for error in errors: print("FAIL", error)
     print(f"NEW HISTORY PATHWAY QA FAILED: {len(errors)} error(s)")
     sys.exit(1)
-print("PASS: 27 complete learning modules, 4 eight-unit semester maps, course navigation, quiz structures and AP independence labels")
+print("PASS: 31 complete learning modules, 4 eight-unit semester maps, course navigation, quiz structures and AP independence labels")
 print("LIMIT: Static file checks only. Deployed browser, scoring behavior, historical claims, screen readers, and external source URLs require separate QA.")
