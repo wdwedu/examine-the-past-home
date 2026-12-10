@@ -85,6 +85,19 @@ for name, slug in [(name, slug) for name, slugs in courses.items() for slug in s
         if not re.search(r"not a school course, an authorized AP course|not an authorized AP course", html, re.I):
             errors.append(f"{name}/{slug}: missing learner-facing independence clarification")
 
+# Guard against returning to a sparse two-semester map: every unit now has a real lesson.
+for course in courses:
+    overview_text = (ROOT / "lessons" / "curriculum" / course / "index.html").read_text(encoding="utf-8")
+    for unit in range(1, 9):
+        start = overview_text.find(f"<summary>{unit}.")
+        end = overview_text.find("</details>", start) if start >= 0 else -1
+        if start < 0 or end < 0:
+            errors.append(f"{course}: unit {unit} markup missing")
+            continue
+        unit_text = overview_text[start:end]
+        if not re.search(r'<a[^>]+href="[^"]+/"[^>]*>[^<]*(?:Complete inquiry lesson|Open the complete)', unit_text):
+            errors.append(f"{course}: unit {unit} has no linked complete lesson")
+
 hub = (ROOT / "lessons" / "index.html").read_text(encoding="utf-8")
 for name in courses:
     if f"curriculum/{name}/" not in hub:
