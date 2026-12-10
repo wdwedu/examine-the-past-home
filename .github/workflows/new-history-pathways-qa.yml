@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'scripts/check_new_history_pathways.py'
+      - 'scripts/check_new_history_pathways_browser.mjs'
       - '.github/workflows/new-history-pathways-qa.yml'
       - 'assets/etp-new-history-pathways-checks.js'
       - 'lessons/curriculum/native-american-history/**'
@@ -25,3 +26,23 @@ jobs:
           python-version: '3.12'
       - name: Verify new history lessons, unit maps, paths and disclosures
         run: python scripts/check_new_history_pathways.py
+  browser-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Chromium Playwright test runner
+        run: npm install --no-save playwright@1.56.1
+      - name: Test all new curricula in desktop and mobile Chromium
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/history-pathways-site.log 2>&1 &
+          for i in $(seq 1 15); do
+            if curl --fail --silent http://127.0.0.1:8765/ >/dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/check_new_history_pathways_browser.mjs
