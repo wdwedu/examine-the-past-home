@@ -98,6 +98,28 @@ for course in courses:
         if not re.search(r'<a[^>]+class="etp-action"[^>]+href="[^"]+/"', unit_text):
             errors.append(f"{course}: unit {unit} has no linked complete lesson")
 
+# Check original formative unit checkpoints separately from full eight-section lessons.
+for course in courses:
+    checkpoint = ROOT / "lessons" / "curriculum" / course / "unit-1-evidence-check" / "index.html"
+    if not checkpoint.exists():
+        errors.append(f"{course}: missing Unit 1 evidence checkpoint")
+        continue
+    checkpoint_html = checkpoint.read_text(encoding="utf-8")
+    parsed = Inspect()
+    parsed.feed(checkpoint_html)
+    if parsed.forms != 1 or parsed.fields != 7:
+        errors.append(f"{course}: Unit 1 checkpoint must have seven scoreable questions")
+    for section in ("research", "self-check", "writing", "project", "reflection"):
+        if section not in parsed.ids:
+            errors.append(f"{course}: Unit 1 checkpoint missing {section}")
+    if not any("etp-new-history-pathways-checks.js" in x for x in parsed.scripts):
+        errors.append(f"{course}: Unit 1 checkpoint missing assessment engine")
+    overview = (ROOT / "lessons" / "curriculum" / course / "index.html").read_text(encoding="utf-8")
+    start = overview.find("<summary>1.")
+    end = overview.find("</details>", start)
+    if start < 0 or end < 0 or 'href="unit-1-evidence-check/"' not in overview[start:end]:
+        errors.append(f"{course}: Unit 1 checkpoint not linked from its unit")
+
 hub = (ROOT / "lessons" / "index.html").read_text(encoding="utf-8")
 for name in courses:
     if f"curriculum/{name}/" not in hub:
