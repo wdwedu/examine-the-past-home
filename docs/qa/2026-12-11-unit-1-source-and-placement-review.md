@@ -28,3 +28,10 @@ Twelve new lessons currently use a mixture of item-specific links and collection
 
 ## Structural validation (December 11, 2026)
 Read all twelve new lesson files on the branch and checked that (a) their curriculum overview contains a matching lesson link, (b) all eight required instructional sections exist, (c) interactive answer-check hooks and feedback targets exist, (d) reset control exists, (e) the shared site shell is loaded, and (f) at least two external source links are present. **12 of 12 passed these structural checks.** These are source-code checks, **not browser execution**, mobile device checks, or historical-source verification.
+
+
+## Follow-up release QA: dedicated Unit 1 browser test
+
+**GitHub Actions completed successfully:** https://github.com/wdwedu/examine-the-past-home/actions/runs/48892861429 (run on commit `9b31a5f85ddead624915afa41da8ae71c197085e`). New workflow `.github/workflows/four-curricula-unit1-qa.yml` exercises all **16** Unit 1 lesson pages in Chromium at desktop (1280×800) and mobile-sized (390×844) viewports and navigates to all four formative checkpoint routes (32 lesson-viewports, 8 checkpoint-route checks). It checks score results, wrong-answer feedback and resets in the lessons; checkpoints are route and structure checked, not fully re-scored by this dedicated suite.
+
+**Status:** Source corrections and added treaty case-study documentation were committed subsequently to this successful run. The browser test script covers the modified treaty page, but a new completed run on the latest commit is required to claim fully current-head automated verification. Browser QA is not actual iOS Safari, VoiceOver/NVDA, expert historical review, or licensing clearance. Source-to-claim ledger: `docs/qa/2026-12-11-unit-1-source-provenance-ledger.md`.
