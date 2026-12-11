@@ -84,3 +84,10 @@ They are **not** final end-of-unit summative exams. A finalized summative must c
 
 ## Next development priorities
 Start by raising each course's Unit 1 toward its four-lesson minimum with new focused readings and exercises, while keeping the Unit 1 checkpoints as practice. Then address the other units using the above coverage ledger. Preserve the ten earlier developed curricula without rebuilding them.
+
+
+## December 11, 2026 — Unit 1 expansion build (draft PR #2)
+
+New instructional pages authored and linked: **12** (three each in Native American, Latin American, Asian American, and Indian American history). Previously linked lesson count was 39; new total of linked lessons is **51**, against the provisional floor of 128, leaving **77** additional lessons by simple count. Each Unit 1 overview now links four lesson pages including its prior entry, plus the existing formative evidence checkpoint.
+
+**Important qualifications:** four linked pages does not automatically mean four correctly placed Unit 1 lessons. Earlier course links to the Latin American independence lesson and Indian American Thind citizenship lesson are mismatched to the Unit 1 topic and require relocation or replacement. Source collection URLs in the 12 new pages are research entry points; individual dated artifacts and quotations require editor verification. Tests and cross-browser / screen-reader checks are not yet complete. Draft PR: https://github.com/wdwedu/examine-the-past-home/pull/2 . Do not mark Unit 1 or any course commercial-release ready on this count alone.
