@@ -25,3 +25,6 @@ Twelve new lessons currently use a mixture of item-specific links and collection
 - New lesson formative feedback/reset logic requires browser and keyboard testing.
 - Accessibility, mobile Safari, screen-reader behavior, image rights and full historical source provenance are not yet release-certified.
 - Next production task: close source gaps and create one genuinely on-topic fourth lesson for each of the three Unit 1s with only three lessons, before expanding Unit 2.
+
+## Structural validation (December 11, 2026)
+Read all twelve new lesson files on the branch and checked that (a) their curriculum overview contains a matching lesson link, (b) all eight required instructional sections exist, (c) interactive answer-check hooks and feedback targets exist, (d) reset control exists, (e) the shared site shell is loaded, and (f) at least two external source links are present. **12 of 12 passed these structural checks.** These are source-code checks, **not browser execution**, mobile device checks, or historical-source verification.
