@@ -1,6 +1,6 @@
 # Examine the Past: Unit 1 source provenance ledger (December 11, 2026)
 
-**Scope:** 16 on-topic Unit 1 lessons across four curricula (four each). Includes 13 new pages in this PR? Actually three new lessons per course (12) plus three additional newly written pages (15), and one prior Native lesson (16). **A link to a collection is NOT a fully verified primary-source citation.** This ledger tracks evidence honestly and explicitly.
+**Scope:** 16 on-topic Unit 1 lessons across four curricula (four each). Includes 15 newly authored Unit 1 lessons (12 from the earlier expansion and 3 from this completion build), plus one previously authored Native American Unit 1 lesson, for 16 on-topic linked lessons overall. **A link to a collection is NOT a fully verified primary-source citation.** This ledger tracks evidence honestly and explicitly.
 
 ## Historical sources and claims in 12 original expansion lessons
 
@@ -101,3 +101,9 @@
 - All fifteen newly authored lessons now expose at least one named, typed, dated-or-explicitly-undated record, or a clearly marked institutional research guide, and a limitation statement. That is **documentation**, not 100% artifact-level historical verification.
 - Finish source-to-claim matching and original artifact selection for broad source guides; check accessibility, mobile Safari, keyboard navigation, essay rubrics and browser scoring in deployed preview; check source licensing before commercial release.
 - An archival description is not an original document. A later transcription is not necessarily verbatim. Do not claim these lessons are source-certified or ready for commercial publication until these checks pass.
+
+## Structural validation for this build
+- Checked course-map links, all eight mandatory sections, source sections and shared site-shell inclusion across the **16** Unit 1 lessons.
+- **16/16 pass structural presence checks.** The earlier Native American lesson uses shared `etp-new-history-pathways-checks.js` with `Check my answers` and `Reset` buttons instead of the inline answer-checker of the 15 new lessons; both implementations are counted correctly.
+- Historical claim/source provenance is **partially verified**, not complete: broad collection pages remain in the source ledger. Structural review is not an execution test; desktop/mobile browser, screen reader and actual answer-reset behavior have **not** been run in this build.
+- Do not publish or claim ready for sale before detailed item-level verification and live functionality checks.
