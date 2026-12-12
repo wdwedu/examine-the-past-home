@@ -1,0 +1,48 @@
+import assert from 'node:assert/strict';
+import { chromium } from 'playwright';
+import { mkdirSync } from 'node:fs';
+const origin=process.env.ETP_TEST_URL||'http://127.0.0.1:8765/';
+const courses=[['Native American History','native-american-history'],['Latin American History','latin-american-history'],['Asian American History','asian-american-history'],['Indian American History','indian-american-history']];
+const dir='qa-artifacts/history-hub';
+mkdirSync(dir,{recursive:true});
+const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
+try{
+ for(const vp of [{name:'mobile',width:390,height:844},{name:'desktop',width:1366,height:768}]){
+  const page=await browser.newPage({viewport:vp,reducedMotion:'reduce'});
+  const errs=[];page.on('pageerror',e=>errs.push(e.message));
+  const res=await page.goto(new URL('lessons/',origin).href,{waitUntil:'load'});
+  assert.ok(res?.ok(),'History Hub missing');
+  assert.equal(await page.locator('article.etp-card').count(),23,'card total');
+  const images=page.locator('article.etp-card .etp-card-media img');
+  assert.equal(await images.count(),23,'card images');
+  const data=await images.evaluateAll(async els=>{
+    await Promise.all(els.map(async img=>{img.loading='eager';try{await img.decode()}catch{}}));
+    return els.map(im=>({src:im.getAttribute('src'),w:im.naturalWidth,h:im.naturalHeight}));
+  });
+  for(const im of data)assert.ok(im.w>=100&&im.h>=100,'image broken or too small '+im.src);
+  const widths=await page.evaluate(()=>[document.documentElement.scrollWidth,document.documentElement.clientWidth]);
+  assert.ok(widths[0]<=widths[1]+3,'horizontal overflow '+vp.name+': '+widths.join(','));
+  assert.equal(await page.locator('#new-history-inquiry-samples').count(),0,'old announcement returned');
+  for(const [name,slug] of courses){
+    const card=page.locator('#regional-american-histories article.etp-card').filter({has:page.locator('h2',{hasText:name})}).filter({has:page.locator('a[href="curriculum/'+slug+'/"]')});
+    assert.equal(await card.count(),1,'missing active card '+name);
+    const detail=card.locator('details');assert.equal(await detail.count(),1,'no unit dropdown '+name);
+    await detail.locator('summary').click();
+    assert.equal(await detail.locator('li').count(),8,'missing unit titles '+name);
+    assert.ok(await detail.evaluate(e=>e.open),'dropdown failed to open '+name);
+    await detail.locator('summary').click();
+    assert.ok(!await detail.evaluate(e=>e.open),'dropdown failed to close '+name);
+    const target=await page.request.get(new URL('lessons/curriculum/'+slug+'/',origin).href);
+    assert.ok(target.ok(),'course target failed '+name+': '+target.status());
+  }
+  const layers=await page.locator('#regional-american-histories article.etp-card').first().evaluate(el=>[getComputedStyle(el.querySelector('.etp-card-media')).zIndex,getComputedStyle(el.querySelector('.etp-card-content')).zIndex]);
+  assert.ok(Number(layers[1])>Number(layers[0]),'image overlays text');
+  assert.equal(errs.length,0,'page script errors: '+errs.join(';'));
+  await page.locator('#regional-american-histories').screenshot({path:dir+'/regional-'+vp.name+'.png',animations:'disabled'});
+  await page.locator('#traditional-electives').screenshot({path:dir+'/electives-'+vp.name+'.png',animations:'disabled'});
+  await page.close();
+  console.log('PASS '+vp.name+': 23 decoded card images; four unit dropdowns; four course URLs; no overflow.');
+ }
+ console.log('PASS all 23 image-backed cards at desktop and mobile-sized Chromium viewports. Screenshots archived.');
+ console.log('Scope limitation: this does not test real iOS Safari or screen readers.');
+}finally{await browser.close();}
