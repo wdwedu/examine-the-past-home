@@ -62,9 +62,9 @@ try{
     assert.ok(await dropdown.count(),'No course unit dropdown '+slug);
     const bg=await dropdown.evaluate(el=>getComputedStyle(el).backgroundImage);
     assert.ok(bg.includes('gradient')&&!bg.includes('url('),'Unit dropdown needs gradient only '+slug+': '+bg);
-    await dropdown.locator('summary').click();
+    await dropdown.locator('summary').first().click();
     assert.ok(await dropdown.evaluate(el=>el.open),'Unit summary not expandable '+slug);
-    await dropdown.locator('summary').click();
+    await dropdown.locator('summary').first().click();
     assert.ok(!await dropdown.evaluate(el=>el.open),'Unit summary not collapsible '+slug);
     await banner.screenshot({path:dir+'/hero-'+slug+'-'+vp.name+'.png',animations:'disabled'});
   }
