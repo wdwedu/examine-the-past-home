@@ -40,9 +40,37 @@ try{
   assert.equal(errs.length,0,'page script errors: '+errs.join(';'));
   await page.locator('#regional-american-histories').screenshot({path:dir+'/regional-'+vp.name+'.png',animations:'disabled'});
   await page.locator('#traditional-electives').screenshot({path:dir+'/electives-'+vp.name+'.png',animations:'disabled'});
+  // Course artwork check: overview heroes must render and lesson-unit dropdowns stay gradient-only.
+  const heroSlugs=['native-american-history','indigenous-histories-of-the-americas','asian-history','african-history'];
+  for(const slug of heroSlugs){
+    const courseRes=await page.goto(new URL('lessons/curriculum/'+slug+'/',origin).href,{waitUntil:'load'});
+    assert.ok(courseRes?.ok(),'Course overview HTTP failure '+slug);
+    const banner=page.locator('header.etp-course-banner');
+    assert.equal(await banner.count(),1,'Course hero missing '+slug);
+    if(slug==='african-history'){
+      const bg=await page.locator('.etp-course-art-bg').evaluate(el=>getComputedStyle(el).backgroundImage);
+      assert.ok(bg.includes('20261214-'+slug+'.webp'),'African hero image failed to apply');
+    }else{
+      const img=banner.locator('figure.etp-course-hero-art img');
+      assert.equal(await img.count(),1,'Course image element missing '+slug);
+      await img.evaluate(async e=>{e.loading='eager';await e.decode()});
+      assert.ok(await img.evaluate(e=>e.naturalWidth>=500),'Hero image not decoded '+slug);
+      const layer=await banner.evaluate(el=>[getComputedStyle(el.querySelector('figure')).zIndex,getComputedStyle(el.querySelector('.etp-course-intro')).zIndex]);
+      assert.ok(Number(layer[1])>Number(layer[0]),'Hero image obscures title '+slug);
+    }
+    const dropdown=page.locator('details.etp-unit').first();
+    assert.ok(await dropdown.count(),'No course unit dropdown '+slug);
+    const bg=await dropdown.evaluate(el=>getComputedStyle(el).backgroundImage);
+    assert.ok(bg.includes('gradient')&&!bg.includes('url('),'Unit dropdown needs gradient only '+slug+': '+bg);
+    await dropdown.locator('summary').click();
+    assert.ok(await dropdown.evaluate(el=>el.open),'Unit summary not expandable '+slug);
+    await dropdown.locator('summary').click();
+    assert.ok(!await dropdown.evaluate(el=>el.open),'Unit summary not collapsible '+slug);
+    await banner.screenshot({path:dir+'/hero-'+slug+'-'+vp.name+'.png',animations:'disabled'});
+  }
   await page.close();
   console.log('PASS '+vp.name+': 23 decoded card images; four unit dropdowns; four course URLs; no overflow.');
  }
- console.log('PASS all 23 image-backed cards at desktop and mobile-sized Chromium viewports. Screenshots archived.');
+ console.log('PASS all 23 image-backed cards, plus 4 course banners and gradient-only unit panels at two Chromium viewport sizes. Screenshots archived.');
  console.log('Scope limitation: this does not test real iOS Safari or screen readers.');
 }finally{await browser.close();}
