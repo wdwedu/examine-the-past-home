@@ -13,7 +13,8 @@ Updated `scripts/check_four_curricula_unit1_browser.mjs` to assert for every les
 1. Links inside Guided Practice, Sources and provenance sections have an allowed URL form and useful visible link text.
 2. New-window links in those evidence areas have `rel=noopener noreferrer`.
 3. Keyboard Tab advances from the assessment's Check button to Reset, so both are reachable in predictable sequence.
-These are **automated test additions**, not yet a passed run on the new test-script commit. If a failure appears, inspect it and correct either actual markup accessibility or test assumptions before merging.
+These are **automated test additions**, not yet a passed run on the new test-script commit.
+4. Four formative Unit 1 checkpoint routes now receive actual correct-answer submission and reset checks at desktop and mobile-sized Chromium viewports (previously only route/form presence was checked). This is formative assessment QA and does not turn the checkpoints into final summative exams. If a failure appears, inspect it and correct either actual markup accessibility or test assumptions before merging.
 
 ## Remaining release gates — cannot yet certify commercial launch
 - New script requires a passing Actions run at its current HEAD; programmatic keyboard Tab is a smoke check, not full screen-reader or accessible interaction assessment.
