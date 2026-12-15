@@ -119,9 +119,19 @@ try {
       const response=await page.goto(new URL(cp,base).href,{waitUntil:"domcontentloaded"});
       assert.ok(response?.ok(),`${cp}: checkpoint missing`);
       assert.equal(await page.locator("form.etp-new-check [data-answer]").count(),7,`${cp}: checkpoint form`);
+      const checkpointForm=page.locator("form.etp-new-check");
+      for(const item of await checkpointForm.locator("[data-answer]").all()){
+        const answer=await item.getAttribute("data-answer");
+        if(await item.locator("select").count()) await item.locator("select").selectOption(answer);
+        else await item.locator(`input[type="radio"][value="${answer}"]`).check();
+      }
+      await checkpointForm.locator('button[type="submit"]').click();
+      assert.ok((await checkpointForm.locator(".etp-result").innerText()).includes("7 of 7 correct"), `${cp}: checkpoint answer key`);
+      await checkpointForm.locator('button[type="reset"]').click();
+      assert.equal((await checkpointForm.locator(".etp-result").innerText()).trim(),"", `${cp}: checkpoint reset`);
     }
     await page.close();
   }
-  console.log(`PASS ${checked} lesson-viewports and 8 checkpoint route checks; scoring, wrong-answer feedback and resets in Chromium.`);
+  console.log(`PASS ${checked} lesson-viewports and 8 checkpoint answer-key/reset checks; scoring, wrong-answer feedback and resets in Chromium.`);
   console.log("Limits: does not certify historical source authenticity, content depth, assistive tech, mobile Safari or commercial readiness.");
 }finally{await browser.close();}
