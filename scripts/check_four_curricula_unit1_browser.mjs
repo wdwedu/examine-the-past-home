@@ -56,6 +56,18 @@ try {
         for(const section of ["goals","introduction","guided","independent","assessment","closure","extensions","sources"]){
           assert.equal(await page.locator(`#${section}`).count(),1,`${route}: missing ${section}`);
         }
+        // Static link hygiene in the displayed evidence sections: useful names and safe destinations.
+        const evidenceLinks=page.locator("#guided a[href], #sources a[href], .etp-source-provenance a[href]");
+        for(const anchor of await evidenceLinks.all()){
+          const href=await anchor.getAttribute("href");
+          const name=(await anchor.innerText()).trim();
+          assert.ok(href && (/^https?:\/\//i.test(href) || href.startsWith("../") || href.startsWith("#")), `${route}: unexpected evidence link destination ${href}`);
+          assert.ok(name.length>2, `${route}: evidence link missing descriptive text ${href}`);
+          if((await anchor.getAttribute("target"))==="_blank"){
+            const rel=((await anchor.getAttribute("rel"))||"").split(/\s+/);
+            assert.ok(rel.includes("noopener") && rel.includes("noreferrer"), `${route}: new-tab evidence link missing rel protections`);
+          }
+        }
         const form=page.locator("form").first();
         if (slug==="living-native-nations-and-sovereignty"){
           const items=form.locator("[data-answer]");
@@ -96,6 +108,11 @@ try {
           await page.locator("#check-answers").click();
           assert.ok((await form.locator('[data-feedback=q1]').innerText()).includes("Review"),`${route}: wrong feedback failed`);
         }
+        // Keyboard reachability: checking answers must move by Tab to the reset control.
+        const checkButton=form.locator("button").first();
+        await checkButton.focus();
+        await page.keyboard.press("Tab");
+        assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute("type")), "reset", `${route}: keyboard cannot reach reset control from answer checker`);
         checked++;
       }
       const cp=`lessons/curriculum/${course}/unit-1-evidence-check/`;
