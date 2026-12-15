@@ -138,7 +138,7 @@ try {
       }
       const firstItem=checkpointItems.first();
       const correctFirst=await firstItem.getAttribute("data-answer");
-      const incorrectFirst=firstItem.locator('input[type="radio"]').filter({visible:true});
+      const incorrectFirst=firstItem.locator('input[type="radio"]');
       const candidateValues=await incorrectFirst.evaluateAll(nodes=>nodes.map(n=>n.value));
       const wrongValue=candidateValues.find(value=>value!==correctFirst);
       assert.ok(wrongValue!==undefined, `${cp}: no wrong-answer option for regression test`);
