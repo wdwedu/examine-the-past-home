@@ -129,9 +129,28 @@ try {
       assert.ok((await checkpointForm.locator(".etp-result").innerText()).includes("7 of 7 correct"), `${cp}: checkpoint answer key`);
       await checkpointForm.locator('button[type="reset"]').click();
       assert.equal((await checkpointForm.locator(".etp-result").innerText()).trim(),"", `${cp}: checkpoint reset`);
+      // Verify an incorrect yet complete submission returns a reduced score and review feedback.
+      const checkpointItems=checkpointForm.locator("[data-answer]");
+      for(const item of await checkpointItems.all()){
+        const answer=await item.getAttribute("data-answer");
+        if(await item.locator("select").count()) await item.locator("select").selectOption(answer);
+        else await item.locator(`input[type="radio"][value="${answer}"]`).check();
+      }
+      const firstItem=checkpointItems.first();
+      const correctFirst=await firstItem.getAttribute("data-answer");
+      const incorrectFirst=firstItem.locator('input[type="radio"]').filter({visible:true});
+      const candidateValues=await incorrectFirst.evaluateAll(nodes=>nodes.map(n=>n.value));
+      const wrongValue=candidateValues.find(value=>value!==correctFirst);
+      assert.ok(wrongValue!==undefined, `${cp}: no wrong-answer option for regression test`);
+      await firstItem.locator(`input[type="radio"][value="${wrongValue}"]`).check();
+      await checkpointForm.locator('button[type="submit"]').click();
+      assert.ok((await checkpointForm.locator(".etp-result").innerText()).includes("6 of 7 correct"), `${cp}: incorrect checkpoint score not calculated`);
+      assert.ok((await firstItem.locator(".etp-feedback").innerText()).includes("Review:"), `${cp}: incorrect checkpoint feedback not shown`);
+      await checkpointForm.locator('button[type="reset"]').click();
+      assert.equal((await checkpointForm.locator(".etp-result").innerText()).trim(),"", `${cp}: incorrect attempt reset`);
     }
     await page.close();
   }
-  console.log(`PASS ${checked} lesson-viewports and 8 checkpoint answer-key/reset checks; scoring, wrong-answer feedback and resets in Chromium.`);
+  console.log(`PASS ${checked} lesson-viewports and 8 checkpoint correct/incorrect scoring and reset checks; scoring, wrong-answer feedback and resets in Chromium.`);
   console.log("Limits: does not certify historical source authenticity, content depth, assistive tech, mobile Safari or commercial readiness.");
 }finally{await browser.close();}
