@@ -21,7 +21,7 @@ This build branched from the source-verification PR #9 head **902afa1e**. It doe
 
 ## Automated test added
 - `scripts/check_four_curricula_unit2_browser.mjs`: 4 new lessons × desktop/mobile Chromium, tests Unit 2 course-map links, all eight lesson sections, named external evidence links, main headings, form labeling, 4/4 correct scoring, reset, incorrect feedback and keyboard Tab to reset.
-- `.github/workflows/four-curricula-unit2-qa.yml`: Playwright Chromium CI for relevant changes and PRs. **Execution status must be checked in GitHub Actions; creation alone is not evidence of pass.**
+- `.github/workflows/four-curricula-unit2-qa.yml`: Playwright Chromium CI for relevant changes and PRs. **Verified success:** New Unit 2 workflow run https://github.com/wdwedu/examine-the-past-home/actions/runs/49780462982 completed successfully at commit `6d1bdc5412bfa1c00f8b465dd3ecb961f0e5001c`. Job logs state: `PASS 8 new Unit 2 lesson-viewports; maps, sections, evidence links, labels, scoring, feedback, reset and tab order.` The tested lesson and course-map files were all committed before that script/workflow commit. This is not a human historian or rights clearance.
 
 ## Release gates
 - Named primary catalog sources and museum/institution teaching resources linked; underlying images/audio are **not** copied or embedded. Source-record licensing and external-link uptime are not proven by browser tests.
