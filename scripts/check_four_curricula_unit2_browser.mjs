@@ -4,17 +4,18 @@ import { chromium } from "playwright";
 /** Source-specific Unit 2 inquiry smoke checks. Browser behavior, not historian/rights certification. */
 const base = new URL(process.env.ETP_TEST_URL || "http://127.0.0.1:8765/");
 const lessons = {
-  "native-american-history": "two-row-wampum-and-diplomatic-memory",
-  "latin-american-history": "inka-khipu-and-recordkeeping",
-  "asian-american-history": "railroad-camp-archaeology-and-worker-memory",
-  "indian-american-history": "sowan-singh-and-the-1913-arrival-investigations",
+  "native-american-history": ["two-row-wampum-and-diplomatic-memory","haudenosaunee-language-revitalization-and-community-knowledge"],
+  "latin-american-history": ["inka-khipu-and-recordkeeping","mesoamerican-ballgame-and-archaeological-evidence"],
+  "asian-american-history": ["railroad-camp-archaeology-and-worker-memory","chinese-merchants-and-the-butte-boycott"],
+  "indian-american-history": ["sowan-singh-and-the-1913-arrival-investigations","stockton-gurdwara-and-early-indian-community-life"],
 };
 const browser=await chromium.launch({headless:true,args:["--no-sandbox"]});
 let checks=0;
 try {
   for(const viewport of [{width:1280,height:800},{width:390,height:844}]){
     const page=await browser.newPage({viewport,reducedMotion:"reduce"});
-    for(const [course,slug] of Object.entries(lessons)){
+    for(const [course,slugs] of Object.entries(lessons)){
+      for (const slug of slugs){
       const map=await page.goto(new URL(`lessons/curriculum/${course}/`,base).href);
       assert.ok(map?.ok(), `${course}: course outline unavailable`);
       const mapHtml=await page.content();
@@ -47,6 +48,7 @@ try {
       await page.keyboard.press("Tab");
       assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute("type")),"reset",`${route}: keyboard reset reachability`);
       checks++;
+      }
     }
     await page.close();
   }
