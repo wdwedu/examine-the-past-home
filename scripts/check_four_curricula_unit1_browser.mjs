@@ -68,6 +68,10 @@ try {
             assert.ok(rel.includes("noopener") && rel.includes("noreferrer"), `${route}: new-tab evidence link missing rel protections`);
           }
         }
+        // Basic accessibility smoke check: one page title, meaningful names for form fields.
+        assert.equal(await page.locator("main h1").count(),1,`${route}: expected one main heading`);
+        const unnamedFields=await page.locator("main input:not([type=hidden]), main select, main textarea").evaluateAll(nodes=>nodes.filter(node=>!((node.getAttribute("aria-label")||"").trim() || (node.getAttribute("aria-labelledby")||"").trim() || [...node.labels||[]].some(label=>label.textContent.trim().length>0))).map(node=>node.outerHTML.slice(0,160)));
+        assert.deepEqual(unnamedFields,[],`${route}: form field(s) without a visible or programmatic label`);
         const form=page.locator("form").first();
         if (slug==="living-native-nations-and-sovereignty"){
           const items=form.locator("[data-answer]");
@@ -119,6 +123,9 @@ try {
       const response=await page.goto(new URL(cp,base).href,{waitUntil:"domcontentloaded"});
       assert.ok(response?.ok(),`${cp}: checkpoint missing`);
       assert.equal(await page.locator("form.etp-new-check [data-answer]").count(),7,`${cp}: checkpoint form`);
+      assert.equal(await page.locator("main h1").count(),1,`${cp}: expected one main heading`);
+      const checkpointUnnamed=await page.locator("main input:not([type=hidden]), main select, main textarea").evaluateAll(nodes=>nodes.filter(node=>!((node.getAttribute("aria-label")||"").trim() || (node.getAttribute("aria-labelledby")||"").trim() || [...node.labels||[]].some(label=>label.textContent.trim().length>0))).map(node=>node.outerHTML.slice(0,160)));
+      assert.deepEqual(checkpointUnnamed,[],`${cp}: form field(s) without a visible or programmatic label`);
       const checkpointForm=page.locator("form.etp-new-check");
       for(const item of await checkpointForm.locator("[data-answer]").all()){
         const answer=await item.getAttribute("data-answer");
