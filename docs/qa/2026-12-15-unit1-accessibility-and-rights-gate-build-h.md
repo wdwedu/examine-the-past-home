@@ -9,7 +9,7 @@
 - File modified: `scripts/check_four_curricula_unit1_browser.mjs`.
 - On desktop and mobile-sized Chromium, for each of 16 lesson pages and 4 evidence checkpoints, assert exactly one main H1 and a programmatically associated label for each input, select or textarea (using HTML labels or aria-label/aria-labelledby).
 - This explicitly detects common form-label omissions, but **does not** substitute for accessibility expert review, keyboard traversal across the whole page, NVDA/VoiceOver, contrast measurements or iOS Safari.
-- The Build H test additions must pass on their own commit. If they find a specific failure, fix the affected lesson/checkpoint without changing correct grading or content. The previous passing run is the baseline, not proof this new test passed.
+- **Verified PASS:** New source-code accessibility checks passed in Chromium on commit `c948166a91dd6f85144a436b553b0dbb766eca08` (both https://github.com/wdwedu/examine-the-past-home/actions/runs/49684606910 and run 49684598830 completed successfully). No input-label or main-heading defect was reported by this test. This does not constitute a full accessibility audit.
 
 ## Editorial provenance and content protection
 - The colonial Caribbean map record is circa 1760, attributed to Thomas Jefferys, and cannot establish Indigenous territorial consent or enslaved persons' movements. https://www.loc.gov/item/74690949/
@@ -22,7 +22,7 @@
 | Gate | Current basis | Status |
 | --- | --- | --- |
 | Functional lessons and assessment controls | Green CI on Build G | Passed |
-| Form-label/main heading smoke check | New Build H automated CI | Pending fresh run |
+| Form-label/main heading smoke check | New Build H Chromium CI | Passed on test-code commit |
 | Expert historical source-to-claim review | Partial item-level ledger and caveats | Not certified |
 | Primary source media licensing and commercial reuse | No bulk reuse made on branch | Not certified |
 | Safari/iOS and NVDA/VoiceOver | Not simulated in this workflow | Not certified |
