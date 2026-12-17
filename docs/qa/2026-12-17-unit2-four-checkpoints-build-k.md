@@ -23,7 +23,7 @@
 ## Browser verification
 - Extended `scripts/check_four_curricula_unit2_browser.mjs` to test the four new checkpoint routes on **1280px desktop and 390px mobile-sized Chromium**, alongside the eight existing Unit 2 lessons.
 - Tests Unit 2 dropdown link, seven-question structure, source references, form labels, writing prompt, all-correct result **7 of 7**, incorrect result **6 of 7** with explanatory feedback, reset, and keyboard navigation.
-- The expanded test's execution status must be confirmed from GitHub Actions before claiming a successful run. Each push triggers workflows independently, so rely on the latest relevant commit and job log.
+- **Confirmed PASS:** Unit 2 QA completed successfully on test-script commit `256e5298d907bcbaadcfab92ea48af925005a782`: https://github.com/wdwedu/examine-the-past-home/actions/runs/50142582759 . Its job log explicitly reports `PASS 24 Unit 2 lesson and checkpoint viewports; course links, sources, sections, labels, correct/incorrect grading, feedback, reset and tab order.` An earlier attempt on `d69d9ef4` failed because the newly added QA script escaped its Unit 2 heading match incorrectly; corrected in `256e5298` and passed in two separate runs. This was a test selector bug, not a missing course-map link. The passing run does not certify primary source factual accuracy or external reuse permissions.
 
 ## Gate to production
 - Unit 1 PR #9 and Unit 2 PR #10 remain draft/unmerged. Hold live publication until qualified historical content and rights review, remaining accessibility checks, browser QA and release decision.
