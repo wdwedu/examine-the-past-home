@@ -52,7 +52,7 @@ try {
       const cpRoute=`lessons/curriculum/${course}/unit-2-evidence-check/`;
       const cpLink=await page.goto(new URL(`lessons/curriculum/${course}/`,base).href);
       assert.ok(cpLink?.ok(), `${course}: course map inaccessible for Unit 2 checkpoint`);
-      const unit2Map=(await page.content()).split(/<summary>2\\./)[1]?.split("</details>")[0]||"";
+      const unit2Map=(await page.content()).split(/<summary>2\./)[1]?.split("</details>")[0]||"";
       assert.ok(unit2Map.includes('href="unit-2-evidence-check/"'), `${course}: Unit 2 checkpoint not linked in course outline`);
       const cpResponse=await page.goto(new URL(cpRoute,base).href,{waitUntil:"domcontentloaded"});
       assert.ok(cpResponse?.ok(), `${cpRoute}: checkpoint route missing`);
