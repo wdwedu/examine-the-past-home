@@ -49,9 +49,52 @@ try {
       assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute("type")),"reset",`${route}: keyboard reset reachability`);
       checks++;
       }
+      const cpRoute=`lessons/curriculum/${course}/unit-2-evidence-check/`;
+      const cpLink=await page.goto(new URL(`lessons/curriculum/${course}/`,base).href);
+      assert.ok(cpLink?.ok(), `${course}: course map inaccessible for Unit 2 checkpoint`);
+      const unit2Map=(await page.content()).split(/<summary>2\\./)[1]?.split("</details>")[0]||"";
+      assert.ok(unit2Map.includes('href="unit-2-evidence-check/"'), `${course}: Unit 2 checkpoint not linked in course outline`);
+      const cpResponse=await page.goto(new URL(cpRoute,base).href,{waitUntil:"domcontentloaded"});
+      assert.ok(cpResponse?.ok(), `${cpRoute}: checkpoint route missing`);
+      assert.equal(await page.locator("main h1").count(),1, `${cpRoute}: checkpoint page heading`);
+      assert.equal(await page.locator("form.etp-new-check [data-answer]").count(),7,`${cpRoute}: expected seven questions`);
+      assert.ok(await page.locator("#research a[href^='https://']").count()>=2,`${cpRoute}: insufficient named evidence references`);
+      assert.equal(await page.locator("#unit-writing").count(),1,`${cpRoute}: missing writing task`);
+      const missingLabels=await page.locator("main input:not([type=hidden]), main select, main textarea").evaluateAll(nodes=>nodes.filter(el=>!((el.getAttribute("aria-label")||"").trim() || (el.getAttribute("aria-labelledby")||"").trim() || [...el.labels||[]].some(x=>x.textContent.trim().length>0))).map(el=>el.outerHTML.slice(0,170)));
+      assert.deepEqual(missingLabels,[],`${cpRoute}: unlabeled input`);
+      const cpForm=page.locator("form.etp-new-check"),questions=cpForm.locator("[data-answer]");
+      for(const q of await questions.all()){
+        const answer=await q.getAttribute("data-answer");
+        if(await q.locator("select").count()) await q.locator("select").selectOption(answer);
+        else await q.locator(`input[type="radio"][value="${answer}"]`).check();
+      }
+      await cpForm.locator('button[type="submit"]').click();
+      assert.ok((await cpForm.locator(".etp-result").innerText()).includes("7 of 7 correct"),`${cpRoute}: correct checkpoint scoring`);
+      await cpForm.locator('button[type="reset"]').click();
+      assert.equal((await cpForm.locator(".etp-result").innerText()).trim(),"",`${cpRoute}: score reset`);
+      for(const q of await questions.all()){
+        const answer=await q.getAttribute("data-answer");
+        if(await q.locator("select").count()) await q.locator("select").selectOption(answer);
+        else await q.locator(`input[type="radio"][value="${answer}"]`).check();
+      }
+      const first=questions.first();
+      const firstAnswer=await first.getAttribute("data-answer");
+      const values=await first.locator('input[type="radio"]').evaluateAll(nodes=>nodes.map(el=>el.value));
+      const incorrect=values.find(v=>v!==firstAnswer);
+      assert.ok(incorrect!==undefined,`${cpRoute}: no incorrect option available`);
+      await first.locator(`input[type="radio"][value="${incorrect}"]`).check();
+      await cpForm.locator('button[type="submit"]').click();
+      assert.ok((await cpForm.locator(".etp-result").innerText()).includes("6 of 7 correct"),`${cpRoute}: wrong-answer score`);
+      assert.ok((await first.locator(".etp-feedback").innerText()).includes("Review"),`${cpRoute}: incorrect feedback missing`);
+      await cpForm.locator('button[type="reset"]').click();
+      assert.equal((await cpForm.locator(".etp-result").innerText()).trim(),"",`${cpRoute}: reset after incorrect answer`);
+      await cpForm.locator('button[type="submit"]').focus();
+      await page.keyboard.press("Tab");
+      assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute("type")),"reset",`${cpRoute}: reset button not keyboard reachable`);
+      checks++;
     }
     await page.close();
   }
-  console.log(`PASS ${checks} new Unit 2 lesson-viewports; maps, sections, evidence links, labels, scoring, feedback, reset and tab order.`);
+  console.log(`PASS ${checks} Unit 2 lesson and checkpoint viewports; course links, sources, sections, labels, correct/incorrect grading, feedback, reset and tab order.`);
   console.log("Limitations: this does not certify external link uptime, museum image rights, historical interpretations, mobile Safari or assistive technology.");
 }finally{await browser.close();}
