@@ -11,6 +11,7 @@ const lessons = {
 };
 const engine=process.env.ETP_BROWSER === "webkit" ? webkit : chromium;
 const browser=await engine.launch({headless:true,...(engine===chromium?{args:["--no-sandbox"]}:{})});
+const isLoaded=response=>Boolean(response&&(response.ok()||response.status()===304)); // WebKit may report a valid revalidated cached document
 let checks=0;
 try {
   for(const viewport of [{width:1280,height:800},{width:390,height:844}]){
@@ -18,13 +19,13 @@ try {
     for(const [course,slugs] of Object.entries(lessons)){
       for (const slug of slugs){
       const map=await page.goto(new URL(`lessons/curriculum/${course}/`,base).href);
-      assert.ok(map?.ok(), `${course}: course outline unavailable; status=${map?.status()??"null"} url=${page.url()} browser=${engine.name()} heading=${(await page.locator("h1").first().textContent().catch(()=>"none"))?.slice(0,80)}`);
+      assert.ok(map && isLoaded(map), `${course}: course outline unavailable; status=${map?.status()??"null"} url=${page.url()} browser=${engine.name()} heading=${(await page.locator("h1").first().textContent().catch(()=>"none"))?.slice(0,80)}`);
       const mapHtml=await page.content();
       const unit2=mapHtml.split(/<summary>2\./)[1]?.split("</details>")[0] || "";
       assert.ok(unit2.includes(`href="${slug}/"`), `${course}: Unit 2 does not link lesson`);
       const route=`lessons/curriculum/${course}/${slug}/`;
       const response=await page.goto(new URL(route,base).href,{waitUntil:"domcontentloaded"});
-      assert.ok(response?.ok(), `${route}: missing page`);
+      assert.ok(response && isLoaded(response), `${route}: missing page`);
       for(const section of ["goals","introduction","guided","independent","assessment","closure","extensions","sources"]){
         assert.equal(await page.locator(`#${section}`).count(),1,`${route}: missing ${section}`);
       }
@@ -85,11 +86,11 @@ try {
       }
       const cpRoute=`lessons/curriculum/${course}/unit-2-evidence-check/`;
       const cpLink=await page.goto(new URL(`lessons/curriculum/${course}/`,base).href);
-      assert.ok(cpLink?.ok(), `${course}: course map inaccessible for Unit 2 checkpoint`);
+      assert.ok(cpLink && isLoaded(cpLink), `${course}: course map inaccessible for Unit 2 checkpoint`);
       const unit2Map=(await page.content()).split(/<summary>2\./)[1]?.split("</details>")[0]||"";
       assert.ok(unit2Map.includes('href="unit-2-evidence-check/"'), `${course}: Unit 2 checkpoint not linked in course outline`);
       const cpResponse=await page.goto(new URL(cpRoute,base).href,{waitUntil:"domcontentloaded"});
-      assert.ok(cpResponse?.ok(), `${cpRoute}: checkpoint route missing`);
+      assert.ok(cpResponse && isLoaded(cpResponse), `${cpRoute}: checkpoint route missing`);
       assert.equal(await page.locator("main h1").count(),1, `${cpRoute}: checkpoint page heading`);
       assert.equal(await page.locator("form.etp-new-check [data-answer]").count(),7,`${cpRoute}: expected seven questions`);
       assert.ok(await page.locator("#research a[href^='https://']").count()>=2,`${cpRoute}: insufficient named evidence references`);
