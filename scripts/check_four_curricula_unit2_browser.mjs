@@ -18,7 +18,7 @@ try {
     for(const [course,slugs] of Object.entries(lessons)){
       for (const slug of slugs){
       const map=await page.goto(new URL(`lessons/curriculum/${course}/`,base).href);
-      assert.ok(map?.ok(), `${course}: course outline unavailable`);
+      assert.ok(map?.ok(), `${course}: course outline unavailable; status=${map?.status()??"null"} url=${page.url()} browser=${engine.name()} heading=${(await page.locator("h1").first().textContent().catch(()=>"none"))?.slice(0,80)}`);
       const mapHtml=await page.content();
       const unit2=mapHtml.split(/<summary>2\./)[1]?.split("</details>")[0] || "";
       assert.ok(unit2.includes(`href="${slug}/"`), `${course}: Unit 2 does not link lesson`);
