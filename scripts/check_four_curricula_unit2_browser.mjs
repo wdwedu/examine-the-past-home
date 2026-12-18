@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { chromium } from "playwright";
+import { chromium, webkit } from "playwright";
 
 /** Source-specific Unit 2 inquiry smoke checks. Browser behavior, not historian/rights certification. */
 const base = new URL(process.env.ETP_TEST_URL || "http://127.0.0.1:8765/");
@@ -9,7 +9,8 @@ const lessons = {
   "asian-american-history": ["chinese-railroad-workers-and-the-1867-strike","railroad-camp-archaeology-and-worker-memory","chinese-merchants-and-the-butte-boycott"],
   "indian-american-history": ["punjabi-mexican-families-and-early-california","sowan-singh-and-the-1913-arrival-investigations","stockton-gurdwara-and-early-indian-community-life"],
 };
-const browser=await chromium.launch({headless:true,args:["--no-sandbox"]});
+const engine=process.env.ETP_BROWSER === "webkit" ? webkit : chromium;
+const browser=await engine.launch({headless:true,...(engine===chromium?{args:["--no-sandbox"]}:{})});
 let checks=0;
 try {
   for(const viewport of [{width:1280,height:800},{width:390,height:844}]){
@@ -128,6 +129,6 @@ try {
     }
     await page.close();
   }
-  console.log(`PASS ${checks} Unit 2 lesson and checkpoint viewports; course links, sources, sections, labels, correct/incorrect grading, feedback, reset and tab order.`);
+  console.log(`PASS ${checks} ${engine.name()} Unit 2 lesson and checkpoint viewports; course links, sources, sections, labels, correct/incorrect grading, feedback, reset and tab order.`);
   console.log("Limitations: this does not certify external link uptime, museum image rights, historical interpretations, mobile Safari or assistive technology.");
 }finally{await browser.close();}
