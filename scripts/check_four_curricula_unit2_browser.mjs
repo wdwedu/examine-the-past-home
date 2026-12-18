@@ -4,10 +4,10 @@ import { chromium } from "playwright";
 /** Source-specific Unit 2 inquiry smoke checks. Browser behavior, not historian/rights certification. */
 const base = new URL(process.env.ETP_TEST_URL || "http://127.0.0.1:8765/");
 const lessons = {
-  "native-american-history": ["two-row-wampum-and-diplomatic-memory","haudenosaunee-language-revitalization-and-community-knowledge"],
-  "latin-american-history": ["inka-khipu-and-recordkeeping","mesoamerican-ballgame-and-archaeological-evidence"],
-  "asian-american-history": ["railroad-camp-archaeology-and-worker-memory","chinese-merchants-and-the-butte-boycott"],
-  "indian-american-history": ["sowan-singh-and-the-1913-arrival-investigations","stockton-gurdwara-and-early-indian-community-life"],
+  "native-american-history": ["haudenosaunee-confederacy-and-diplomacy","clan-mothers-and-haudenosaunee-leadership","two-row-wampum-and-diplomatic-memory","haudenosaunee-language-revitalization-and-community-knowledge"],
+  "latin-american-history": ["the-great-inka-road-and-andean-communities","inka-khipu-and-recordkeeping","mesoamerican-ballgame-and-archaeological-evidence"],
+  "asian-american-history": ["chinese-railroad-workers-and-the-1867-strike","railroad-camp-archaeology-and-worker-memory","chinese-merchants-and-the-butte-boycott"],
+  "indian-american-history": ["punjabi-mexican-families-and-early-california","sowan-singh-and-the-1913-arrival-investigations","stockton-gurdwara-and-early-indian-community-life"],
 };
 const browser=await chromium.launch({headless:true,args:["--no-sandbox"]});
 let checks=0;
@@ -31,22 +31,55 @@ try {
       assert.ok(await page.locator("#sources a[href^='https://']").count()>=2,`${route}: too few named sources`);
       const unnamed=await page.locator("main input:not([type=hidden]), main select, main textarea").evaluateAll(nodes=>nodes.filter(el=>!((el.getAttribute("aria-label")||"").trim() || (el.getAttribute("aria-labelledby")||"").trim() || [...el.labels||[]].some(x=>x.textContent.trim().length>0))).map(el=>el.outerHTML.slice(0,160)));
       assert.deepEqual(unnamed,[],`${route}: missing form control labels`);
-      const form=page.locator("#lesson-check");
-      await form.locator('input[name=q1][value="1"]').check();
-      await form.locator('input[name=q2][value="1"]').check();
-      await form.locator('select[name=match]').selectOption("1");
-      await form.locator('select[name=sequence]').selectOption("1");
-      await page.locator("#check-answers").click();
-      assert.ok((await page.locator("#score").innerText()).includes("4/4 correct"),`${route}: correct score`);
-      await form.locator('button[type=reset]').click();
-      assert.equal((await page.locator("#score").innerText()).trim(),"",`${route}: reset`);
-      await form.locator('input[name=q1][value="0"]').check();
-      await page.locator("#check-answers").click();
-      assert.ok((await form.locator('[data-feedback=q1]').innerText()).includes("Review"),`${route}: wrong-answer feedback`);
-      const check=page.locator("#check-answers");
-      await check.focus();
-      await page.keyboard.press("Tab");
-      assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute("type")),"reset",`${route}: keyboard reset reachability`);
+      if(await page.locator("form.etp-new-check").count()){
+        const legacy=page.locator("form.etp-new-check");
+        const qs=legacy.locator("[data-answer]");
+        assert.equal(await qs.count(),7,`${route}: legacy seven-item inquiry`);
+        for(const item of await qs.all()){
+          const answer=await item.getAttribute("data-answer");
+          if(await item.locator("select").count()) await item.locator("select").selectOption(answer);
+          else await item.locator(`input[type=radio][value="${answer}"]`).check();
+        }
+        await legacy.locator('button[type=submit]').click();
+        assert.ok((await legacy.locator(".etp-result").innerText()).includes("7 of 7 correct"),`${route}: legacy correct score`);
+        await legacy.locator('button[type=reset]').click();
+        assert.equal((await legacy.locator(".etp-result").innerText()).trim(),"",`${route}: legacy reset`);
+        for(const item of await qs.all()){
+          const answer=await item.getAttribute("data-answer");
+          if(await item.locator("select").count()) await item.locator("select").selectOption(answer);
+          else await item.locator(`input[type=radio][value="${answer}"]`).check();
+        }
+        const first=qs.first(),right=await first.getAttribute("data-answer");
+        const options=await first.locator('input[type=radio]').evaluateAll(nodes=>nodes.map(el=>el.value));
+        const wrong=options.find(v=>v!==right);
+        assert.ok(wrong!==undefined,`${route}: no incorrect option`);
+        await first.locator(`input[type=radio][value="${wrong}"]`).check();
+        await legacy.locator('button[type=submit]').click();
+        assert.ok((await legacy.locator(".etp-result").innerText()).includes("6 of 7 correct"),`${route}: legacy incorrect score`);
+        assert.ok((await first.locator(".etp-feedback").innerText()).includes("Review"),`${route}: legacy feedback missing`);
+        await legacy.locator('button[type=reset]').click();
+        assert.equal((await legacy.locator(".etp-result").innerText()).trim(),"",`${route}: legacy second reset`);
+        await legacy.locator('button[type=submit]').focus();
+        await page.keyboard.press("Tab");
+        assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute("type")),"reset",`${route}: legacy reset keyboard tab`);
+      } else {
+        const form=page.locator("#lesson-check");
+        await form.locator('input[name=q1][value="1"]').check();
+        await form.locator('input[name=q2][value="1"]').check();
+        await form.locator('select[name=match]').selectOption("1");
+        await form.locator('select[name=sequence]').selectOption("1");
+        await page.locator("#check-answers").click();
+        assert.ok((await page.locator("#score").innerText()).includes("4/4 correct"),`${route}: correct score`);
+        await form.locator('button[type=reset]').click();
+        assert.equal((await page.locator("#score").innerText()).trim(),"",`${route}: reset`);
+        await form.locator('input[name=q1][value="0"]').check();
+        await page.locator("#check-answers").click();
+        assert.ok((await form.locator('[data-feedback=q1]').innerText()).includes("Review"),`${route}: wrong-answer feedback`);
+        const check=page.locator("#check-answers");
+        await check.focus();
+        await page.keyboard.press("Tab");
+        assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute("type")),"reset",`${route}: keyboard reset reachability`);
+        }
       checks++;
       }
       const cpRoute=`lessons/curriculum/${course}/unit-2-evidence-check/`;
