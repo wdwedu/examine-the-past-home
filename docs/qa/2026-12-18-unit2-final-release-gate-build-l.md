@@ -43,7 +43,7 @@ Expanded `scripts/check_four_curricula_unit2_browser.mjs` to exercise **all 13 U
 - Eight new Unit 2 lessons: four correct responses (4/4), wrong-answer feedback, reset, keyboard focus.
 - Four Unit 2 formative checkpoints: seven right answers and one deliberately wrong, feedback, reset, labels and links.
 
-**Test result:** must be checked at the new QA script commit before marking passed. Earlier runs only cover eight newly added lessons.
+**Verified PASS:** Full expanded Unit 2 test at script commit `d64029c18bf6024f1804bf10ed1a9c760553dc1e` completed successfully: https://github.com/wdwedu/examine-the-past-home/actions/runs/50288441901 . The job log explicitly states: `PASS 34 Unit 2 lesson and checkpoint viewports; course links, sources, sections, labels, correct/incorrect grading, feedback, reset and tab order.` This verifies code behavior in Chromium viewport simulations—not the remote source permissions or human historical review.
 
 ## Rubric and editorial differentiation
 - All four formative checkpoints use two source-reasoning tasks, two matching exercises and three **inquiry sequence** items (not three dates in a chronological history test). Unit-specific examples cover different societies and distinct evidence types.
