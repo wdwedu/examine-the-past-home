@@ -56,6 +56,22 @@ try {
         for(const section of ["goals","introduction","guided","independent","assessment","closure","extensions","sources"]){
           assert.equal(await page.locator(`#${section}`).count(),1,`${route}: missing ${section}`);
         }
+        // Static link hygiene in the displayed evidence sections: useful names and safe destinations.
+        const evidenceLinks=page.locator("#guided a[href], #sources a[href], .etp-source-provenance a[href]");
+        for(const anchor of await evidenceLinks.all()){
+          const href=await anchor.getAttribute("href");
+          const name=(await anchor.innerText()).trim();
+          assert.ok(href && (/^https?:\/\//i.test(href) || href.startsWith("../") || href.startsWith("#")), `${route}: unexpected evidence link destination ${href}`);
+          assert.ok(name.length>2, `${route}: evidence link missing descriptive text ${href}`);
+          if((await anchor.getAttribute("target"))==="_blank"){
+            const rel=((await anchor.getAttribute("rel"))||"").split(/\s+/);
+            assert.ok(rel.includes("noopener") && rel.includes("noreferrer"), `${route}: new-tab evidence link missing rel protections`);
+          }
+        }
+        // Basic accessibility smoke check: one page title, meaningful names for form fields.
+        assert.equal(await page.locator("main h1").count(),1,`${route}: expected one main heading`);
+        const unnamedFields=await page.locator("main input:not([type=hidden]), main select, main textarea").evaluateAll(nodes=>nodes.filter(node=>!((node.getAttribute("aria-label")||"").trim() || (node.getAttribute("aria-labelledby")||"").trim() || [...node.labels||[]].some(label=>label.textContent.trim().length>0))).map(node=>node.outerHTML.slice(0,160)));
+        assert.deepEqual(unnamedFields,[],`${route}: form field(s) without a visible or programmatic label`);
         const form=page.locator("form").first();
         if (slug==="living-native-nations-and-sovereignty"){
           const items=form.locator("[data-answer]");
@@ -96,15 +112,52 @@ try {
           await page.locator("#check-answers").click();
           assert.ok((await form.locator('[data-feedback=q1]').innerText()).includes("Review"),`${route}: wrong feedback failed`);
         }
+        // Keyboard reachability: checking answers must move by Tab to the reset control.
+        const checkButton=form.locator("button").first();
+        await checkButton.focus();
+        await page.keyboard.press("Tab");
+        assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute("type")), "reset", `${route}: keyboard cannot reach reset control from answer checker`);
         checked++;
       }
       const cp=`lessons/curriculum/${course}/unit-1-evidence-check/`;
       const response=await page.goto(new URL(cp,base).href,{waitUntil:"domcontentloaded"});
       assert.ok(response?.ok(),`${cp}: checkpoint missing`);
       assert.equal(await page.locator("form.etp-new-check [data-answer]").count(),7,`${cp}: checkpoint form`);
+      assert.equal(await page.locator("main h1").count(),1,`${cp}: expected one main heading`);
+      const checkpointUnnamed=await page.locator("main input:not([type=hidden]), main select, main textarea").evaluateAll(nodes=>nodes.filter(node=>!((node.getAttribute("aria-label")||"").trim() || (node.getAttribute("aria-labelledby")||"").trim() || [...node.labels||[]].some(label=>label.textContent.trim().length>0))).map(node=>node.outerHTML.slice(0,160)));
+      assert.deepEqual(checkpointUnnamed,[],`${cp}: form field(s) without a visible or programmatic label`);
+      const checkpointForm=page.locator("form.etp-new-check");
+      for(const item of await checkpointForm.locator("[data-answer]").all()){
+        const answer=await item.getAttribute("data-answer");
+        if(await item.locator("select").count()) await item.locator("select").selectOption(answer);
+        else await item.locator(`input[type="radio"][value="${answer}"]`).check();
+      }
+      await checkpointForm.locator('button[type="submit"]').click();
+      assert.ok((await checkpointForm.locator(".etp-result").innerText()).includes("7 of 7 correct"), `${cp}: checkpoint answer key`);
+      await checkpointForm.locator('button[type="reset"]').click();
+      assert.equal((await checkpointForm.locator(".etp-result").innerText()).trim(),"", `${cp}: checkpoint reset`);
+      // Verify an incorrect yet complete submission returns a reduced score and review feedback.
+      const checkpointItems=checkpointForm.locator("[data-answer]");
+      for(const item of await checkpointItems.all()){
+        const answer=await item.getAttribute("data-answer");
+        if(await item.locator("select").count()) await item.locator("select").selectOption(answer);
+        else await item.locator(`input[type="radio"][value="${answer}"]`).check();
+      }
+      const firstItem=checkpointItems.first();
+      const correctFirst=await firstItem.getAttribute("data-answer");
+      const incorrectFirst=firstItem.locator('input[type="radio"]');
+      const candidateValues=await incorrectFirst.evaluateAll(nodes=>nodes.map(n=>n.value));
+      const wrongValue=candidateValues.find(value=>value!==correctFirst);
+      assert.ok(wrongValue!==undefined, `${cp}: no wrong-answer option for regression test`);
+      await firstItem.locator(`input[type="radio"][value="${wrongValue}"]`).check();
+      await checkpointForm.locator('button[type="submit"]').click();
+      assert.ok((await checkpointForm.locator(".etp-result").innerText()).includes("6 of 7 correct"), `${cp}: incorrect checkpoint score not calculated`);
+      assert.ok((await firstItem.locator(".etp-feedback").innerText()).includes("Review:"), `${cp}: incorrect checkpoint feedback not shown`);
+      await checkpointForm.locator('button[type="reset"]').click();
+      assert.equal((await checkpointForm.locator(".etp-result").innerText()).trim(),"", `${cp}: incorrect attempt reset`);
     }
     await page.close();
   }
-  console.log(`PASS ${checked} lesson-viewports and 8 checkpoint route checks; scoring, wrong-answer feedback and resets in Chromium.`);
+  console.log(`PASS ${checked} lesson-viewports and 8 checkpoint correct/incorrect scoring and reset checks; scoring, wrong-answer feedback and resets in Chromium.`);
   console.log("Limits: does not certify historical source authenticity, content depth, assistive tech, mobile Safari or commercial readiness.");
 }finally{await browser.close();}
