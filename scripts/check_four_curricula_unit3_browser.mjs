@@ -3,10 +3,10 @@ import { chromium, webkit } from "playwright";
 const base = new URL(process.env.ETP_TEST_URL || "http://127.0.0.1:8765/");
 const engine = process.env.ETP_BROWSER === "webkit" ? webkit : chromium;
 const slugs = {
-  "native-american-history": "fort-stanwix-1768-and-contested-boundaries",
-  "latin-american-history": "florentine-codex-and-mexica-perspectives",
-  "asian-american-history": "wong-kim-ark-and-birthright-citizenship",
-  "indian-american-history": "luce-celler-act-1946-citizenship-and-limits",
+  "native-american-history": ["fort-stanwix-1768-and-contested-boundaries", "cherokee-petitions-and-removal-resistance"],
+  "latin-american-history": ["florentine-codex-and-mexica-perspectives", "micaela-bastidas-and-andean-resistance"],
+  "asian-american-history": ["wong-kim-ark-and-birthright-citizenship", "yick-wo-equal-protection-1886"],
+  "indian-american-history": ["luce-celler-act-1946-citizenship-and-limits", "jj-singh-india-league-citizenship-campaign"],
 };
 const browser = await engine.launch({headless:true,...(engine === chromium ? {args:["--no-sandbox"]} : {})});
 const ok = x => Boolean(x && (x.ok() || x.status() === 304));
@@ -14,7 +14,8 @@ let count=0;
 try {
   for(const viewport of [{width:1280,height:800},{width:390,height:844}]) {
     const page=await browser.newPage({viewport,reducedMotion:"reduce"});
-    for(const [course,slug] of Object.entries(slugs)) {
+    for(const [course,lessonSlugs] of Object.entries(slugs)) {
+      for(const slug of lessonSlugs) {
       const root=`lessons/curriculum/${course}/`;
       const map=await page.goto(new URL(root,base).href,{waitUntil:"domcontentloaded"});
       assert.ok(ok(map),`${course}: course map HTTP ${map?.status()}`);
@@ -46,6 +47,7 @@ try {
       await page.keyboard.press("Tab");
       assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute("type")),"reset",`${route}: reset keyboard navigation failure`);
       count++;
+      }
     }
     await page.close();
   }
