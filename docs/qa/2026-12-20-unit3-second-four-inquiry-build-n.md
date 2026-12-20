@@ -1,0 +1,22 @@
+# Build N — Unit 3 four-course second inquiry batch (December 20, 2026)
+
+## Delivery
+Four **additional** Unit 3 inquiry lessons added to the same development branch / Draft PR #11, leaving all previously published Units 1 and 2, Grades 5–12, AP, Black History curricula and approved artwork untouched. Four previously developed Unit 3 inquiries from Build M were preserved. No invented transcripts or third-party source media are copied.
+
+| Curriculum | Added lesson | Selected sources and distinguishing question |
+| --- | --- | --- |
+| Native American History | [Cherokee Petitions Against Removal, 1836](../../lessons/curriculum/native-american-history/cherokee-petitions-and-removal-resistance/index.html) | [Smithsonian NMAI Cherokee removal resistance](https://americanindian.si.edu/nk360/removal-cherokee/resisting-removal.html); [NPS Trail of Tears](https://www.nps.gov/articles/trailoftears.htm); [NARA Cherokee petition reference](https://www.archives.gov/files/legislative/resources/education/petitions-to-congress-1800-1850/primary-source-sheets.pdf). Treaty signatures did not reflect widespread Cherokee consent, and 1836 petition did not prevent 1838–39 removal. Distinct from Fort Stanwix boundary inquiry. |
+| Latin American History | [Micaela Bastidas and Andean Resistance, 1780–1783](../../lessons/curriculum/latin-american-history/micaela-bastidas-and-andean-resistance/index.html) | [Oxford Bibliographies](https://academic.oup.com/reference/62379/reference-article-abstract/554976832), [Spain's PARES archival catalog](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/66659), [UC Berkeley historical synthesis](https://clacs.berkeley.edu/peru-reflections-tupac-amaru). Different from Florentine Codex inquiry. Scholarly synthesis vs colonial archive catalog is explicitly distinguished; Bastidas has independent strategic leadership. |
+| Asian American History | [Yick Wo v. Hopkins: Equal Protection in 1886](../../lessons/curriculum/asian-american-history/yick-wo-equal-protection-1886/index.html) | [Cornell Law Supreme Court opinion](https://www.law.cornell.edu/supremecourt/text/118/356), [NPS historical interpretation](https://www.nps.gov/articles/000/chinese-americans-use-the-legal-system-to-fight-back.htm), [Oyez case summary](https://www.oyez.org/cases/1850-1900/118us356). Distinguishes equal-protection holding on discriminatory enforcement from Wong Kim Ark birthright citizenship. |
+| Indian American History | [Jagjit Singh and the Campaign for Citizenship Rights](../../lessons/curriculum/indian-american-history/jj-singh-india-league-citizenship-campaign/index.html) | [U.S. House history of citizenship campaigns](https://history.house.gov/Exhibitions-and-Publications/APA/Historical-Essays/Exclusion-to-Inclusion/Overturning-Exclusion-Limiting-Immigration/), [UC Berkeley Echoes of Freedom](https://guides.lib.berkeley.edu/echoes-of-freedom/citizenship), [NIAM timeline](https://www.niam.org/galleries/the-long-and-winding-road/timeline/). Distinct from previous legal outline: centers advocacy and acknowledges 1946 limits and varied immigrant perspectives. |
+
+All lessons follow established eight-part structure, approximate grades 6–8 reading support, primary-vs-secondary source comparison, four interactive formative questions with wrong-answer feedback and reset, and a human-reviewed 0–8 historical writing rubric.
+
+## Corrected course lesson inventory
+Native American **17**; Latin American **16**; Asian American **18**; Indian American **13**. Combined **64** lessons (not 64 Unit 3 lessons). No previous Unit 3 lesson removed.
+
+## Quality gates
+- Extended `scripts/check_four_curricula_unit3_browser.mjs` to test **eight newly developed Unit 3 lessons** × two viewport sizes in both Chromium and WebKit: expected 16 test viewports per browser, **32 total**. Tests links in Unit 3 outlines, eight sections, links to named sources, accessible form labels, correct scoring, incorrect-answer feedback, reset, keyboard Tab focus.
+- **Do not claim success until the expanded workflow at commit `f87d06e833b05420d4b39b7e67bc5967294288dd` passes in GitHub Actions.**
+- Textual sources linked with attribution. Media rights and item-level quotations are not certified by code tests. Further expert historian and hands-on assistive technology review remain prudent before public release.
+- The Unit 3 branch and PR #11 remain in development. Four formative Unit 3 checkpoints and a final Unit 3 release audit are next; **do not publish this incomplete Unit 3 batch as a finished semester.**
