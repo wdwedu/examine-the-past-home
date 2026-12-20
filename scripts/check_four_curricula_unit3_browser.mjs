@@ -48,9 +48,51 @@ try {
       assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute("type")),"reset",`${route}: reset keyboard navigation failure`);
       count++;
       }
+      // Formative checkpoint on each course map (7 machine-checked questions and writing)
+      const cpRoute=`lessons/curriculum/${course}/unit-3-evidence-check/`;
+      const cpMap=await page.goto(new URL(`lessons/curriculum/${course}/`,base).href,{waitUntil:"domcontentloaded"});
+      assert.ok(ok(cpMap),`${course}: checkpoint course map unavailable`);
+      const unit3Map=(await page.content()).split(/<summary>3\./)[1]?.split("</details>")[0]||"";
+      assert.ok(unit3Map.includes('href="unit-3-evidence-check/"'),`${course}: Unit 3 checkpoint not linked`);
+      const cp=await page.goto(new URL(cpRoute,base).href,{waitUntil:"domcontentloaded"});
+      assert.ok(ok(cp),`${cpRoute}: route inaccessible ${cp?.status()}`);
+      assert.equal(await page.locator("main h1").count(),1,`${cpRoute}: H1`);
+      assert.equal(await page.locator("#unit-writing").count(),1,`${cpRoute}: writing task missing`);
+      assert.ok(await page.locator("#research a[href^='https://']").count()>=2,`${cpRoute}: source references missing`);
+      const unlabeled=await page.locator("main input:not([type=hidden]),main select,main textarea").evaluateAll(nodes=>nodes.filter(el=>!((el.getAttribute("aria-label")||"").trim()||(el.getAttribute("aria-labelledby")||"").trim()||[...el.labels||[]].some(label=>label.textContent.trim().length>0))).map(el=>el.outerHTML.slice(0,150)));
+      assert.deepEqual(unlabeled,[],`${cpRoute}: unlabeled input`);
+      const form=page.locator("form.etp-new-check"),qs=form.locator("[data-answer]");
+      assert.equal(await qs.count(),7,`${cpRoute}: expected 7 graded questions`);
+      async function completeCheckpoint(){
+        for(const item of await qs.all()){
+          const answer=await item.getAttribute("data-answer");
+          if(await item.locator("select").count()) await item.locator("select").selectOption(answer);
+          else await item.locator(`input[type="radio"][value="${answer}"]`).check();
+        }
+      }
+      await completeCheckpoint();
+      await form.locator('button[type=submit]').click();
+      assert.ok((await form.locator(".etp-result").innerText()).includes("7 of 7 correct"),`${cpRoute}: 7/7 score`);
+      await form.locator('button[type=reset]').click();
+      assert.equal((await form.locator(".etp-result").innerText()).trim(),"",`${cpRoute}: reset after correct score`);
+      await completeCheckpoint();
+      const first=qs.first(),correct=await first.getAttribute("data-answer");
+      const options=await first.locator('input[type=radio]').evaluateAll(nodes=>nodes.map(el=>el.value));
+      const incorrect=options.find(v=>v!==correct);
+      assert.ok(incorrect!==undefined,`${cpRoute}: missing incorrect choice`);
+      await first.locator(`input[type="radio"][value="${incorrect}"]`).check();
+      await form.locator('button[type=submit]').click();
+      assert.ok((await form.locator(".etp-result").innerText()).includes("6 of 7 correct"),`${cpRoute}: 6/7 wrong-answer score`);
+      assert.ok((await first.locator(".etp-feedback").innerText()).includes("Review"),`${cpRoute}: review feedback missing`);
+      await form.locator('button[type=reset]').click();
+      assert.equal((await form.locator(".etp-result").innerText()).trim(),"",`${cpRoute}: reset after wrong answer`);
+      await form.locator('button[type=submit]').focus();
+      await page.keyboard.press("Tab");
+      assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute("type")),"reset",`${cpRoute}: keyboard focus`);
+      count++;
     }
     await page.close();
   }
-  console.log(`PASS ${count} ${engine.name()} Unit 3 viewports: links, sections, sources, labels, 4/4, incorrect feedback, reset and keyboard`);
+  console.log(`PASS ${count} ${engine.name()} Unit 3 lesson/checkpoint viewports: links, sections, sources, labels, correct/incorrect scores, feedback, reset and keyboard`);
   console.log("Limitations: WebKit emulation does not certify VoiceOver, mobile Safari hardware, historical scholarship or reuse rights.");
 } finally {await browser.close();}
